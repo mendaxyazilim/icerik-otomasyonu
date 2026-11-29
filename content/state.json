@@ -39,20 +39,20 @@
   "OpusClip'in \"Brand Template\" (Marka Şablonu) özelliğiyle üretilen tüm kısa videolara kendi logo, özel yazı tipi ve marka renk paletini tek tıkla otomatik giydirerek kurumsal bir görsel kimlik oluşturmak.",
   "Higgsfield'ın \"Video-to-Video\" özelliğiyle telefonla çektiğin sıradan bir sokak yürüyüşü kaydını tek tıkla siberpunk veya anime evreninde geçen sinematik bir aksiyon sahnesine dönüştürmek.",
   "ElevenLabs'in \"Reader App\" (Sesli Okuyucu) özelliğiyle uzun makaleleri, bültenleri veya PDF belgelerini ekrana bakmadan hiper-gerçekçi yapay zekâ sesleriyle yolda podcast dinler gibi dinlemek.",
-  "Submagic'in \"Auto Music\" özelliğiyle videondaki duyguya ve konuşma ritmine en uygun telifsiz arka plan müziğini seçip ses seviyesini konuşma anlarında otomatik kısarak videoyu saniyeler içinde yayına hazır hale getirmek."
+  "Submagic'in \"Auto Music\" özelliğiyle videondaki duyguya ve konuşma ritmine en uygun telifsiz arka plan müziğini seçip ses seviyesini konuşma anlarında otomatik kısarak videoyu saniyeler içinde yayına hazır hale getirmek.",
+  "OpusClip'in \"AI Virality Score\" analiz detaylarıyla uzun videondan çıkan kliplerin neden viral olabileceğini açıklayan kanca, akış ve duygu puanlarını inceleyerek en yüksek potansiyelli sahneyi seçmek."
  ],
  "filled_slots": [
-  "2026-11-29T06:00:00.000Z",
-  "2026-11-29T12:00:00.000Z",
   "2026-11-30T06:00:00.000Z",
-  "2026-11-30T12:00:00.000Z"
+  "2026-11-30T12:00:00.000Z",
+  "2026-12-01T06:00:00.000Z"
  ],
- "tool_i": 31,
+ "tool_i": 32,
  "last_style": {
-  "theme": "gece",
-  "pattern": "stripes",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "senaryo"
+  "theme": "neon",
+  "pattern": "dots",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "liste"
  }
 }
