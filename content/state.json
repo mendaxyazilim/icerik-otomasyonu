@@ -45,19 +45,19 @@
   "ElevenLabs'in \"Conversational AI\" özelliğiyle web siten veya işletmen için 7/24 müşterilerle doğal insan tonunda konuşup soruları yanıtlayan sesli bir yapay zekâ asistanı kurmak.",
   "Submagic'in \"Lip-Sync & Eye Contact\" özelliğiyle videoda doğrudan kameraya bakmadığın veya prompter okuduğun anlarda gözlerini ekrana sabitleyip bakışlarını doğrudan izleyiciye odaklamak.",
   "OpusClip'in \"Aspect Ratio & Layout\" ayarlarıyla yatay oyun veya ekran paylaşımı videolarındaki konuşmacı kamerasını ve oyun ekranını dikey formatta üst üste kusursuz yerleştirerek saniyeler içinde Shorts videosuna dönüştürmek.",
-  "Higgsfield’ın \"Diffuse\" (Kıyafet Değiştirme) özelliğiyle videodaki modelin üzerindeki kıyafeti tek tıkla farklı bir kumaş, renk veya tasarımla değiştirerek saniyeler içinde sanal moda defilesi videosu üretmek."
+  "Higgsfield’ın \"Diffuse\" (Kıyafet Değiştirme) özelliğiyle videodaki modelin üzerindeki kıyafeti tek tıkla farklı bir kumaş, renk veya tasarımla değiştirerek saniyeler içinde sanal moda defilesi videosu üretmek.",
+  "ElevenLabs'in \"Instant Voice Cloning\" özelliğiyle mikrofona okuyacağın sadece 1 dakikalık ses kaydından kendi sesinin birebir yapay zekâ kopyasını çıkarıp dilediğin metni kendi sesinle okutmak."
  ],
  "filled_slots": [
-  "2026-12-04T06:00:00.000Z",
-  "2026-12-04T12:00:00.000Z",
-  "2026-12-05T06:00:00.000Z"
+  "2026-12-05T06:00:00.000Z",
+  "2026-12-05T12:00:00.000Z"
  ],
- "tool_i": 37,
+ "tool_i": 38,
  "last_style": {
-  "theme": "gunbatimi",
-  "pattern": "grid",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "mit"
+  "theme": "neon",
+  "pattern": "rings",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "hata"
  }
 }
