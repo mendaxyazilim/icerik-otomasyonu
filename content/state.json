@@ -46,18 +46,20 @@
   "Submagic'in \"Lip-Sync & Eye Contact\" özelliğiyle videoda doğrudan kameraya bakmadığın veya prompter okuduğun anlarda gözlerini ekrana sabitleyip bakışlarını doğrudan izleyiciye odaklamak.",
   "OpusClip'in \"Aspect Ratio & Layout\" ayarlarıyla yatay oyun veya ekran paylaşımı videolarındaki konuşmacı kamerasını ve oyun ekranını dikey formatta üst üste kusursuz yerleştirerek saniyeler içinde Shorts videosuna dönüştürmek.",
   "Higgsfield’ın \"Diffuse\" (Kıyafet Değiştirme) özelliğiyle videodaki modelin üzerindeki kıyafeti tek tıkla farklı bir kumaş, renk veya tasarımla değiştirerek saniyeler içinde sanal moda defilesi videosu üretmek.",
-  "ElevenLabs'in \"Instant Voice Cloning\" özelliğiyle mikrofona okuyacağın sadece 1 dakikalık ses kaydından kendi sesinin birebir yapay zekâ kopyasını çıkarıp dilediğin metni kendi sesinle okutmak."
+  "ElevenLabs'in \"Instant Voice Cloning\" özelliğiyle mikrofona okuyacağın sadece 1 dakikalık ses kaydından kendi sesinin birebir yapay zekâ kopyasını çıkarıp dilediğin metni kendi sesinle okutmak.",
+  "Submagic'in \"Translate & Dubbing\" özelliğiyle Türkçe çektiğin kısa videoyu tek tıkla ağız hareketlerini konuşulan dile uydurarak ve kendi ses tonunu koruyarak İngilizce dahil 50 farklı dile çevirmek."
  ],
  "filled_slots": [
   "2026-12-05T06:00:00.000Z",
-  "2026-12-05T12:00:00.000Z"
+  "2026-12-05T12:00:00.000Z",
+  "2026-12-06T06:00:00.000Z"
  ],
- "tool_i": 38,
+ "tool_i": 39,
  "last_style": {
-  "theme": "neon",
-  "pattern": "rings",
-  "layout": "kucuk",
-  "caption": "kutu",
-  "format": "hata"
+  "theme": "gunbatimi",
+  "pattern": "dots",
+  "layout": "sag",
+  "caption": "ust",
+  "format": "liste"
  }
 }
