@@ -43,17 +43,19 @@
   "OpusClip'in \"AI Virality Score\" analiz detaylarıyla uzun videondan çıkan kliplerin neden viral olabileceğini açıklayan kanca, akış ve duygu puanlarını inceleyerek en yüksek potansiyelli sahneyi seçmek.",
   "Higgsfield'ın \"Extend Video\" (Video Uzatma) özelliğiyle ürettiğin 4 saniyelik sinematik bir sahnenin devamını hikaye akışını ve sahne tutarlılığını bozmadan saniyeler içinde uzatmak.",
   "ElevenLabs'in \"Conversational AI\" özelliğiyle web siten veya işletmen için 7/24 müşterilerle doğal insan tonunda konuşup soruları yanıtlayan sesli bir yapay zekâ asistanı kurmak.",
-  "Submagic'in \"Lip-Sync & Eye Contact\" özelliğiyle videoda doğrudan kameraya bakmadığın veya prompter okuduğun anlarda gözlerini ekrana sabitleyip bakışlarını doğrudan izleyiciye odaklamak."
+  "Submagic'in \"Lip-Sync & Eye Contact\" özelliğiyle videoda doğrudan kameraya bakmadığın veya prompter okuduğun anlarda gözlerini ekrana sabitleyip bakışlarını doğrudan izleyiciye odaklamak.",
+  "OpusClip'in \"Aspect Ratio & Layout\" ayarlarıyla yatay oyun veya ekran paylaşımı videolarındaki konuşmacı kamerasını ve oyun ekranını dikey formatta üst üste kusursuz yerleştirerek saniyeler içinde Shorts videosuna dönüştürmek."
  ],
  "filled_slots": [
-  "2026-12-04T06:00:00.000Z"
+  "2026-12-04T06:00:00.000Z",
+  "2026-12-04T12:00:00.000Z"
  ],
- "tool_i": 35,
+ "tool_i": 36,
  "last_style": {
-  "theme": "gece",
-  "pattern": "dots",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "once_sonra"
+  "theme": "mint",
+  "pattern": "rings",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "tutorial"
  }
 }
