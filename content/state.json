@@ -48,19 +48,20 @@
   "Higgsfield’ın \"Diffuse\" (Kıyafet Değiştirme) özelliğiyle videodaki modelin üzerindeki kıyafeti tek tıkla farklı bir kumaş, renk veya tasarımla değiştirerek saniyeler içinde sanal moda defilesi videosu üretmek.",
   "ElevenLabs'in \"Instant Voice Cloning\" özelliğiyle mikrofona okuyacağın sadece 1 dakikalık ses kaydından kendi sesinin birebir yapay zekâ kopyasını çıkarıp dilediğin metni kendi sesinle okutmak.",
   "Submagic'in \"Translate & Dubbing\" özelliğiyle Türkçe çektiğin kısa videoyu tek tıkla ağız hareketlerini konuşulan dile uydurarak ve kendi ses tonunu koruyarak İngilizce dahil 50 farklı dile çevirmek.",
-  "OpusClip'in \"Transcript-Based Editing\" özelliğiyle üretilen kısa videodaki istemediğin kelime veya cümleleri metin dökümü üzerinden silerek videoyu saniyeler içinde yeniden kurgulamak."
+  "OpusClip'in \"Transcript-Based Editing\" özelliğiyle üretilen kısa videodaki istemediğin kelime veya cümleleri metin dökümü üzerinden silerek videoyu saniyeler içinde yeniden kurgulamak.",
+  "Higgsfield'ın \"Face Swap\" (Yüz Değiştirme) özelliğiyle tek bir portre fotoğrafını sinematik bir aksiyon veya dans videosundaki karakterin yüzüne birebir giydirerek başrolünde kendinin olduğu yapay zekâ videoları üretmek."
  ],
  "filled_slots": [
-  "2026-12-05T12:00:00.000Z",
   "2026-12-06T06:00:00.000Z",
-  "2026-12-06T12:00:00.000Z"
+  "2026-12-06T12:00:00.000Z",
+  "2026-12-07T06:00:00.000Z"
  ],
- "tool_i": 40,
+ "tool_i": 41,
  "last_style": {
-  "theme": "neon",
-  "pattern": "rings",
-  "layout": "kucuk",
-  "caption": "kutu",
-  "format": "hata"
+  "theme": "gunbatimi",
+  "pattern": "grid",
+  "layout": "sag",
+  "caption": "ust",
+  "format": "once_sonra"
  }
 }
