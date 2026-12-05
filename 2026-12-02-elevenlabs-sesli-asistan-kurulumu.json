@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-02-elevenlabs-sesli-asistan-kurulumu",
+ "title": "elevenlabs-sesli-asistan-kurulumu",
+ "youtube_title": "Web Sitenize Konuşan Yapay Zekâ Asistanı Ekleyin 🎙️",
+ "instagram_text": "Web siteniz için sesli yapay zekâ asistanı kurma adımları.\n\nÇoğu kişi sesli yapay zekâyı sadece metin okutmak için kullanıyor. Oysa sitenize gelen müşterilerle canlı olarak sohbet eden, soruları doğal bir insan gibi yanıtlayan sesli asistanlar kurmak artık dakikalar alıyor.\n\nhttps://try.elevenlabs.io/ltkcv8jbeob1 platformunun sunduğu bu teknolojiyle sitenizdeki iletişimi tamamen otomatikleştirebilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #otomasyon #sesliteknoloji #dijitalasistan",
+ "youtube_text": "Web siteniz için sesli yapay zekâ asistanı kurma adımları.\n\nÇoğu kişi sesli yapay zekâyı sadece metin okutmak için kullanıyor. Oysa sitenize gelen müşterilerle canlı olarak sohbet eden, soruları doğal bir insan gibi yanıtlayan sesli asistanlar kurmak artık dakikalar alıyor.\n\nhttps://try.elevenlabs.io/ltkcv8jbeob1 platformunun sunduğu bu teknolojiyle sitenizdeki iletişimi tamamen otomatikleştirebilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #otomasyon #sesliteknoloji #dijitalasistan #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Web sitene sesli asistan kurma adımları:\n\n1. https://try.elevenlabs.io/ltkcv8jbeob1 panelinden Conversational AI bölümüne gir.\n2. Asistanına bilgi tabanını ve konuşma tarzını öğret.\n3. Tek satır kodla sitene yerleştir.\n\nDetaylar için aracı inceleyebilirsin: https://try.elevenlabs.io/ltkcv8jbeob1",
+ "first_comment": "Selam! 👋 Web sitene sesli asistan kurma adımları:\n\n1. https://try.elevenlabs.io/ltkcv8jbeob1 panelinden Conversational AI bölümüne gir.\n2. Asistanına bilgi tabanını ve konuşma tarzını öğret.\n3. Tek satır kodla sitene yerleştir.\n\nDetaylar için aracı inceleyebilirsin: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Çoğu kişi yapay zekâ seslerini sadece metin okutmaktan ibaret sanıyor.",
+   "captions": [
+    "Çoğu kişi *yapay* *zekâ* seslerini",
+    "sadece metin okutmak sanıyor"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "YAPAY ZEKÂ",
+      "SESLERİ"
+     ],
+     "highlight": "SESLERİ",
+     "stamp": "YANLIŞ BİLİNEN"
+    }
+   }
+  },
+  {
+   "say": "Robotik telesekreterler ve cevapsız kalan canlı destekler müşterileri kaçırıyor.",
+   "captions": [
+    "Robotik *telesekreterler* ve",
+    "cevapsız kalan *destekler* kaçırıyor"
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Robotik Telesekreter",
+      "Cevapsız Canlı Destek",
+      "Hantal Menüler"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Oysa ElevenLabs artık web siteniz için akıcı konuşan sesli asistanlar üretiyor.",
+   "captions": [
+    "Oysa *ElevenLabs* ile artık",
+    "akıcı *sesli* *asistanlar* kuruluyor"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Sadece Düz Metin Okuma",
+     "good": "CANLI DİYALOG",
+     "good_sub": "Doğal İletişim",
+     "good_items": [
+      "Akıcı Türkçe",
+      "Sıfır Bekleme",
+      "İnsan Tonu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Sisteme sadece ürünlerinizi ve işletme bilgilerinizi tanıtmanız yetiyor.",
+   "captions": [
+    "Sisteme sadece *ürünlerinizi* ve",
+    "*bilgilerinizi* tanıtmanız yetiyor"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Asistanın Eğitimi",
+     "items": [
+      {
+       "title": "İşletme Bilgileri",
+       "sub": "Sık sorulan sorular",
+       "icon": "folder"
+      },
+      {
+       "title": "Konuşma Tarzı",
+       "sub": "Doğal ve samimi ton",
+       "icon": "mic"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Gelen ziyaretçi mikrofonu açtığında karşısında anında cevap veren bir asistan buluyor.",
+   "captions": [
+    "Ziyaretçi *mikrofonu* açtığında",
+    "anında *cevap* veren bir asistan buluyor"
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "İade süreciniz nasıl işliyor?",
+     "command": "Sesli Asistan Yanıtı",
+     "tag": "ElevenLabs",
+     "wait": "Ses analiz ediliyor...",
+     "done": "Doğal sesle açıklandı",
+     "result": "Canlı Yanıt"
+    }
+   }
+  },
+  {
+   "say": "Kurulumu sadece birkaç temel adımla web sitenize bağlayabilirsiniz.",
+   "captions": [
+    "Kurulumu sadece *birkaç* *adımla*",
+    "web sitenize *bağlayabilirsiniz*"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Kurulum · 3 Adım",
+     "screen_title": "Asistan Kurulumu",
+     "steps": [
+      "Asistanı Oluştur",
+      "Bilgi Tabanını Ekle",
+      "Siteye Kodu Yapıştır"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece işletmeniz yedi gün yirmi dört saat boyunca aralıksız hizmet verebiliyor.",
+   "captions": [
+    "Böylece işletmeniz *kesintisiz*",
+    "*yedi* *yirmi* *dört* saat hizmet veriyor"
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Web Siteniz",
+     "right": "Sesli Asistan",
+     "chips": [
+      "Canlı Yanıt",
+      "Kesintisiz",
+      "Doğal Ses"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 42.44,
+ "topic": "ElevenLabs'in \"Conversational AI\" özelliğiyle web siten veya işletmen için 7/24 müşterilerle doğal insan tonunda konuşup soruları yanıtlayan sesli bir yapay zekâ asistanı kurmak."
+}

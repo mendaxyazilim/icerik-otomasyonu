@@ -1,0 +1,175 @@
+{
+ "id": "2026-11-29-elevenlabs-reader-app",
+ "title": "elevenlabs-reader-app",
+ "youtube_title": "Uzun Yazıları Okumaktan Kurtaran Yapay Zekâ Aracı 🎧",
+ "instagram_text": "Yapay zekâ sesleriyle uzun makale ve PDF belgelerini podcast gibi dinleme rehberi.\n\nEkrana saatlerce bakarak yorulmak yerine ElevenLabs Reader uygulamasıyla tüm bültenleri, PDF dosyalarını ve web yazılarını doğal seslerle dinleyebilirsiniz. Yolda, sporda veya dinlenirken zaman kazanmak için harika bir yöntem: https://try.elevenlabs.io/ltkcv8jbeob1\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #seslendirme #otomasyon #verimlilik",
+ "youtube_text": "Yapay zekâ sesleriyle uzun makale ve PDF belgelerini podcast gibi dinleme rehberi.\n\nEkrana saatlerce bakarak yorulmak yerine ElevenLabs Reader uygulamasıyla tüm bültenleri, PDF dosyalarını ve web yazılarını doğal seslerle dinleyebilirsiniz. Yolda, sporda veya dinlenirken zaman kazanmak için harika bir yöntem: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #seslendirme #otomasyon #verimlilik #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. ElevenLabs Reader uygulamasını açın.\n2. Okumak istediğiniz makale linkini veya PDF belgesini yükleyin.\n3. Doğal bir yapay zekâ sesi seçip podcast gibi dinleyin.\n\nİlgili araç linki: https://try.elevenlabs.io/ltkcv8jbeob1",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. ElevenLabs Reader uygulamasını açın.\n2. Okumak istediğiniz makale linkini veya PDF belgesini yükleyin.\n3. Doğal bir yapay zekâ sesi seçip podcast gibi dinleyin.\n\nİlgili araç linki: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Uzun makaleleri ekrandan okumaya çalışıyorsan büyük zaman kaybediyorsun.",
+   "captions": [
+    "Uzun *makaleleri* ekrandan",
+    "okumaya çalışıyorsan *büyük*",
+    "*zaman* *kaybediyorsun*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "EKRANA BAKARAK",
+      "OKUMA YAPMAK"
+     ],
+     "highlight": "ZAMAN KAYBI",
+     "stamp": "DUR"
+    }
+   }
+  },
+  {
+   "say": "Çoğu kişi saatlerce ekrana bakarak gözlerini yoruyor veya robotik ekran okuyuculara katlanıyor.",
+   "captions": [
+    "Saatlerce *ekrana* bakarak",
+    "*gözlerini* yoruyor veya",
+    "*robotik* seslere katlanıyorlar."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Göz yoran ekranlar",
+      "Mekanik robot sesleri",
+      "Biriken okuma listeleri"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Oysa ElevenLabs Reader ile tüm bu yazıları gerçek bir podcast yayınına dönüştürebilirsin.",
+   "captions": [
+    "Oysa *ElevenLabs* *Reader* ile",
+    "yazıları gerçek bir",
+    "*podcast* yayınına dönüştür."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "KLASİK YÖNTEM",
+     "strike": "Mekanik Okuma",
+     "good": "ELEVENLABS READER",
+     "good_sub": "Doğal Ses Deneyimi",
+     "good_items": [
+      "İnsan tonlaması",
+      "Akıcı ritim",
+      "Arka planda dinleme"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İnternetteki bir haber bültenini, PDF raporunu veya uzun bir makaleyi uygulamaya atıyorsun.",
+   "captions": [
+    "Bültenleri, *PDF* raporlarını",
+    "veya uzun *makaleleri*",
+    "uygulamaya doğrudan *aktar*."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Desteklenen İçerikler",
+     "items": [
+      {
+       "title": "Haber Bültenleri",
+       "sub": "Web bağlantıları",
+       "icon": "spark"
+      },
+      {
+       "title": "PDF Raporlar",
+       "sub": "Belge aktarımı",
+       "icon": "folder"
+      },
+      {
+       "title": "Uzun Makaleler",
+       "sub": "Anında dönüştürme",
+       "icon": "play"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yapay zekâ, insan nefesini ve vurgularını taklit ederek metni akıcı bir dille seslendiriyor.",
+   "captions": [
+    "Yapay zekâ *insan* *nefesini*",
+    "ve vurgularını *taklit* ederek",
+    "metni *akıcı* seslendiriyor."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "YAPAY ZEKÂ SESİ",
+     "highlight": "Hiper Gerçekçi Vurgu"
+    }
+   }
+  },
+  {
+   "say": "Böylece yolda yürürken veya spor yaparken sanki özel bir radyo programı dinliyorsun.",
+   "captions": [
+    "Yolda *yürürken* veya",
+    "*sporda* sanki özel bir",
+    "*radyo* programı dinliyorsun."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs Reader",
+     "tagline": "Yazıları Podcast Yap",
+     "button": "Dinlemeye Başla",
+     "sticker_top": "HER YERDE",
+     "sticker_big": "SESLİ",
+     "sticker_bottom": "ZAMAN KAZAN"
+    }
+   }
+  },
+  {
+   "say": "Biriken okuma listen artık bir podcast serisine dönüşüyor.",
+   "captions": [
+    "Biriken *okuma* *listen*",
+    "artık bir *podcast*",
+    "serisine *dönüşüyor*."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Belgeyi seç",
+      "Doğal sesi belirle",
+      "Yolda dinlemeye başla"
+     ],
+     "preview_title": "Sesli Kütüphane"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 42.93,
+ "topic": "ElevenLabs'in \"Reader App\" (Sesli Okuyucu) özelliğiyle uzun makaleleri, bültenleri veya PDF belgelerini ekrana bakmadan hiper-gerçekçi yapay zekâ sesleriyle yolda podcast dinler gibi dinlemek."
+}

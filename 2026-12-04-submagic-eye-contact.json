@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-04-submagic-eye-contact",
+ "title": "submagic-eye-contact",
+ "youtube_title": "Kameraya Bakmadan Video Çekme Taktiği 👁️",
+ "instagram_text": "Yapay zekâ ile kamera karşısında göz temasını kaybetmeden profesyonel videolar üretin. Teleprompter okurken veya ekrana kayan bakışları düzeltmek artık saniyeler sürüyor. https://submagic.co/?via=egemen-161849 aracı videonuzu analiz ederek bakışlarınızı doğrudan lense odaklar.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #içeriküreticisi #submagic",
+ "youtube_text": "Yapay zekâ ile kamera karşısında göz temasını kaybetmeden profesyonel videolar üretin. Teleprompter okurken veya ekrana kayan bakışları düzeltmek artık saniyeler sürüyor. https://submagic.co/?via=egemen-161849 aracı videonuzu analiz ederek bakışlarınızı doğrudan lense odaklar.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #içeriküreticisi #submagic #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim yapay zekâ göz teması düzeltme adımları:\n\n1. Videonu https://submagic.co/?via=egemen-161849 içine yükle\n2. Eye Contact ve Lip-Sync özelliğini aktif et\n3. Bakışların doğal şekilde kameraya odaklansın!\n\nAraç linki: https://submagic.co/?via=egemen-161849",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim yapay zekâ göz teması düzeltme adımları:\n\n1. Videonu https://submagic.co/?via=egemen-161849 içine yükle\n2. Eye Contact ve Lip-Sync özelliğini aktif et\n3. Bakışların doğal şekilde kameraya odaklansın!\n\nAraç linki: https://submagic.co/?via=egemen-161849\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Kamera karşısında prompter okurken izleyiciyle göz temasını kaybediyorsan zaman kaybediyorsun.",
+   "captions": [
+    "Kamera karşısında *prompter* okurken",
+    "göz temasını *kaybediyorsan*",
+    "*zaman* *kaybediyorsun*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "KAMERAYA",
+      "BAKMIYOR",
+      "MUSUN?"
+     ],
+     "highlight": "BAKMIYOR",
+     "stamp": "BÜYÜK HATA"
+    }
+   }
+  },
+  {
+   "say": "Eski yöntemde metni ezberlemek, sürekli çekimi baştan başlatmak ve saatlerce pratik yapmak gerekiyordu.",
+   "captions": [
+    "Eski yöntemde *metni* *ezberlemek*",
+    "ve sürekli *baştan* *çekmek*",
+    "gerekiyordu"
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Metin ezberleme",
+      "Sürekli tekrar çekim",
+      "Kayan bakışlar"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Ya da gözlerin yana kaydığı için videonun samimiyeti tamamen kayboluyordu.",
+   "captions": [
+    "Ya da *gözlerin* yana kaydığı için",
+    "videonun *samimiyeti*",
+    "tamamen *kayboluyordu*"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ÖZENSİZ",
+     "strike": "Kayan Gözler",
+     "good": "GÖZ TEMASI",
+     "good_sub": "Doğal Bakış",
+     "good_items": [
+      "Kameraya odak",
+      "Yüksek güven",
+      "Kusursuz akış"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Artık Submagic içindeki göz teması ve dudak senkronizasyonu özelliği bu sorunu çözüyor.",
+   "captions": [
+    "Artık *Submagic* özelliği",
+    "bu sorunu *tek* *tıkla*",
+    "tamamen *çözüyor*"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "AI Eye Contact",
+     "button": "Uygula",
+     "sticker_top": "YENİ ÖZELLİK",
+     "sticker_big": "GÖZ TEMASI",
+     "sticker_bottom": "Yapay Zekâ Destekli"
+    }
+   }
+  },
+  {
+   "say": "Videonuzu yüklüyorsunuz ve tek bir komutla gözlerinizi lense sabitliyorsunuz.",
+   "captions": [
+    "Videonuzu yüklüyorsunuz ve",
+    "*tek* *komutla* gözlerinizi",
+    "lense *sabitliyorsunuz*"
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Bakışları kameraya odakla",
+     "command": "/eye-contact",
+     "tag": "Submagic",
+     "wait": "Bakışlar düzeltiliyor...",
+     "done": "Göz teması sağlandı",
+     "result": "Doğal Odak"
+    }
+   }
+  },
+  {
+   "say": "Siz ekrandan metni okusanız bile yapay zekâ bakışlarınızı izleyicinin gözlerine kilitliyor.",
+   "captions": [
+    "Siz *metni* *okusanız* bile",
+    "yapay zekâ *bakışlarınızı*",
+    "izleyiciye *kilitliyor*"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "İşlem Sırası · 10 sn",
+     "screen_title": "Göz Düzeltme",
+     "steps": [
+      "Videoyu yükle",
+      "Eye Contact seç",
+      "Kameraya odaklan"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece yüzlerce içerik arasında doğrudan izleyiciyle bağ kuran profesyonel videolar çıkıyor.",
+   "captions": [
+    "Böylece *içerikler* *arasında*",
+    "bağ kuran *profesyonel*",
+    "videolar *çıkıyor*"
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "YÜZLERCE VİDEO",
+     "highlight": "KUSURSUZ GÖZ TEMASI"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 44.11,
+ "topic": "Submagic'in \"Lip-Sync & Eye Contact\" özelliğiyle videoda doğrudan kameraya bakmadığın veya prompter okuduğun anlarda gözlerini ekrana sabitleyip bakışlarını doğrudan izleyiciye odaklamak."
+}

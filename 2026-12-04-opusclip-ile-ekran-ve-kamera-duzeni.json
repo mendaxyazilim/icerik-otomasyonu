@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-04-opusclip-ile-ekran-ve-kamera-duzeni",
+ "title": "OpusClip ile Ekran ve Kamera Düzeni",
+ "youtube_title": "Yatay Oyun Videolarını Tek Tıkla Dikey Reels Yap! 🎮",
+ "instagram_text": "Yatay oyun ve ekran kayıtlarını dikey videoya dönüştürmenin en pratik yolu OpusClip düzen ayarlarıdır.\n\nKameranız ve oyun ekranınız aynı anda kayıttaysa, dikey formata geçerken manuel kırpma yapmak zorunda değilsiniz. Yapay zekâ iki alanı da algılayıp alt alta kusursuz yerleştirir. https://opus.pro/?via=egemen ile bu akışı dakikalar içinde kurabilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #opusclip #reelsipucu #otomasyon",
+ "youtube_text": "Yatay oyun ve ekran kayıtlarını dikey videoya dönüştürmenin en pratik yolu OpusClip düzen ayarlarıdır.\n\nKameranız ve oyun ekranınız aynı anda kayıttaysa, dikey formata geçerken manuel kırpma yapmak zorunda değilsiniz. Yapay zekâ iki alanı da algılayıp alt alta kusursuz yerleştirir. https://opus.pro/?via=egemen ile bu akışı dakikalar içinde kurabilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #opusclip #reelsipucu #otomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Yatay videoları dikey formata otomatik bölen araç linki aşağıda:\n\n1. Videonu yükle\n2. Aspect Ratio & Layout menüsünü aç\n3. Kamera ve ekranı alt alta seç\n\nAraç linki: https://opus.pro/?via=egemen",
+ "first_comment": "Selam! 👋 Yatay videoları dikey formata otomatik bölen araç linki aşağıda:\n\n1. Videonu yükle\n2. Aspect Ratio & Layout menüsünü aç\n3. Kamera ve ekranı alt alta seç\n\nAraç linki: https://opus.pro/?via=egemen\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Yatay oyun videolarını dikey format için elle kırpmaktan yoruldun mu?",
+   "captions": [
+    "*Yatay* *oyun* videolarını",
+    "dikey için *elle* *kırpmaktan*",
+    "yoruldun mu?"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "YATAY VİDEODAN",
+      "DİKEY SHORTS"
+     ],
+     "highlight": "DİKEY SHORTS",
+     "stamp": "OTOMATİK"
+    }
+   }
+  },
+  {
+   "say": "Kamera ve oyun ekranını tek tıkla üst üste getirebilirsin.",
+   "captions": [
+    "*Kamera* ve *ekranı*",
+    "tek tıkla *üst* *üste*",
+    "getirebilirsin."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ZAMAN KAYBI",
+     "strike": "Manuel Maskeleme",
+     "good": "AKILLI YERLEŞİM",
+     "good_sub": "Otomatik Ayırma",
+     "good_items": [
+      "Yüz Algılama",
+      "Ekran Takibi",
+      "Dikey Uyum"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İlk adım, yatay videonu OpusClip içine yüklemek.",
+   "captions": [
+    "*İlk* *adım*,",
+    "videonu *OpusClip* *içine*",
+    "yüklemek."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Akış Planı",
+     "screen_title": "Adım Bir",
+     "steps": [
+      "Video Yükleme",
+      "Düzen Seçimi",
+      "Kamera Alanı",
+      "Dışa Aktarma"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci adım, düzen ayarları menüsünden iki parçalı yerleşimi seçmek.",
+   "captions": [
+    "*İkinci* *adım*,",
+    "menüden *iki* *parçalı*",
+    "yerleşimi seçmek."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Yatay videoyu dönüştür",
+     "command": "/layout split_screen",
+     "tag": "OpusClip",
+     "wait": "Kamera ve ekran taranıyor...",
+     "done": "Düzen hazırlandı",
+     "result": "İki Parçalı Düzen"
+    }
+   }
+  },
+  {
+   "say": "Üçüncü adım, yapay zekânın yüzünü ve oyun alanını otomatik yakalamasını izlemek.",
+   "captions": [
+    "*Üçüncü* *adım*,",
+    "yüzünü ve *oyun* *alanını*",
+    "otomatik *yakalamak*."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Kamera Üstte",
+      "Oyun Altta",
+      "Otomatik Odak"
+     ],
+     "preview_title": "Dikey Önizleme"
+    }
+   }
+  },
+  {
+   "say": "Son adım, oluşturulan dikey klibi altyazılarıyla birlikte kaydetmek.",
+   "captions": [
+    "*Son* *adım*,",
+    "dikey klibi *altyazısıyla*",
+    "*kaydetmek*."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "OpusClip",
+     "tagline": "Dikey Düzen Motoru",
+     "button": "Klibi İndir",
+     "sticker_top": "KAYIT",
+     "sticker_big": "HAZIR",
+     "sticker_bottom": "Shorts Formatı"
+    }
+   }
+  },
+  {
+   "say": "Tekrarlayan kurgu işlemlerine harcadığın saatler tamamen sana kalıyor.",
+   "captions": [
+    "Tekrarlayan *kurgu* *işlemleri*",
+    "artık *sona* *eriyor*."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Elle Yeniden Boyutlandırma",
+      "Çift Katman Maskeleme",
+      "Manuel Takip"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 36.24,
+ "topic": "OpusClip'in \"Aspect Ratio & Layout\" ayarlarıyla yatay oyun veya ekran paylaşımı videolarındaki konuşmacı kamerasını ve oyun ekranını dikey formatta üst üste kusursuz yerleştirerek saniyeler içinde Shorts videosuna dönüştürmek."
+}

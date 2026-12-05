@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-04-submagic-translate-dubbing",
+ "title": "submagic-translate-dubbing",
+ "youtube_title": "Türkçe Videonu Tek Tıkla 50 Dile Çevir 🌍",
+ "instagram_text": "Yapay zekâ ile video çevirisi ve seslendirme sayesinde içeriklerinizi tek tıkla küresel kitlelere ulaştırabilirsiniz.\n\nSubmagic platformunun Translate and Dubbing özelliği, Türkçe çektiğiniz kısa videoları kendi ses tonunuzu koruyarak ve dudak hareketlerinizi eşleyerek farklı dillere dönüştürüyor.\n\nAracı incelemek için: https://submagic.co/?via=egemen-161849\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #submagic #videoçeviri #içeriküretimi #dublaj",
+ "youtube_text": "Yapay zekâ ile video çevirisi ve seslendirme sayesinde içeriklerinizi tek tıkla küresel kitlelere ulaştırabilirsiniz.\n\nSubmagic platformunun Translate and Dubbing özelliği, Türkçe çektiğiniz kısa videoları kendi ses tonunuzu koruyarak ve dudak hareketlerinizi eşleyerek farklı dillere dönüştürüyor.\n\nAracı incelemek için: https://submagic.co/?via=egemen-161849\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #submagic #videoçeviri #içeriküretimi #dublaj #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolarını tek tıkla farklı dillere çevirmek için şu adımları izleyebilirsin:\n\n1. Türkçe videonu Submagic'e yükle.\n2. Translate & Dubbing sekmesinden hedef dili seç.\n3. Kendi sesin ve dudak uyumuyla videonu dışa aktar.\n\nAracı denemek için link: https://submagic.co/?via=egemen-161849",
+ "first_comment": "Selam! 👋 Videolarını tek tıkla farklı dillere çevirmek için şu adımları izleyebilirsin:\n\n1. Türkçe videonu Submagic'e yükle.\n2. Translate & Dubbing sekmesinden hedef dili seç.\n3. Kendi sesin ve dudak uyumuyla videonu dışa aktar.\n\nAracı denemek için link: https://submagic.co/?via=egemen-161849\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Videolarını sadece Türkçe yayınlıyorsan küresel izleyicileri kaçırıyorsun, işte üç neden.",
+   "captions": [
+    "Videolarını sadece *Türkçe* yayınlıyorsan",
+    "küresel izleyicileri *kaçırıyorsun*,",
+    "işte *üç* neden."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "TEK DİLDE",
+      "KALMA"
+     ],
+     "highlight": "KALMA",
+     "stamp": "3 NEDEN"
+    }
+   }
+  },
+  {
+   "say": "Birinci madde, Submagic elli farklı dile tek tıkla çeviri yapıyor.",
+   "captions": [
+    "Birinci madde, *Submagic*",
+    "*elli* farklı dile",
+    "tek tıkla *çeviri* yapıyor."
+   ],
+   "scene": {
+    "type": "stat",
+    "params": {
+     "value": 50,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " DİL",
+     "label": "Otomatik çeviri desteği",
+     "badges": [
+      "Submagic",
+      "Global Erişim"
+     ],
+     "icon": "spark"
+    }
+   }
+  },
+  {
+   "say": "Türkçe konuştuğun videoyu İngilizce veya İspanyolcaya kolayca dönüştürebilirsin.",
+   "captions": [
+    "Türkçe konuştuğun videoyu",
+    "*İngilizce* veya *İspanyolcaya*",
+    "kolayca *dönüştürebilirsin*."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Türkçe Video",
+     "right": "İngilizce Dublaj",
+     "chips": [
+      "Hızlı Çeviri",
+      "50 Dil"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci madde, sistem senin kendi ses tonunu ve tınısını tamamen koruyor.",
+   "captions": [
+    "İkinci madde, sistem senin *kendi*",
+    "*ses* *tonunu* ve tınısını",
+    "tamamen *koruyor*."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Ses Özellikleri",
+     "items": [
+      {
+       "title": "Orijinal Tını",
+       "sub": "Kendi ses karakterin",
+       "icon": "mic"
+      },
+      {
+       "title": "Doğal Vurgu",
+       "sub": "Yapay durmayan tonlama",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yapay robot sesi yerine yabancı dili doğrudan sen konuşuyormuşsun gibi duyuluyor.",
+   "captions": [
+    "Yapay *robot* *sesi* yerine",
+    "yabancı dili doğrudan *sen*",
+    "konuşuyormuşsun gibi *duyuluyor*."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "KLASİK YÖNTEM",
+     "strike": "Mekanik Robot Sesi",
+     "good": "SUBMAGIC",
+     "good_sub": "Kendi Ses Tonun",
+     "good_items": [
+      "Doğal Tını",
+      "Akıcı Vurgu",
+      "Kişisel Ses"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü madde, ağız hareketlerini konuşulan yeni dile birebir uyduruyor.",
+   "captions": [
+    "Üçüncü madde, *ağız* *hareketlerini*",
+    "konuşulan yeni dile",
+    "birebir *uyduruyor*."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Dudak Senkronu",
+      "Kelime Uyumu",
+      "Pürüzsüz Görüntü"
+     ],
+     "preview_title": "Lip-Sync Teknolojisi"
+    }
+   }
+  },
+  {
+   "say": "Böylece videodaki dudak senkronu bozulmuyor ve izleyici yabancılık çekmiyor.",
+   "captions": [
+    "Böylece *dudak* *senkronu* bozulmuyor",
+    "ve izleyici *yabancılık* çekmiyor."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "Translate & Dubbing",
+     "button": "Dışa Aktar",
+     "sticker_top": "LIP-SYNC",
+     "sticker_big": "DOĞAL",
+     "sticker_bottom": "Eşleşti"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 37.97,
+ "topic": "Submagic'in \"Translate & Dubbing\" özelliğiyle Türkçe çektiğin kısa videoyu tek tıkla ağız hareketlerini konuşulan dile uydurarak ve kendi ses tonunu koruyarak İngilizce dahil 50 farklı dile çevirmek."
+}

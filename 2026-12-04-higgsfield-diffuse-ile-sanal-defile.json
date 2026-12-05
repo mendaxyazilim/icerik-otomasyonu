@@ -1,0 +1,185 @@
+{
+ "id": "2026-12-04-higgsfield-diffuse-ile-sanal-defile",
+ "title": "Higgsfield Diffuse ile Sanal Defile",
+ "youtube_title": "Videonuzdaki Kıyafeti Tek Tıkla Değiştirin! 👗✨",
+ "instagram_text": "Yapay zekâ ile video içi kıyafet değiştirme dönemi başladı. Artık tek bir çekimle onlarca farklı kombin ve sanal defile hazırlamak mümkün.\n\nE-ticaret ve moda içerik üreticileri için stüdyo maliyetlerini azaltan https://higgsfield.ai?fpr=egemen-b32749 Diffuse özelliğini adım adım inceledik.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #higgsfield #eticaret #moda",
+ "youtube_text": "Yapay zekâ ile video içi kıyafet değiştirme dönemi başladı. Artık tek bir çekimle onlarca farklı kombin ve sanal defile hazırlamak mümkün.\n\nE-ticaret ve moda içerik üreticileri için stüdyo maliyetlerini azaltan https://higgsfield.ai?fpr=egemen-b32749 Diffuse özelliğini adım adım inceledik.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #higgsfield #eticaret #moda #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videodaki sanal kıyafet değiştirme adımları:\n1. Higgsfield Diffuse aracını açın\n2. Model videonuzu ve değiştirmek istediğiniz kumaş veya tasarımı yükleyin\n3. Tek tıkla yeni videonuzu oluşturun\nAracı incelemek için: https://higgsfield.ai?fpr=egemen-b32749",
+ "first_comment": "Selam! 👋 Videodaki sanal kıyafet değiştirme adımları:\n1. Higgsfield Diffuse aracını açın\n2. Model videonuzu ve değiştirmek istediğiniz kumaş veya tasarımı yükleyin\n3. Tek tıkla yeni videonuzu oluşturun\nAracı incelemek için: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Çoğu kişi farklı kıyafetler göstermek için saatlerce çekim yapmak zorunda olduğunu sanıyor.",
+   "captions": [
+    "*Çoğu* *kişi* saatlerce",
+    "*çekim* yapmak zorunda sanıyor"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SAATLERCE ÇEKİM",
+      "ŞART MI?"
+     ],
+     "highlight": "ŞART MI?",
+     "stamp": "YANLIŞ BİLİNEN"
+    }
+   }
+  },
+  {
+   "say": "Oysa stüdyo kiralamak ve her elbise için yeniden kayıt almak şart değil.",
+   "captions": [
+    "Stüdyo kiralamak ve *yeniden*",
+    "*kayıt* almak şart değil"
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Saatlerce Çekim",
+      "Pahalı Stüdyolar",
+      "Sürekli Kıyafet Değişimi"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Geleneksel yöntem yerine yapay zekâ destekli video düzenleme kullanabilirsiniz.",
+   "captions": [
+    "Geleneksel yerine *yapay* *zekâ*",
+    "destekli video kullanın"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Fiziksel Çekim Günleri",
+     "good": "YENİ NESİL",
+     "good_sub": "Dijital Değişim",
+     "good_items": [
+      "Hızlı",
+      "Esnek",
+      "Sınırsız Kumaş"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Higgsfield platformundaki difüz özelliği videodaki kıyafeti anında tanıyor.",
+   "captions": [
+    "*Higgsfield* *difüz* özelliği",
+    "videodaki kıyafeti *tanıyor*"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Higgsfield Diffuse",
+     "tagline": "Video Kıyafet Değiştirici",
+     "button": "Uygula",
+     "sticker_top": "YENİ",
+     "sticker_big": "DİFÜZ",
+     "sticker_bottom": "Yapay Zekâ"
+    }
+   }
+  },
+  {
+   "say": "Süreç sadece üç basit adımdan oluşuyor.",
+   "captions": [
+    "Süreç sadece",
+    "*üç* *basit* adımdan oluşuyor"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Kıyafet Değiştirme · 1 dk",
+     "screen_title": "Higgsfield Diffuse",
+     "steps": [
+      "Model videosunu yükle",
+      "Kıyafet alanını seç",
+      "Yeni deseni yükle",
+      "Videoyu oluştur"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Modelin yürüdüğü temel bir video yüklüyorsunuz.",
+   "captions": [
+    "Modelin yürüdüğü *temel*",
+    "bir video *yüklüyorsunuz*"
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Yürüyen model videosu",
+     "command": "/kıyafet-seç",
+     "tag": "Higgsfield",
+     "wait": "Kıyafet maskeleniyor...",
+     "done": "Seçim hazır",
+     "result": "Gövde ve Elbise"
+    }
+   }
+  },
+  {
+   "say": "Ardından istediğiniz kumaş görselini veya yeni tasarımı sisteme veriyorsunuz.",
+   "captions": [
+    "İstediğiniz *kumaş* görselini",
+    "sisteme *veriyorsunuz*"
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Model Videosu",
+     "right": "Yeni Kumaş",
+     "chips": [
+      "Doku Uyumu",
+      "Işık Analizi",
+      "Hareket Takibi"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Araç hareketleri ve kırışıklıkları bozmadan tek tıkla sanal bir defile üretiyor.",
+   "captions": [
+    "Kırışıklıkları bozmadan",
+    "*sanal* *defile* hazır"
+   ],
+   "scene": {
+    "type": "offer",
+    "params": {
+     "kicker": "Sonuç",
+     "line1": "Gerçekçi Kumaş Akışı",
+     "line2": "Sıfır Ekstra Çekim",
+     "sub": "Tüm hareketler korunur",
+     "chips": [
+      "Diffuse",
+      "Higgsfield"
+     ],
+     "button": "İncele",
+     "icon": "spark"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 41.55,
+ "topic": "Higgsfield’ın \"Diffuse\" (Kıyafet Değiştirme) özelliğiyle videodaki modelin üzerindeki kıyafeti tek tıkla farklı bir kumaş, renk veya tasarımla değiştirerek saniyeler içinde sanal moda defilesi videosu üretmek."
+}
