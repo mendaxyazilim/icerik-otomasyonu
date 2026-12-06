@@ -50,20 +50,20 @@
   "Submagic'in \"Translate & Dubbing\" özelliğiyle Türkçe çektiğin kısa videoyu tek tıkla ağız hareketlerini konuşulan dile uydurarak ve kendi ses tonunu koruyarak İngilizce dahil 50 farklı dile çevirmek.",
   "OpusClip'in \"Transcript-Based Editing\" özelliğiyle üretilen kısa videodaki istemediğin kelime veya cümleleri metin dökümü üzerinden silerek videoyu saniyeler içinde yeniden kurgulamak.",
   "Higgsfield'ın \"Face Swap\" (Yüz Değiştirme) özelliğiyle tek bir portre fotoğrafını sinematik bir aksiyon veya dans videosundaki karakterin yüzüne birebir giydirerek başrolünde kendinin olduğu yapay zekâ videoları üretmek.",
-  "ElevenLabs'in \"AI Music\" (Müzik Üretici) özelliğiyle sadece sahnenin türünü ve ritmini anlatan tek bir komut yazarak videona özel telifsiz ve tam senkronize arka plan müzikleri üretmek."
+  "ElevenLabs'in \"AI Music\" (Müzik Üretici) özelliğiyle sadece sahnenin türünü ve ritmini anlatan tek bir komut yazarak videona özel telifsiz ve tam senkronize arka plan müzikleri üretmek.",
+  "Submagic'in \"Magic Transitions\" özelliğiyle konuşma videondaki sahne ve konu geçişlerine otomatik ses efektli dinamik geçiş efektleri ekleyerek izleyici kaybını önlemek."
  ],
  "filled_slots": [
-  "2026-12-06T06:00:00.000Z",
-  "2026-12-06T12:00:00.000Z",
   "2026-12-07T06:00:00.000Z",
-  "2026-12-07T12:00:00.000Z"
+  "2026-12-07T12:00:00.000Z",
+  "2026-12-08T06:00:00.000Z"
  ],
- "tool_i": 42,
+ "tool_i": 43,
  "last_style": {
-  "theme": "okyanus",
-  "pattern": "stripes",
-  "layout": "kucuk",
-  "caption": "kutu",
-  "format": "tutorial"
+  "theme": "gunbatimi",
+  "pattern": "rings",
+  "layout": "sag",
+  "caption": "ust",
+  "format": "mit"
  }
 }
