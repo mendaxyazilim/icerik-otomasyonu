@@ -51,19 +51,21 @@
   "OpusClip'in \"Transcript-Based Editing\" özelliğiyle üretilen kısa videodaki istemediğin kelime veya cümleleri metin dökümü üzerinden silerek videoyu saniyeler içinde yeniden kurgulamak.",
   "Higgsfield'ın \"Face Swap\" (Yüz Değiştirme) özelliğiyle tek bir portre fotoğrafını sinematik bir aksiyon veya dans videosundaki karakterin yüzüne birebir giydirerek başrolünde kendinin olduğu yapay zekâ videoları üretmek.",
   "ElevenLabs'in \"AI Music\" (Müzik Üretici) özelliğiyle sadece sahnenin türünü ve ritmini anlatan tek bir komut yazarak videona özel telifsiz ve tam senkronize arka plan müzikleri üretmek.",
-  "Submagic'in \"Magic Transitions\" özelliğiyle konuşma videondaki sahne ve konu geçişlerine otomatik ses efektli dinamik geçiş efektleri ekleyerek izleyici kaybını önlemek."
+  "Submagic'in \"Magic Transitions\" özelliğiyle konuşma videondaki sahne ve konu geçişlerine otomatik ses efektli dinamik geçiş efektleri ekleyerek izleyici kaybını önlemek.",
+  "OpusClip'in \"AI Curation\" (Gelişmiş Filtreleme) özelliğiyle saatler süren uzun bir yayından sadece belirli bir konuya, duyguya veya konuşmacıya ait en dikkat çekici anları prompt ile filtreleyip tek seferde viral klipler halinde çıkartmak."
  ],
  "filled_slots": [
   "2026-12-07T06:00:00.000Z",
   "2026-12-07T12:00:00.000Z",
-  "2026-12-08T06:00:00.000Z"
+  "2026-12-08T06:00:00.000Z",
+  "2026-12-08T12:00:00.000Z"
  ],
- "tool_i": 43,
+ "tool_i": 44,
  "last_style": {
-  "theme": "gunbatimi",
-  "pattern": "rings",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "mit"
+  "theme": "neon",
+  "pattern": "dots",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "hata"
  }
 }
