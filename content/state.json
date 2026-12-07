@@ -52,20 +52,20 @@
   "Higgsfield'ın \"Face Swap\" (Yüz Değiştirme) özelliğiyle tek bir portre fotoğrafını sinematik bir aksiyon veya dans videosundaki karakterin yüzüne birebir giydirerek başrolünde kendinin olduğu yapay zekâ videoları üretmek.",
   "ElevenLabs'in \"AI Music\" (Müzik Üretici) özelliğiyle sadece sahnenin türünü ve ritmini anlatan tek bir komut yazarak videona özel telifsiz ve tam senkronize arka plan müzikleri üretmek.",
   "Submagic'in \"Magic Transitions\" özelliğiyle konuşma videondaki sahne ve konu geçişlerine otomatik ses efektli dinamik geçiş efektleri ekleyerek izleyici kaybını önlemek.",
-  "OpusClip'in \"AI Curation\" (Gelişmiş Filtreleme) özelliğiyle saatler süren uzun bir yayından sadece belirli bir konuya, duyguya veya konuşmacıya ait en dikkat çekici anları prompt ile filtreleyip tek seferde viral klipler halinde çıkartmak."
+  "OpusClip'in \"AI Curation\" (Gelişmiş Filtreleme) özelliğiyle saatler süren uzun bir yayından sadece belirli bir konuya, duyguya veya konuşmacıya ait en dikkat çekici anları prompt ile filtreleyip tek seferde viral klipler halinde çıkartmak.",
+  "Higgsfield'ın \"Model Switcher\" özelliğiyle aynı sahne komutunu tek ekranda Kling, Veo ve Seedance gibi farklı yapay zekâ motorlarına aynı anda ürettirip sonuçları yan yana kıyaslayarak en kusursuz sinematik çıktıyı seçmek."
  ],
  "filled_slots": [
-  "2026-12-07T06:00:00.000Z",
-  "2026-12-07T12:00:00.000Z",
   "2026-12-08T06:00:00.000Z",
-  "2026-12-08T12:00:00.000Z"
+  "2026-12-08T12:00:00.000Z",
+  "2026-12-09T06:00:00.000Z"
  ],
- "tool_i": 44,
+ "tool_i": 45,
  "last_style": {
-  "theme": "neon",
-  "pattern": "dots",
-  "layout": "kucuk",
-  "caption": "kutu",
-  "format": "hata"
+  "theme": "gunbatimi",
+  "pattern": "rings",
+  "layout": "sag",
+  "caption": "ust",
+  "format": "liste"
  }
 }
