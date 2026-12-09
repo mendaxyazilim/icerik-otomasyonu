@@ -55,19 +55,19 @@
   "OpusClip'in \"AI Curation\" (Gelişmiş Filtreleme) özelliğiyle saatler süren uzun bir yayından sadece belirli bir konuya, duyguya veya konuşmacıya ait en dikkat çekici anları prompt ile filtreleyip tek seferde viral klipler halinde çıkartmak.",
   "Higgsfield'ın \"Model Switcher\" özelliğiyle aynı sahne komutunu tek ekranda Kling, Veo ve Seedance gibi farklı yapay zekâ motorlarına aynı anda ürettirip sonuçları yan yana kıyaslayarak en kusursuz sinematik çıktıyı seçmek.",
   "ElevenLabs'in \"AI Dubbing\" (Video Dublajı) özelliğiyle YouTube veya Shorts videonu kendi ses tonunu ve arka plan seslerini birebir koruyarak 29 farklı dilde profesyonelce dublajlatıp küresel izleyiciye sunmak.",
-  "Submagic'in \"AI B-Roll & Memes\" özelliğiyle konuşma videonda anlattığın anahtar kelimeleri analiz ettirip doğru saniyelerde konuya tam uyan viral GIF'leri, stok videoları ve komik meme animasyonlarını tek tıkla aralara eklemek."
+  "Submagic'in \"AI B-Roll & Memes\" özelliğiyle konuşma videonda anlattığın anahtar kelimeleri analiz ettirip doğru saniyelerde konuya tam uyan viral GIF'leri, stok videoları ve komik meme animasyonlarını tek tıkla aralara eklemek.",
+  "OpusClip'in \"AI Sound FX\" (Otomatik Ses Efektleri) özelliğiyle dikey videondaki altyazı hareketlerine, sahne geçişlerine ve vurgulu kelimelere \"whoosh\", \"ding\" veya \"pop\" gibi viral ses efektlerini ritme tam uyumlu şekilde tek tıkla yerleştirmek."
  ],
  "filled_slots": [
-  "2026-12-09T06:00:00.000Z",
-  "2026-12-09T12:00:00.000Z",
-  "2026-12-10T06:00:00.000Z"
+  "2026-12-10T06:00:00.000Z",
+  "2026-12-10T12:00:00.000Z"
  ],
- "tool_i": 47,
+ "tool_i": 48,
  "last_style": {
-  "theme": "gunbatimi",
-  "pattern": "dots",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "once_sonra"
+  "theme": "mint",
+  "pattern": "stripes",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "liste"
  }
 }
