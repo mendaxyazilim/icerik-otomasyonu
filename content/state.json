@@ -56,18 +56,20 @@
   "Higgsfield'ın \"Model Switcher\" özelliğiyle aynı sahne komutunu tek ekranda Kling, Veo ve Seedance gibi farklı yapay zekâ motorlarına aynı anda ürettirip sonuçları yan yana kıyaslayarak en kusursuz sinematik çıktıyı seçmek.",
   "ElevenLabs'in \"AI Dubbing\" (Video Dublajı) özelliğiyle YouTube veya Shorts videonu kendi ses tonunu ve arka plan seslerini birebir koruyarak 29 farklı dilde profesyonelce dublajlatıp küresel izleyiciye sunmak.",
   "Submagic'in \"AI B-Roll & Memes\" özelliğiyle konuşma videonda anlattığın anahtar kelimeleri analiz ettirip doğru saniyelerde konuya tam uyan viral GIF'leri, stok videoları ve komik meme animasyonlarını tek tıkla aralara eklemek.",
-  "OpusClip'in \"AI Sound FX\" (Otomatik Ses Efektleri) özelliğiyle dikey videondaki altyazı hareketlerine, sahne geçişlerine ve vurgulu kelimelere \"whoosh\", \"ding\" veya \"pop\" gibi viral ses efektlerini ritme tam uyumlu şekilde tek tıkla yerleştirmek."
+  "OpusClip'in \"AI Sound FX\" (Otomatik Ses Efektleri) özelliğiyle dikey videondaki altyazı hareketlerine, sahne geçişlerine ve vurgulu kelimelere \"whoosh\", \"ding\" veya \"pop\" gibi viral ses efektlerini ritme tam uyumlu şekilde tek tıkla yerleştirmek.",
+  "Higgsfield'ın \"Camera Controls\" panelindeki dinamik açı ayarlarıyla tek bir ürün fotoğrafına 360 derece orbit, dolly zoom ve pan hareketleri vererek saniyeler içinde lüks bir e-ticaret reklam videosu üretmek."
  ],
  "filled_slots": [
   "2026-12-10T06:00:00.000Z",
-  "2026-12-10T12:00:00.000Z"
+  "2026-12-10T12:00:00.000Z",
+  "2026-12-11T06:00:00.000Z"
  ],
- "tool_i": 48,
+ "tool_i": 49,
  "last_style": {
-  "theme": "mint",
-  "pattern": "stripes",
-  "layout": "kucuk",
-  "caption": "kutu",
-  "format": "liste"
+  "theme": "gunbatimi",
+  "pattern": "rings",
+  "layout": "sag",
+  "caption": "ust",
+  "format": "senaryo"
  }
 }
