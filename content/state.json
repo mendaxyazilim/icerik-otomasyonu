@@ -61,18 +61,20 @@
   "ElevenLabs'in \"Sound Effects\" (Ses Efektleri) özelliğiyle sadece sahneyi anlatan bir metin komutu yazarak videoların, oyunların veya animasyonların için ihtiyaç duyduğun patlama, ayak sesi ya da fütüristik ambiyans seslerini telifsiz olarak saniyeler içinde üretmek.",
   "Submagic'in \"Auto Zoom\" özelliğiyle konuşma videondaki vurgulu anları ve kilit kelimeleri otomatik tespit edip dinamik yakınlaştırma-uzaklaştırma (zoom-in/zoom-out) efektleri uygulayarak videonun temposunu ve izleyici dikkatini sürekli canlı tutmak.",
   "OpusClip'in \"AI Co-Pilot\" özelliğiyle uzun videondan klip çıkarırken aramak istediğin spesifik bir konuyu veya anahtar kelimeyi yazarak yapay zekânın sadece o anlara odaklanan hedefe yönelik kısa videolar üretmesini sağlamak.",
-  "Higgsfield'ın \"Motion Control\" özelliğiyle durağan bir portre fotoğrafındaki karakterin kafa, el veya mimik hareketlerini referans bir videoyla eşleştirip saniyeler içinde gerçeğinden ayırt edilemeyen dinamik konuşma ve tepki videoları üretmek."
+  "Higgsfield'ın \"Motion Control\" özelliğiyle durağan bir portre fotoğrafındaki karakterin kafa, el veya mimik hareketlerini referans bir videoyla eşleştirip saniyeler içinde gerçeğinden ayırt edilemeyen dinamik konuşma ve tepki videoları üretmek.",
+  "ElevenLabs'in \"Voice Design\" özelliğiyle yaş, cinsiyet, aksan ve tonlama tercihlerini seçip metin komutu girerek sıfırdan tamamen benzersiz bir yapay zekâ karakter sesi tasarlamak."
  ],
  "filled_slots": [
   "2026-12-12T12:00:00.000Z",
-  "2026-12-13T06:00:00.000Z"
+  "2026-12-13T06:00:00.000Z",
+  "2026-12-13T12:00:00.000Z"
  ],
- "tool_i": 53,
+ "tool_i": 54,
  "last_style": {
-  "theme": "neon",
-  "pattern": "grid",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "liste"
+  "theme": "mint",
+  "pattern": "stripes",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "hata"
  }
 }
