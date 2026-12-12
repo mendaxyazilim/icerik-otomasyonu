@@ -60,19 +60,19 @@
   "Higgsfield'ın \"Camera Controls\" panelindeki dinamik açı ayarlarıyla tek bir ürün fotoğrafına 360 derece orbit, dolly zoom ve pan hareketleri vererek saniyeler içinde lüks bir e-ticaret reklam videosu üretmek.",
   "ElevenLabs'in \"Sound Effects\" (Ses Efektleri) özelliğiyle sadece sahneyi anlatan bir metin komutu yazarak videoların, oyunların veya animasyonların için ihtiyaç duyduğun patlama, ayak sesi ya da fütüristik ambiyans seslerini telifsiz olarak saniyeler içinde üretmek.",
   "Submagic'in \"Auto Zoom\" özelliğiyle konuşma videondaki vurgulu anları ve kilit kelimeleri otomatik tespit edip dinamik yakınlaştırma-uzaklaştırma (zoom-in/zoom-out) efektleri uygulayarak videonun temposunu ve izleyici dikkatini sürekli canlı tutmak.",
-  "OpusClip'in \"AI Co-Pilot\" özelliğiyle uzun videondan klip çıkarırken aramak istediğin spesifik bir konuyu veya anahtar kelimeyi yazarak yapay zekânın sadece o anlara odaklanan hedefe yönelik kısa videolar üretmesini sağlamak."
+  "OpusClip'in \"AI Co-Pilot\" özelliğiyle uzun videondan klip çıkarırken aramak istediğin spesifik bir konuyu veya anahtar kelimeyi yazarak yapay zekânın sadece o anlara odaklanan hedefe yönelik kısa videolar üretmesini sağlamak.",
+  "Higgsfield'ın \"Motion Control\" özelliğiyle durağan bir portre fotoğrafındaki karakterin kafa, el veya mimik hareketlerini referans bir videoyla eşleştirip saniyeler içinde gerçeğinden ayırt edilemeyen dinamik konuşma ve tepki videoları üretmek."
  ],
  "filled_slots": [
-  "2026-12-11T12:00:00.000Z",
-  "2026-12-12T06:00:00.000Z",
-  "2026-12-12T12:00:00.000Z"
+  "2026-12-12T12:00:00.000Z",
+  "2026-12-13T06:00:00.000Z"
  ],
- "tool_i": 52,
+ "tool_i": 53,
  "last_style": {
-  "theme": "gunbatimi",
-  "pattern": "rings",
-  "layout": "kucuk",
-  "caption": "kutu",
-  "format": "mit"
+  "theme": "neon",
+  "pattern": "grid",
+  "layout": "sag",
+  "caption": "ust",
+  "format": "liste"
  }
 }
