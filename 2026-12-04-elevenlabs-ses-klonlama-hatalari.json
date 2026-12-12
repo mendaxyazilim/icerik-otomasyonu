@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-04-elevenlabs-ses-klonlama-hatalari",
+ "title": "elevenlabs-ses-klonlama-hatalari",
+ "youtube_title": "1 Dakikada Kendi Sesini Klonla! (En Sık Yapılan Hatalar) 🎙️",
+ "instagram_text": "ElevenLabs ile kendi sesini klonlayıp tüm videolarında kullanabilirsin. Mikrofon karşısında saatlerce konuşmak yerine sadece bir dakikalık temiz bir ses kaydıyla kendi yapay zekâ ses modelini üretmek mümkün. Bu süreçte yapılan en büyük hataları ve doğru adımları adım adım anlattık. Aracın bağlantısı: https://try.elevenlabs.io/ltkcv8jbeob1\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #sesklonlama #icerikureticisi",
+ "youtube_text": "ElevenLabs ile kendi sesini klonlayıp tüm videolarında kullanabilirsin. Mikrofon karşısında saatlerce konuşmak yerine sadece bir dakikalık temiz bir ses kaydıyla kendi yapay zekâ ses modelini üretmek mümkün. Bu süreçte yapılan en büyük hataları ve doğru adımları adım adım anlattık. Aracın bağlantısı: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #sesklonlama #icerikureticisi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim ses klonlama adımları:\n1. Sessiz bir ortamda mikrofona bir dakikalık doğal konuşma kaydet.\n2. ElevenLabs Instant Voice Cloning alanına yükle.\n3. İstediğin metni kendi yapay zekâ sesinle tek tıkla seslendir.\n\nAraç linki: https://try.elevenlabs.io/ltkcv8jbeob1",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim ses klonlama adımları:\n1. Sessiz bir ortamda mikrofona bir dakikalık doğal konuşma kaydet.\n2. ElevenLabs Instant Voice Cloning alanına yükle.\n3. İstediğin metni kendi yapay zekâ sesinle tek tıkla seslendir.\n\nAraç linki: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Her video için mikrofona saatlerce konuşuyorsan dur.",
+   "captions": [
+    "Her video için",
+    "mikrofona *saatlerce*",
+    "*konuşuyorsan* *dur*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SAATLERCE",
+      "KAYIT ALMA"
+     ],
+     "highlight": "KAYIT ALMA",
+     "stamp": "DUR"
+    }
+   }
+  },
+  {
+   "say": "Çoğu kişi ses klonlarken arka plan gürültüsü olan uzun kayıtlar yüklüyor.",
+   "captions": [
+    "Çoğu kişi ses klonlarken",
+    "*gürültülü* ve uzun",
+    "kayıtlar yüklüyor"
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Gürültülü ortam",
+      "Yankılı oda",
+      "Saatlerce kayıt"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bu da yapay zekanın robotik ve boğuk ses üretmesine yol açıyor.",
+   "captions": [
+    "Bu da yapay zekanın",
+    "*robotik* ve *boğuk*",
+    "ses üretmesine yol açıyor"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "YANLIŞ KAYIT",
+     "strike": "Yankılı ve dip sesli",
+     "good": "TEMİZ SES",
+     "good_sub": "Doğal tonlama",
+     "good_items": [
+      "Net artikülasyon",
+      "Sessiz ortam",
+      "Doğal vurgu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Doğru yöntem için ElevenLabs platformuna gir.",
+   "captions": [
+    "Doğru yöntem için",
+    "*ElevenLabs* platformuna gir"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs",
+     "tagline": "Instant Voice Cloning",
+     "button": "Klonla",
+     "sticker_top": "YAPAY ZEKÂ",
+     "sticker_big": "SES",
+     "sticker_bottom": "Hızlı Kurulum"
+    }
+   }
+  },
+  {
+   "say": "Sessiz bir odada mikrofona sadece bir dakika boyunca doğal ses tonunla konuş.",
+   "captions": [
+    "Sessiz bir odada",
+    "sadece *1* *dakika*",
+    "doğal sesinle konuş"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "Sessiz bir odada"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Instant Voice Cloning seçeneğine bu kaydı yükleyip modelini oluştur.",
+   "captions": [
+    "*Voice* *Cloning* seçeneğine",
+    "bu kaydı yükle ve",
+    "*modelini* oluştur"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Klonlama Adımları",
+     "screen_title": "Voice Lab",
+     "steps": [
+      "Kaydı yükle",
+      "Klonu başlat",
+      "Sesin hazır"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Artık hazırladığın tüm metinleri kendi sesinle anında sese dönüştürebilirsin.",
+   "captions": [
+    "Artık tüm metinleri",
+    "*kendi* *sesinle*",
+    "anında sese dönüştür"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Neler Değişiyor?",
+     "items": [
+      {
+       "title": "Kamera yok",
+       "sub": "Mikrofon başında bekleme",
+       "icon": "spark"
+      },
+      {
+       "title": "Tek tık metin",
+       "sub": "Doğrudan kendi sesin",
+       "icon": "bolt"
+      },
+      {
+       "title": "Hızlı üretim",
+       "sub": "Sıfır kayıt süresi",
+       "icon": "check"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 33.98,
+ "topic": "ElevenLabs'in \"Instant Voice Cloning\" özelliğiyle mikrofona okuyacağın sadece 1 dakikalık ses kaydından kendi sesinin birebir yapay zekâ kopyasını çıkarıp dilediğin metni kendi sesinle okutmak."
+}

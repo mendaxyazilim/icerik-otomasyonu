@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-08-submagic-broll-meme-otomasyonu",
+ "title": "submagic-broll-meme-otomasyonu",
+ "youtube_title": "Videolarına Otomatik B-Roll ve Meme Ekleme Taktiği 🎬",
+ "instagram_text": "Yapay zekâ ile videolara otomatik B-roll ve meme ekleyerek kurgu sürecini hızlandırabilirsiniz.\n\nKonuşma videolarında dinamizmi artırmak için tek tek stok video veya komik animasyon aramak saatlerinizi alabilir. Submagic, sesinizi analiz ederek anlattığınız konuya en uygun sahneleri doğru saniyelerde videonuza yerleştiriyor.\n\nAracı incelemek için: https://submagic.co/?via=egemen-161849\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #submagic #otomasyon #içeriküretimi",
+ "youtube_text": "Yapay zekâ ile videolara otomatik B-roll ve meme ekleyerek kurgu sürecini hızlandırabilirsiniz.\n\nKonuşma videolarında dinamizmi artırmak için tek tek stok video veya komik animasyon aramak saatlerinizi alabilir. Submagic, sesinizi analiz ederek anlattığınız konuya en uygun sahneleri doğru saniyelerde videonuza yerleştiriyor.\n\nAracı incelemek için: https://submagic.co/?via=egemen-161849\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #submagic #otomasyon #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolarına tek tıkla otomatik B-roll, stok video ve meme eklemek için adımlar:\n\n1. https://submagic.co/?via=egemen-161849 üzerinde videonu yükle.\n2. AI B-Roll & Memes özelliğini aktif et.\n3. Yapay zekânın yerleştirdiği sahneleri onaylayıp dışa aktar.",
+ "first_comment": "Selam! 👋 Videolarına tek tıkla otomatik B-roll, stok video ve meme eklemek için adımlar:\n\n1. https://submagic.co/?via=egemen-161849 üzerinde videonu yükle.\n2. AI B-Roll & Memes özelliğini aktif et.\n3. Yapay zekânın yerleştirdiği sahneleri onaylayıp dışa aktar.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Konuşma videolarına tek tek stok video arıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Konuşma* *videolarına* tek tek",
+    "*stok* *video* arıyorsan",
+    "*zaman* kaybediyorsun."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "STOK VİDEO",
+      "ARAMAYI BIRAK"
+     ],
+     "highlight": "BIRAK",
+     "stamp": "ESKİ YÖNTEM"
+    }
+   }
+  },
+  {
+   "say": "Eskiden siteleri gezer, doğru meme animasyonunu bulur ve kurgu programında dakikalarca uğraşırdın.",
+   "captions": [
+    "Eskiden *siteleri* gezer,",
+    "doğru *meme* animasyonunu bulur,",
+    "dakikalarca *uğraşırdın.*"
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Saatlerce stok aramak",
+      "Tek tek meme eşlemek",
+      "Karmaşık kurgu kanalları"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Artık konuşmanı dinleyip doğru saniyelere görsel yerleştiren yapay zekâ var.",
+   "captions": [
+    "Artık konuşmanı *dinleyip*",
+    "doğru *saniyelere* görsel",
+    "yerleştiren *yapay* *zekâ* var."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "MANUEL MONTAJ",
+     "strike": "Saatler süren arama",
+     "good": "YAPAY ZEKÂ",
+     "good_sub": "Otomatik Analiz",
+     "good_items": [
+      "Akıllı Eşleşme",
+      "Viral B-Roll",
+      "Hızlı Kurgu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunun için Submagic aracını kullanıyoruz.",
+   "captions": [
+    "Bunun için *Submagic*",
+    "aracını *kullanıyoruz.*"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "AI Video Editor",
+     "button": "Projeyi Aç",
+     "sticker_top": "OTOMATİK",
+     "sticker_big": "B-ROLL",
+     "sticker_bottom": "VİRAL KURGU"
+    }
+   }
+  },
+  {
+   "say": "Ham videonu sisteme yüklediğinde yapay zekâ sesini kelime kelime inceliyor.",
+   "captions": [
+    "Ham videonu *yüklediğinde*",
+    "sesini *kelime* *kelime*",
+    "yapay zekâ *inceliyor.*"
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Videoyu analiz et",
+     "command": "/ai-transcribe",
+     "tag": "Submagic",
+     "wait": "Kelimeler taranıyor...",
+     "done": "Analiz tamamlandı",
+     "result": "Zaman kodları hazır"
+    }
+   }
+  },
+  {
+   "say": "Vurguladığın anahtar kelimelere en uygun stok sahneleri ve eğlenceli animasyonları anında bağlıyor.",
+   "captions": [
+    "Anahtar kelimelere *uygun*",
+    "*stok* *sahneleri* ve",
+    "animasyonları *anında* *bağlıyor.*"
+   ],
+   "scene": {
+    "type": "terminal",
+    "params": {
+     "title": "Submagic AI Processing",
+     "lines": [
+      "Konuşma metni tarandı",
+      "✓ Viral stok videolar seçildi",
+      "✓ Komik gifler eşleştirildi"
+     ],
+     "typed": "render --auto-b-roll"
+    }
+   }
+  },
+  {
+   "say": "Böylece tek tıkla konuşmanla senkronize B-roll içerikleri eklenmiş oluyor.",
+   "captions": [
+    "Böylece *tek* *tıkla*",
+    "senkronize *B-roll* *içerikleri*",
+    "eklenmiş *oluyor.*"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "İşlem Adımları",
+     "screen_title": "Kurgu",
+     "steps": [
+      "Videoyu yükle",
+      "AI B-Roll seç",
+      "Tek tıkla ekle"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İzleyicinin dikkatini sürekli canlı tutan dinamik bir video elde ediyorsun.",
+   "captions": [
+    "Dikkati *sürekli* canlı tutan",
+    "*dinamik* bir video",
+    "elde *ediyorsun.*"
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "SIKICI KONUŞMALAR",
+     "highlight": "DİNAMİK VİDEO"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 43.51,
+ "topic": "Submagic'in \"AI B-Roll & Memes\" özelliğiyle konuşma videonda anlattığın anahtar kelimeleri analiz ettirip doğru saniyelerde konuya tam uyan viral GIF'leri, stok videoları ve komik meme animasyonlarını tek tıkla aralara eklemek."
+}

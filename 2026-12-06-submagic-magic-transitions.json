@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-06-submagic-magic-transitions",
+ "title": "submagic-magic-transitions",
+ "youtube_title": "Videoların Neden Hemen Kaydırılıyor? Çözüm Burada! 🎬",
+ "instagram_text": "Videolardaki ani konu değişimlerinde izleyiciyi ekranda tutmak için yapay zekâ destekli geçişler kullanabilirsiniz.\n\nİzleyicilerin videodan kopmasının en büyük nedenlerinden biri durağan ve sert sahne geçişleridir. Tek tek efekt ve ses aramak yerine akıllı araçlarla süreci hızlandırabilirsiniz.\n\nSubmagic'in Magic Transitions özelliği konuşma akışındaki geçiş noktalarını tespit edip otomatik ses efektli dinamik geçişler ekler: https://submagic.co/?via=egemen-161849\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #icerikuretici #submagic",
+ "youtube_text": "Videolardaki ani konu değişimlerinde izleyiciyi ekranda tutmak için yapay zekâ destekli geçişler kullanabilirsiniz.\n\nİzleyicilerin videodan kopmasının en büyük nedenlerinden biri durağan ve sert sahne geçişleridir. Tek tek efekt ve ses aramak yerine akıllı araçlarla süreci hızlandırabilirsiniz.\n\nSubmagic'in Magic Transitions özelliği konuşma akışındaki geçiş noktalarını tespit edip otomatik ses efektli dinamik geçişler ekler: https://submagic.co/?via=egemen-161849\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #icerikuretici #submagic #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolardaki kopmaları önleyen Submagic adımları:\n\n1. Videonu yükle ve yapay zekâ analizini başlat\n2. Magic Transitions seçeneğini aktif et\n3. Ses efektli geçişleri tek tıkla uygula\n\nAracı incelemek için link: https://submagic.co/?via=egemen-161849",
+ "first_comment": "Selam! 👋 Videolardaki kopmaları önleyen Submagic adımları:\n\n1. Videonu yükle ve yapay zekâ analizini başlat\n2. Magic Transitions seçeneğini aktif et\n3. Ses efektli geçişleri tek tıkla uygula\n\nAracı incelemek için link: https://submagic.co/?via=egemen-161849\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Çoğu kişi videolarının sadece kötü kanca yüzünden kaydırıldığını sanıyor.",
+   "captions": [
+    "Çoğu kişi videolarının *sadece*",
+    "*kötü* *kanca* yüzünden kaydığını sanıyor."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "Videon Neden",
+      "Kaydırılıyor?"
+     ],
+     "highlight": "Kaydırılıyor?",
+     "stamp": "YANLIŞ BİLİNEN"
+    }
+   }
+  },
+  {
+   "say": "Oysa asıl kopma iki farklı konuya geçerken yaşanan sessizlikte oluyor.",
+   "captions": [
+    "Oysa asıl kopma *iki* *farklı* konuya",
+    "geçerkenki *sessizlikte* oluyor."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Sadece kanca suçlu",
+      "Durağan geçişler",
+      "Sessiz boşluklar"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Sert kesmeler yerine akıcı ve ses efektli geçişler kullanmalısın.",
+   "captions": [
+    "Sert kesmeler yerine *akıcı* ve",
+    "*ses* *efektli* geçişler kullanmalısın."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "DURAĞAN",
+     "strike": "Sert Sahne Kesmeleri",
+     "good": "DİNAMİK AKIŞ",
+     "good_sub": "otomatik senkron",
+     "good_items": [
+      "Ses efekti",
+      "Kamera hareketi",
+      "Yüksek dikkat"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunun için Submagic editörüne konuşma videonu yüklüyorsun.",
+   "captions": [
+    "Bunun için *Submagic* editörüne",
+    "konuşma *videonu* yüklüyorsun."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "AI Video Editor",
+     "button": "Projeyi Başlat",
+     "sticker_top": "OTOMASYON",
+     "sticker_big": "AI",
+     "sticker_bottom": "VİDEO KURGU"
+    }
+   }
+  },
+  {
+   "say": "Yapay zekâ konuşmanı tarayıp cümle ve konu bitişlerini buluyor.",
+   "captions": [
+    "*Yapay* *zekâ* konuşmanı tarayıp",
+    "cümle ve *konu* *bitişlerini* buluyor."
+   ],
+   "scene": {
+    "type": "terminal",
+    "params": {
+     "title": "Submagic Analiz",
+     "lines": [
+      "Ses dalgası taranıyor...",
+      "✓ Cümle sonları belirlendi",
+      "✓ Konu geçişleri ayrıştırıldı"
+     ],
+     "typed": "magic_transitions --apply"
+    }
+   }
+  },
+  {
+   "say": "Tek tıkla Magic Transitions özelliğini aktif ediyorsun.",
+   "captions": [
+    "Tek tıkla *Magic* *Transitions*",
+    "özelliğini *aktif* ediyorsun."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Uygulama · 10 sn",
+     "screen_title": "Geçiş Ayarları",
+     "steps": [
+      "Videoyu yükle",
+      "Magic Transitions seç",
+      "Efektleri onayla"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Sahne aralarına uyumlu geçiş görseli ve ses efekti aynı anda ekleniyor.",
+   "captions": [
+    "Sahne aralarına *uyumlu* *geçiş*",
+    "ve *ses* *efekti* aynı anda ekleniyor."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Dinamik geçiş efekti",
+      "Senkronize ses efekti",
+      "İzleyici tutma gücü"
+     ],
+     "preview_title": "Geçişler Hazır"
+    }
+   }
+  },
+  {
+   "say": "Böylece videodaki akış hiç bozulmuyor ve izleyici ekranda kalıyor.",
+   "captions": [
+    "Böylece *akış* bozulmuyor",
+    "ve izleyici *ekranda* kalıyor."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "KAYDIRILAN VİDEOLAR",
+     "highlight": "İZLENEN VİDEO"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 40.55,
+ "topic": "Submagic'in \"Magic Transitions\" özelliğiyle konuşma videondaki sahne ve konu geçişlerine otomatik ses efektli dinamik geçiş efektleri ekleyerek izleyici kaybını önlemek."
+}

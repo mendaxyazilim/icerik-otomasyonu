@@ -1,0 +1,197 @@
+{
+ "id": "2026-12-07-higgsfield-model-switcher-kiyaslama",
+ "title": "higgsfield-model-switcher-kiyaslama",
+ "youtube_title": "Yapay Zekâ Videolarında En İyi Modeli Bulmanın 3 Yolu 🎬",
+ "instagram_text": "Yapay zekâ video üretiminde farklı modelleri tek ekranda kıyaslayarak en kusursuz sinematik sonucu seçebilirsiniz.\n\nHiggsfield platformunun sunduğu Model Switcher özelliği sayesinde Kling, Veo ve Seedance gibi önde gelen motorları aynı sahne komutuyla yan yana test etmek mümkün hale geliyor.\n\nAraç bağlantısı: https://higgsfield.ai?fpr=egemen-b32749\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #higgsfield #yapayzekavideo",
+ "youtube_text": "Yapay zekâ video üretiminde farklı modelleri tek ekranda kıyaslayarak en kusursuz sinematik sonucu seçebilirsiniz.\n\nHiggsfield platformunun sunduğu Model Switcher özelliği sayesinde Kling, Veo ve Seedance gibi önde gelen motorları aynı sahne komutuyla yan yana test etmek mümkün hale geliyor.\n\nAraç bağlantısı: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #higgsfield #yapayzekavideo #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda anlattığım Higgsfield özelliklerini denemek için:\n\n1. Tek bir sahne komutu yazın\n2. Model Switcher üzerinden Kling, Veo veya Seedance seçin\n3. Yan yana kıyaslayıp en iyi çıktıyı indirin\n\nPlatform linki: https://higgsfield.ai?fpr=egemen-b32749",
+ "first_comment": "Selam! 👋 Videoda anlattığım Higgsfield özelliklerini denemek için:\n\n1. Tek bir sahne komutu yazın\n2. Model Switcher üzerinden Kling, Veo veya Seedance seçin\n3. Yan yana kıyaslayıp en iyi çıktıyı indirin\n\nPlatform linki: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Tek bir video motoruna bağlı kalarak saatler kaybediyorsun.",
+   "captions": [
+    "*Tek* bir *video* motoruna",
+    "bağlı kalarak *saatler* kaybediyorsun."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "TEK BİR MODELLE",
+      "VAKİT KAYBETME"
+     ],
+     "highlight": "VAKİT",
+     "stamp": "HATA"
+    }
+   }
+  },
+  {
+   "say": "Higgsfield ile en iyi sinematik çıktıyı seçmenin üç yolu var.",
+   "captions": [
+    "*Higgsfield* ile en iyi *çıktıyı*",
+    "seçmenin *üç* yolu var."
+   ],
+   "scene": {
+    "type": "stat",
+    "params": {
+     "value": 3,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "label": "Kusursuz çıktı adımı",
+     "badges": [
+      "Kling",
+      "Veo",
+      "Seedance"
+     ],
+     "icon": "spark"
+    }
+   }
+  },
+  {
+   "say": "Birincisi, aynı sahne komutunu tek seferde hazırlamak.",
+   "captions": [
+    "*Birincisi,* aynı sahne *komutunu*",
+    "tek seferde *hazırlamak.*"
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Sinematik gece çekimi, yağmurlu sokak",
+     "command": "/generate scene",
+     "tag": "Higgsfield",
+     "wait": "Komut hazırlanıyor...",
+     "done": "Sahne hazır",
+     "result": "Ortak Prompt"
+    }
+   }
+  },
+  {
+   "say": "Ayrı pencereler açıp komutu kopyalayıp yapıştırmakla uğraşmıyorsun.",
+   "captions": [
+    "*Ayrı* pencereler açıp",
+    "*yapıştırmakla* uğraşmıyorsun."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Sekmeler arası geçiş",
+      "Tekrar tekrar prompt girme",
+      "Ayrı ayrı render bekleme"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkincisi, Model Switcher ile Kling, Veo ve Seedance modellerini seçmek.",
+   "captions": [
+    "*İkincisi,* Model Switcher ile",
+    "*farklı* motorları *seçmek.*"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Desteklenen Modeller",
+     "items": [
+      {
+       "title": "Kling",
+       "sub": "Fizik ve hareket",
+       "icon": "play"
+      },
+      {
+       "title": "Veo",
+       "sub": "Sinematik ışık",
+       "icon": "spark"
+      },
+      {
+       "title": "Seedance",
+       "sub": "Dinamik kamera",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Tüm bu motorlar sahneyi aynı anda işlemeye başlar.",
+   "captions": [
+    "*Tüm* bu motorlar",
+    "sahneyi *aynı* *anda* işler."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Tek Komut",
+     "right": "3 Farklı Motor",
+     "chips": [
+      "Kling",
+      "Veo",
+      "Seedance"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncüsü, üretilen sonuçları tek ekranda yan yana kıyaslamak.",
+   "captions": [
+    "*Üçüncüsü,* üretilen *sonuçları*",
+    "yan yana *kıyaslamak.*"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Farklı sitelerde tek tek dene",
+     "good": "HIGGSFIELD",
+     "good_sub": "Tek ekranda karşılaştır",
+     "good_items": [
+      "Yan yana izleme",
+      "Detay kontrolü",
+      "Işık kıyası",
+      "En iyi açıyı seç"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Işık, kamera açısı ve doku olarak en kusursuz kareyi anında seçiyorsun.",
+   "captions": [
+    "*En* *kusursuz* kareyi",
+    "anında *seçiyorsun.*"
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Promptı tek ekrana yaz",
+      "Modelleri eşzamanlı çalıştır",
+      "En sinematik çıktıyı al"
+     ],
+     "preview_title": "Sinematik AI Video"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 35.59,
+ "topic": "Higgsfield'ın \"Model Switcher\" özelliğiyle aynı sahne komutunu tek ekranda Kling, Veo ve Seedance gibi farklı yapay zekâ motorlarına aynı anda ürettirip sonuçları yan yana kıyaslayarak en kusursuz sinematik çıktıyı seçmek."
+}

@@ -1,0 +1,177 @@
+{
+ "id": "2026-11-29-submagic-auto-music",
+ "title": "submagic-auto-music",
+ "youtube_title": "Videolarına Müzik Seçip Ses Ayarlamaktan Kurtulun 🎵",
+ "instagram_text": "Yapay zekâ ile videonuza en uygun arka plan müziğini saniyeler içinde ekleyin.\n\nVideolara doğru arka plan müziğini bulmak ve konuşma anlarında sesi tek tek kısmak içerik üreticilerinin en çok vakit kaybettiği işlerden biri. Submagic'in Auto Music özelliği, konuşmanın duygusunu ve ritmini analiz ederek telifsiz parçayı otomatik ekliyor ve ses seviyesini konuşma anlarında kendisi kısıyor.\n\nİçeriğinizi dakikalar içinde yayına hazırlamak için https://submagic.co/?via=egemen-161849 aracını inceleyebilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #submagic #otomasyon",
+ "youtube_text": "Yapay zekâ ile videonuza en uygun arka plan müziğini saniyeler içinde ekleyin.\n\nVideolara doğru arka plan müziğini bulmak ve konuşma anlarında sesi tek tek kısmak içerik üreticilerinin en çok vakit kaybettiği işlerden biri. Submagic'in Auto Music özelliği, konuşmanın duygusunu ve ritmini analiz ederek telifsiz parçayı otomatik ekliyor ve ses seviyesini konuşma anlarında kendisi kısıyor.\n\nİçeriğinizi dakikalar içinde yayına hazırlamak için https://submagic.co/?via=egemen-161849 aracını inceleyebilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #submagic #otomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videodaki adımların özeti:\n\n1. Videonu yükle ve yapay zekânın ses ritmini analiz etmesini bekle.\n2. Auto Music seçeneğiyle içeriğin duygusuna uygun telifsiz müziği tek tıkla ekle.\n3. Konuşma başladığında müziğin otomatik kısılmasını izle ve videonu indir.\n\nAracı incelemek için: https://submagic.co/?via=egemen-161849",
+ "first_comment": "Selam! 👋 Videodaki adımların özeti:\n\n1. Videonu yükle ve yapay zekânın ses ritmini analiz etmesini bekle.\n2. Auto Music seçeneğiyle içeriğin duygusuna uygun telifsiz müziği tek tıkla ekle.\n3. Konuşma başladığında müziğin otomatik kısılmasını izle ve videonu indir.\n\nAracı incelemek için: https://submagic.co/?via=egemen-161849\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Arka plan müziği aramak için saatler harcıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Arka* *plan* müziği aramak için",
+    "saatler harcıyorsan *zaman* *kaybediyorsun*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "MÜZİK ARAMAYI",
+      "BIRAK"
+     ],
+     "highlight": "MÜZİK",
+     "stamp": "VAKİT KAYBI"
+    }
+   }
+  },
+  {
+   "say": "Bir içerik üreticisi düşün, videosunu kaydediyor ama montaj başında tıkanıyor.",
+   "captions": [
+    "Bir *içerik* *üreticisi* düşün,",
+    "montaj başında *tıkanıp* kalıyor."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "HER GÜN AYNI SORUN",
+     "highlight": "Kurguda Tıkananlar"
+    }
+   }
+  },
+  {
+   "say": "Doğru müziği bulmak ayrı dert, konuşurken sesini kısmak ayrı uğraş.",
+   "captions": [
+    "*Doğru* *müziği* bulmak dert,",
+    "sesi kısmak *ayrı* *uğraş*."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Müzik kütüphanesinde kaybolmak",
+      "Ses seviyesini elle kısmak"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bu noktada devreye Submagic giriyor.",
+   "captions": [
+    "Bu noktada devreye",
+    "*Submagic* giriyor."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "Yapay Zekâ Video Editörü",
+     "button": "Projeyi Aç",
+     "sticker_top": "OTOMATİK",
+     "sticker_big": "SES",
+     "sticker_bottom": "KOLAY KURGU"
+    }
+   }
+  },
+  {
+   "say": "Sistem, videoyu yüklediğin anda konuşmanın ritmini ve duygusunu tarıyor.",
+   "captions": [
+    "Sistem videonun *ritmini*",
+    "ve *duygusunu* anında tarıyor."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Videoma uygun müzik bul",
+     "command": "/analiz",
+     "tag": "Submagic AI",
+     "wait": "Konuşma tonu inceleniyor",
+     "done": "Duygu tespit edildi",
+     "result": "Dinamik Ritim"
+    }
+   }
+  },
+  {
+   "say": "Auto Music özelliğiyle en uygun telifsiz müziği kendisi seçip yerleştiriyor.",
+   "captions": [
+    "*Auto* *Music* özelliğiyle",
+    "en uygun *telifsiz* *müziği* seçiyor."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Otomatik Adımlar",
+     "items": [
+      {
+       "title": "Duygu Analizi",
+       "sub": "Videoya uygun ton",
+       "icon": "spark"
+      },
+      {
+       "title": "Telifsiz Parça",
+       "sub": "Telif riski yok",
+       "icon": "lock"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üstelik sen konuşurken müzik sesini otomatik kısıp aralarda tekrar yükseltiyor.",
+   "captions": [
+    "Sen konuşurken *sesi* *kısıyor*,",
+    "boşluklarda *tekrar* *yükseltiyor*."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Konuşma Sesi",
+     "right": "Arka Plan Müziği",
+     "chips": [
+      "Akıllı Denge",
+      "Oto Kısma",
+      "Net Vokal"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece saatler süren manuel ses ayarı saniyeler içinde tamamlanıyor.",
+   "captions": [
+    "Saatler süren *ses* *ayarı*",
+    "*saniyeler* *içinde* tamamlanıyor."
+   ],
+   "scene": {
+    "type": "calendar",
+    "params": {
+     "top": "KURGU SÜRESİ",
+     "big": "1",
+     "unit": "DAKİKA",
+     "note": "Yayına hazır video",
+     "banner": "Zaman Kazandıran Çözüm"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 40.87,
+ "topic": "Submagic'in \"Auto Music\" özelliğiyle videondaki duyguya ve konuşma ritmine en uygun telifsiz arka plan müziğini seçip ses seviyesini konuşma anlarında otomatik kısarak videoyu saniyeler içinde yayına hazır hale getirmek."
+}

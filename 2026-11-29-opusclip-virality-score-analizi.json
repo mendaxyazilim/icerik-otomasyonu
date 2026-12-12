@@ -1,0 +1,198 @@
+{
+ "id": "2026-11-29-opusclip-virality-score-analizi",
+ "title": "opusclip-virality-score-analizi",
+ "youtube_title": "Uzun Videolardan Viral Klip Seçmenin 3 Sırrı 📈",
+ "instagram_text": "OpusClip ile uzun videolardan viral kısa videolar üretirken doğru sahneyi seçme rehberi.\n\nUzun videoları parçalara bölerken hangi klibin tutacağını tahmin etmek zor olabilir. OpusClip yapay zekâsı, her sahne için detaylı bir analiz puanı sunar.\n\nİşte bir klibin neden öne çıktığını gösteren üç temel analiz metriği. https://opus.pro/?via=egemen\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #opusclip #içeriküretimi #videootomasyon",
+ "youtube_text": "OpusClip ile uzun videolardan viral kısa videolar üretirken doğru sahneyi seçme rehberi.\n\nUzun videoları parçalara bölerken hangi klibin tutacağını tahmin etmek zor olabilir. OpusClip yapay zekâsı, her sahne için detaylı bir analiz puanı sunar.\n\nİşte bir klibin neden öne çıktığını gösteren üç temel analiz metriği. https://opus.pro/?via=egemen\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #opusclip #içeriküretimi #videootomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 OpusClip'in viral skorunu incelerken dikkat etmen gereken 3 adım:\n\n1. Kanca gücü: İlk saniyelerin merak seviyesi\n2. Akış tutarlılığı: Konunun kopmadan akması\n3. Duygu değişimi: İzleyicide tepki oluşturan anlar\n\nAracı incelemek için: https://opus.pro/?via=egemen",
+ "first_comment": "Selam! 👋 OpusClip'in viral skorunu incelerken dikkat etmen gereken 3 adım:\n\n1. Kanca gücü: İlk saniyelerin merak seviyesi\n2. Akış tutarlılığı: Konunun kopmadan akması\n3. Duygu değişimi: İzleyicide tepki oluşturan anlar\n\nAracı incelemek için: https://opus.pro/?via=egemen\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Uzun videolarından rastgele klip kesiyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Rastgele* klip kesiyorsan",
+    "*zaman* kaybediyorsun."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "RASTGELE KLİP",
+      "KESMEYİ BIRAK"
+     ],
+     "highlight": "RASTGELE",
+     "stamp": "HATA"
+    }
+   }
+  },
+  {
+   "say": "OpusClip yapay zekasının viral skoru üç şeye bakar.",
+   "captions": [
+    "OpusClip yapay zekâsının",
+    "*viral* skoru *üç* şeye bakar."
+   ],
+   "scene": {
+    "type": "stat",
+    "params": {
+     "value": 3,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " KRİTER",
+     "label": "Viral Potansiyel Analizi",
+     "badges": [
+      "OpusClip",
+      "Skor"
+     ],
+     "icon": "spark"
+    }
+   }
+  },
+  {
+   "say": "Birinci madde, kanca gücü.",
+   "captions": [
+    "*Birinci* madde,",
+    "*kanca* gücü."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Analiz Kriterleri",
+     "items": [
+      {
+       "title": "1. Kanca Gücü",
+       "sub": "İlk saniyeler",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Videonun ilk saniyelerindeki merak unsuru yüksek puan almalıdır.",
+   "captions": [
+    "İlk saniyelerdeki *merak*",
+    "*yüksek* puan almalıdır."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "İLK ÜÇ SANİYE",
+     "highlight": "GÜÇLÜ KANCA"
+    }
+   }
+  },
+  {
+   "say": "İkinci madde, hikaye akışı.",
+   "captions": [
+    "*İkinci* madde,",
+    "*hikaye* *akışı*."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Giriş netliği",
+      "Gereksiz duraksamalar yok",
+      "Mantıksal bütünlük"
+     ],
+     "preview_title": "Akış Analizi"
+    }
+   }
+  },
+  {
+   "say": "Cümlenin yarım kalmadığı ve konunun dağılmadığı sahneler öne çıkar.",
+   "captions": [
+    "Konunun *dağılmadığı* sahneler",
+    "*öne* çıkar."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "KOPUK SAHNE",
+     "strike": "Yarım kalan cümleler",
+     "good": "TAM AKIŞ",
+     "good_sub": "Yüksek izlenme süresi",
+     "good_items": [
+      "Net konu",
+      "Akıcı tempo",
+      "Bütünlük"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü madde, duygu ve vurgu tepkisi.",
+   "captions": [
+    "*Üçüncü* madde,",
+    "*duygu* ve vurgu tepkisi."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "OpusClip",
+     "tagline": "Duygu Analizi",
+     "button": "Puanı Gör",
+     "sticker_top": "KRİTER 3",
+     "sticker_big": "DUYGU",
+     "sticker_bottom": "Vurgulu Anlar"
+    }
+   }
+  },
+  {
+   "say": "Ses tonundaki değişim ve şaşırtıcı anlar puanı doğrudan artırır.",
+   "captions": [
+    "Ses tonundaki *değişim*",
+    "puanı *doğrudan* artırır."
+   ],
+   "scene": {
+    "type": "chart",
+    "params": {
+     "now_label": "DÜZ ANLATI",
+     "peak_label": "YÜKSEK ENERJİ",
+     "x_label": "Süre",
+     "y_label": "Duygu"
+    }
+   }
+  },
+  {
+   "say": "Bu detaylara bakarak en yüksek potansiyelli sahneyi tek tıkla seçebilirsin.",
+   "captions": [
+    "En *yüksek* potansiyelli sahneyi",
+    "*tek* *tıkla* seçebilirsin."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Seçim Adımları",
+     "screen_title": "OpusClip Dashboard",
+     "steps": [
+      "Skor detayını aç",
+      "Kanca ve duyguyu kıyasla",
+      "En iyi sahneyi dışa aktar"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 39.09,
+ "topic": "OpusClip'in \"AI Virality Score\" analiz detaylarıyla uzun videondan çıkan kliplerin neden viral olabileceğini açıklayan kanca, akış ve duygu puanlarını inceleyerek en yüksek potansiyelli sahneyi seçmek."
+}

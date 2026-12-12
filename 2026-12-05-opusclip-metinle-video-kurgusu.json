@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-05-opusclip-metinle-video-kurgusu",
+ "title": "opusclip_metinle_video_kurgusu",
+ "youtube_title": "Video Kurgusunda Bu Hatayı Yapmayı Bırak ✂️",
+ "instagram_text": "OpusClip ile video kurgusu yaparken zaman kaybettiren hatalardan kurtulun.\n\nUzun videolardan klip çıkarırken zaman çizgisinde saniyelerce kesme noktası aramak yerine, doğrudan konuşma dökümündeki gereksiz kelimeleri silerek videonuzu anında düzenleyebilirsiniz.\n\nİçerik üretim sürecini hızlandıran araç: https://opus.pro/?via=egemen\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #içeriküreticisi #kurgu",
+ "youtube_text": "OpusClip ile video kurgusu yaparken zaman kaybettiren hatalardan kurtulun.\n\nUzun videolardan klip çıkarırken zaman çizgisinde saniyelerce kesme noktası aramak yerine, doğrudan konuşma dökümündeki gereksiz kelimeleri silerek videonuzu anında düzenleyebilirsiniz.\n\nİçerik üretim sürecini hızlandıran araç: https://opus.pro/?via=egemen\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #içeriküreticisi #kurgu #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolardaki gereksiz yerleri metin dökümünden silerek kurgulama adımları:\n\n1. https://opus.pro/?via=egemen ile uzun videoyu yükleyip kısa klipler oluştur.\n2. Transcript düzenleme ekranında istemediğin kelime veya cümleleri seçip sil tuşuna bas.\n3. Yapay zekâ kurguyu otomatik olarak güncellesin.",
+ "first_comment": "Selam! 👋 Videolardaki gereksiz yerleri metin dökümünden silerek kurgulama adımları:\n\n1. https://opus.pro/?via=egemen ile uzun videoyu yükleyip kısa klipler oluştur.\n2. Transcript düzenleme ekranında istemediğin kelime veya cümleleri seçip sil tuşuna bas.\n3. Yapay zekâ kurguyu otomatik olarak güncellesin.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Kısa video kurgularken zaman çizgisinde dakikalarca kesme noktası arıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "Kısa video kurgularken *zaman* *çizgisinde*",
+    "dakikalarca kesme noktası arıyorsan",
+    "*zaman* *kaybediyorsun.*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "ZAMAN ÇİZGİSİNDE",
+      "KAYBOLMA"
+     ],
+     "highlight": "KAYBOLMA",
+     "stamp": "HATA"
+    }
+   }
+  },
+  {
+   "say": "Yapılan ilk hata, gereksiz konuşmaları ve duraksamaları tek tek kesmeye çalışmak.",
+   "captions": [
+    "Yapılan ilk hata,",
+    "*gereksiz* *duraksamaları*",
+    "tek tek kesmeye çalışmak."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Timeline'da kesme aramak",
+      "Tek tek boşluk temizlemek",
+      "Saniyelerle boğuşmak"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci hata ise en ufak bir dil sürçmesi yüzünden bütün videoyu baştan çekmek.",
+   "captions": [
+    "İkinci hata ise bir dil sürçmesi için",
+    "*bütün* *videoyu*",
+    "baştan çekmek."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Baştan çekim yapmak",
+     "good": "YENİ YÖNTEM",
+     "good_sub": "Hızlı kurgu",
+     "good_items": [
+      "Akıcı anlatım",
+      "Sıfır tekrar"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunun yerine OpusClip kullanarak videonun metin dökümünü çıkarın.",
+   "captions": [
+    "Bunun yerine *OpusClip* kullanarak",
+    "videonun *metin* *dökümünü* çıkarın."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "OpusClip",
+     "tagline": "Metinle Video Düzenleme",
+     "button": "Klibi Aç",
+     "sticker_top": "YAPAY ZEKÂ",
+     "sticker_big": "TRANSCRIPT",
+     "sticker_bottom": "Otomatik Kurgu"
+    }
+   }
+  },
+  {
+   "say": "Araç, videoda söylediğiniz her kelimeyi ekranda bir metin belgesi gibi listeler.",
+   "captions": [
+    "Araç, söylediğiniz her kelimeyi",
+    "ekranda *metin* *belgesi* gibi listeler."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Metin Tabanlı Kurgu",
+     "items": [
+      {
+       "title": "Otomatik Altyazı",
+       "sub": "Kelimeler ekranda",
+       "icon": "mic"
+      },
+      {
+       "title": "Görsel Döküm",
+       "sub": "Tüm konuşma metni",
+       "icon": "spark"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "İstemediğiniz kelimeleri veya cümleleri sadece seçip sil tuşuna basmanız yeterli.",
+   "captions": [
+    "İstemediğiniz kelimeleri seçip",
+    "sadece *sil* *tuşuna*",
+    "basmanız yeterli."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Hızlı Adımlar",
+     "screen_title": "Metin Silme",
+     "steps": [
+      "Cümleyi seç",
+      "Sil tuşuna bas",
+      "Kurgu hazır"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yapay zekâ o kısmı videodan anında atar ve konuşma akışını kusursuz şekilde birleştirir.",
+   "captions": [
+    "Yapay zekâ o kısmı anında atar",
+    "ve *konuşma* *akışını*",
+    "kusursuz şekilde birleştirir."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Metin Silme",
+     "right": "Kusursuz Video",
+     "chips": [
+      "Hatasız Geçiş",
+      "Sıfır Boşluk"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 42.67,
+ "topic": "OpusClip'in \"Transcript-Based Editing\" özelliğiyle üretilen kısa videodaki istemediğin kelime veya cümleleri metin dökümü üzerinden silerek videoyu saniyeler içinde yeniden kurgulamak."
+}

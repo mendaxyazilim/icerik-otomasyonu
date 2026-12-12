@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-12-higgsfield-motion-control-ile-fotograflari-canland",
+ "title": "Higgsfield Motion Control ile Fotoğrafları Canlandırma",
+ "youtube_title": "Fotoğrafı Videoya Dönüştüren 3 Basit Adım 🎬",
+ "instagram_text": "Durağan bir portre fotoğrafını referans video ile saniyeler içinde canlandırmak artık çok kolay. Higgsfield platformundaki Motion Control özelliği sayesinde kendi hareketlerinizi veya bir mimik videosunu tek bir fotoğrafla eşleştirebilirsiniz. Kamera karşısına geçmeden içerik üretmek isteyenler için pratik bir iş akışı sunuyor: https://higgsfield.ai?fpr=egemen-b32749\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #higgsfield #videoüretimi #içeriküretimi",
+ "youtube_text": "Durağan bir portre fotoğrafını referans video ile saniyeler içinde canlandırmak artık çok kolay. Higgsfield platformundaki Motion Control özelliği sayesinde kendi hareketlerinizi veya bir mimik videosunu tek bir fotoğrafla eşleştirebilirsiniz. Kamera karşısına geçmeden içerik üretmek isteyenler için pratik bir iş akışı sunuyor: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #higgsfield #videoüretimi #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımlar özetle şöyle:\n\n1. Net bir portre fotoğrafı seç.\n2. Hareket veya mimik içeren bir referans video yükle.\n3. Higgsfield Motion Control ile ikisini eşleştir.\n\nAraca buradan ulaşabilirsin: https://higgsfield.ai?fpr=egemen-b32749",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımlar özetle şöyle:\n\n1. Net bir portre fotoğrafı seç.\n2. Hareket veya mimik içeren bir referans video yükle.\n3. Higgsfield Motion Control ile ikisini eşleştir.\n\nAraca buradan ulaşabilirsin: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Kamera karşısına geçmeden video üretmek için üç kritik adım var.",
+   "captions": [
+    "Kamera *karşısına* geçmeden",
+    "video *üretmek* için *üç* adım"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "KAMERASIZ",
+      "VİDEO ÜRETİMİ"
+     ],
+     "highlight": "KAMERASIZ",
+     "stamp": "3 ADIM"
+    }
+   }
+  },
+  {
+   "say": "Durağan bir portre fotoğrafını gerçekçi şekilde konuşturmak artık mümkün.",
+   "captions": [
+    "Durağan bir *portre* fotoğrafını",
+    "gerçekçi şekilde *konuşturmak* mümkün"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Robotik Düz Konuşma",
+     "good": "DİNAMİK VİDEO",
+     "good_sub": "Doğal Mimik ve Jest",
+     "good_items": [
+      "Kafa Hareketi",
+      "Göz Teması",
+      "Doğal Gülüş",
+      "El Kol Hareketi"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Birinci adım, yüz hatları net tek bir görsel seçmek.",
+   "captions": [
+    "*Birinci* adım",
+    "yüz hatları *net* bir görsel seçmek"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Görsel Seçimi",
+     "items": [
+      {
+       "title": "Yüksek Çözünürlük",
+       "sub": "Net yüz hatları",
+       "icon": "spark"
+      },
+      {
+       "title": "Doğrudan Bakış",
+       "sub": "Kameraya odaklı",
+       "icon": "check"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci adım, taklit edilmesini istediğin mimikleri içeren referans bir video bulmak.",
+   "captions": [
+    "*İkinci* adım",
+    "mimikleri içeren *referans* video bulmak"
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Kafa hareketleri",
+      "Göz kırpma ve bakış",
+      "Ağız senkronizasyonu"
+     ],
+     "preview_title": "Referans Video"
+    }
+   }
+  },
+  {
+   "say": "Üçüncü adım ise bu iki dosyayı Higgsfield sistemine aktarmak.",
+   "captions": [
+    "*Üçüncü* adım ise",
+    "iki dosyayı *Higgsfield* sistemine aktarmak"
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Portre Fotoğrafı",
+     "right": "Referans Video",
+     "chips": [
+      "Hareket Eşleme",
+      "Yüz Uyumu",
+      "Hızlı Çıktı"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Platformdaki Motion Control özelliği referans videodaki tüm kafa ve el hareketlerini fotoğrafa aktarıyor.",
+   "captions": [
+    "*Motion* *Control* özelliği",
+    "hareketleri *fotoğrafa* aktarıyor"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Higgsfield",
+     "tagline": "Motion Control",
+     "button": "Oluştur",
+     "sticker_top": "YENİ ÖZELLİK",
+     "sticker_big": "HAREKET",
+     "sticker_bottom": "Doğal Mimikler"
+    }
+   }
+  },
+  {
+   "say": "Böylece saatlerce stüdyoda çekim yapmadan dilediğin karakterle dinamik videolar oluşturabiliyorsun.",
+   "captions": [
+    "Stüdyo *çekimi* yapmadan",
+    "dinamik *videolar* oluştur"
+   ],
+   "scene": {
+    "type": "offer",
+    "params": {
+     "kicker": "İÇERİK ÜRETİMİ",
+     "line1": "Tek Fotoğraftan",
+     "line2": "Hareketli Video",
+     "sub": "Kamera gerektirmez",
+     "chips": [
+      "Hızlı Üretim",
+      "Yüksek Kalite"
+     ],
+     "button": "Hemen Dene",
+     "icon": "play"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 39.37,
+ "topic": "Higgsfield'ın \"Motion Control\" özelliğiyle durağan bir portre fotoğrafındaki karakterin kafa, el veya mimik hareketlerini referans bir videoyla eşleştirip saniyeler içinde gerçeğinden ayırt edilemeyen dinamik konuşma ve tepki videoları üretmek."
+}

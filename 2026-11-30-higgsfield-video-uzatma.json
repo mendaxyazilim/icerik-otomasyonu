@@ -1,0 +1,162 @@
+{
+ "id": "2026-11-30-higgsfield-video-uzatma",
+ "title": "higgsfield-video-uzatma",
+ "youtube_title": "4 Saniyelik Yapay Zekâ Videosunu Kesintisiz Uzatmanın Yolu 🎬",
+ "instagram_text": "Higgsfield ile kısa yapay zekâ videolarını sahne tutarlılığını bozmadan uzatabilirsiniz.\n\nYapay zekâ video araçlarında en büyük sorun sahnelerin birkaç saniyede bitmesi ve devamında karakterin değişmesidir. Higgsfield platformundaki video uzatma özelliğiyle aynı sahneyi adım adım devam ettirebilirsiniz.\n\nAraç bağlantısı: https://higgsfield.ai?fpr=egemen-b32749\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #higgsfield #içeriküretimi",
+ "youtube_text": "Higgsfield ile kısa yapay zekâ videolarını sahne tutarlılığını bozmadan uzatabilirsiniz.\n\nYapay zekâ video araçlarında en büyük sorun sahnelerin birkaç saniyede bitmesi ve devamında karakterin değişmesidir. Higgsfield platformundaki video uzatma özelliğiyle aynı sahneyi adım adım devam ettirebilirsiniz.\n\nAraç bağlantısı: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #higgsfield #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Higgsfield ile sahneleri uzatma adımları:\n\n1. 4 saniyelik videoyu seç\n2. 'Extend' özelliğiyle yeni aksiyonu yaz\n3. Tutarlı devam sahnesini oluştur\n\nAracı incelemek için: https://higgsfield.ai?fpr=egemen-b32749",
+ "first_comment": "Selam! 👋 Higgsfield ile sahneleri uzatma adımları:\n\n1. 4 saniyelik videoyu seç\n2. 'Extend' özelliğiyle yeni aksiyonu yaz\n3. Tutarlı devam sahnesini oluştur\n\nAracı incelemek için: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Dört saniyede biten yapay zekâ videoları hikayeni yarıda bırakıyor.",
+   "captions": [
+    "*Dört* *saniyede* biten videolar",
+    "hikayeni *yarıda* bırakıyor."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "4 SANİYEDE",
+      "BİTEN VİDEO"
+     ],
+     "highlight": "BİTEN",
+     "stamp": "SORUN"
+    }
+   }
+  },
+  {
+   "say": "Sıfırdan yeni sahne üretmek karakteri ve ortamı tamamen bozar.",
+   "captions": [
+    "Sıfırdan sahne üretmek",
+    "*karakteri* ve *ortamı* bozar."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Yeni prompt yazmak",
+      "Karakterin değişmesi",
+      "Işığın bozulması"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bu akışı bozmadan uzatmanın üç net adımı var.",
+   "captions": [
+    "Bu akışı *bozmadan* uzatmanın",
+    "*üç* net adımı var."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Uzatma Akışı",
+     "screen_title": "Higgsfield",
+     "steps": [
+      "Videoyu seç",
+      "Extend tıkla",
+      "Yeni aksiyonu yaz"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İlk adım, Higgsfield paneline girip ürettiğin videoyu açmak.",
+   "captions": [
+    "İlk adım, *Higgsfield* paneline girip",
+    "ürettiğin *videoyu* açmak."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Higgsfield",
+     "tagline": "AI Video Platformu",
+     "button": "Projeyi Aç",
+     "sticker_top": "ADIM 1",
+     "sticker_big": "VİDEO",
+     "sticker_bottom": "Seçildi"
+    }
+   }
+  },
+  {
+   "say": "İkinci adımda, video altındaki uzatma butonuna tıklıyorsun.",
+   "captions": [
+    "İkinci adımda, video altındaki",
+    "*uzatma* butonuna tıklıyorsun."
+   ],
+   "scene": {
+    "type": "terminal",
+    "params": {
+     "title": "Higgsfield Studio",
+     "lines": [
+      "Kare seçimi tamamlandı",
+      "✓ Son kare kilitlendi"
+     ],
+     "typed": "video_uzat --sure 4s"
+    }
+   }
+  },
+  {
+   "say": "Üçüncü adım, karakterin bir sonraki hareketini kutuya yazmak.",
+   "captions": [
+    "Üçüncü adım, karakterin",
+    "sonraki *hareketini* yazmak."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Kamera geri çekilsin ve karakter yürümeye başlasın",
+     "command": "Extend Prompt",
+     "tag": "Higgsfield",
+     "wait": "Kareler hesaplanıyor...",
+     "done": "Akış korundu",
+     "result": "Devam Sahnesi Hazır"
+    }
+   }
+  },
+  {
+   "say": "Böylece sahne kopmadan, aynı yüz ve ışıkla devam ediyor.",
+   "captions": [
+    "Sahne kopmadan, *aynı* *yüz*",
+    "ve *ışıkla* devam ediyor."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "KLASİK YÖNTEM",
+     "strike": "Farklı karakter ve açı",
+     "good": "HIGGSFIELD EXTEND",
+     "good_sub": "Kesintisiz Sahne",
+     "good_items": [
+      "Aynı Işık",
+      "Aynı Yüz",
+      "Doğal Hareket",
+      "Akıcı Geçiş"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 32.6,
+ "topic": "Higgsfield'ın \"Extend Video\" (Video Uzatma) özelliğiyle ürettiğin 4 saniyelik sinematik bir sahnenin devamını hikaye akışını ve sahne tutarlılığını bozmadan saniyeler içinde uzatmak."
+}

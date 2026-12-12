@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-10-higgsfield-kamera-kontrolu",
+ "title": "higgsfield_kamera_kontrolu",
+ "youtube_title": "Tek Fotoğraftan 360 Derece Ürün Reklamı Yapmak 🎥",
+ "instagram_text": "Yapay zekâ ile tek ürün fotoğrafından lüks reklam videosu hazırlayın. Higgsfield Camera Controls sayesinde stüdyo ve pahalı kameralar olmadan profesyonel kamera açıları oluşturabilirsiniz. Ayrıntılar için platformu inceleyebilirsiniz: https://higgsfield.ai?fpr=egemen-b32749\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #eticaret #videoüretimi #dijitalpazarlama",
+ "youtube_text": "Yapay zekâ ile tek ürün fotoğrafından lüks reklam videosu hazırlayın. Higgsfield Camera Controls sayesinde stüdyo ve pahalı kameralar olmadan profesyonel kamera açıları oluşturabilirsiniz. Ayrıntılar için platformu inceleyebilirsiniz: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #eticaret #videoüretimi #dijitalpazarlama #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. Higgsfield paneline girip tek bir net ürün fotoğrafı yükleyin.\n2. Camera Controls sekmesinden orbit, dolly zoom veya pan hareketini seçin.\n3. Sinematik ürün videonuzu saniyeler içinde indirin.\n\nAracı incelemek için: https://higgsfield.ai?fpr=egemen-b32749",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. Higgsfield paneline girip tek bir net ürün fotoğrafı yükleyin.\n2. Camera Controls sekmesinden orbit, dolly zoom veya pan hareketini seçin.\n3. Sinematik ürün videonuzu saniyeler içinde indirin.\n\nAracı incelemek için: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "E-ticaret ürünlerin için pahalı stüdyo çekimleriyle zaman kaybediyorsun.",
+   "captions": [
+    "*E-ticaret* ürünlerin için",
+    "*pahalı* *stüdyo* çekimleriyle",
+    "zaman *kaybediyorsun*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "PAHALI STÜDYO",
+      "ÇEKİMLERİNE SON"
+     ],
+     "highlight": "PAHALI"
+    }
+   }
+  },
+  {
+   "say": "Bir içerik üreticisi düşün, elinde sadece tek bir ürün fotoğrafı var.",
+   "captions": [
+    "Bir *içerik* *üreticisi* düşün,",
+    "elinde sadece tek bir",
+    "*ürün* *fotoğrafı* var."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "TEK BİR GÖRSEL",
+     "highlight": "SATIŞ VİDEOSU YOK"
+    }
+   }
+  },
+  {
+   "say": "Ürünü hareket ettirmek ve lüks bir reklam hazırlamak için günlerce uğraşıyor.",
+   "captions": [
+    "Ürünü *hareket* ettirmek ve",
+    "lüks bir *reklam* hazırlamak için",
+    "günlerce *uğraşıyor*."
+   ],
+   "scene": {
+    "type": "calendar",
+    "params": {
+     "top": "ÇEKİM SÜRECİ",
+     "big": "7",
+     "unit": "GÜN KAYIP",
+     "note": "",
+     "banner": "Stüdyo ve kurgu stresi"
+    }
+   }
+  },
+  {
+   "say": "Çözüm için Higgsfield platformunu açıp görseli yüklüyor.",
+   "captions": [
+    "Çözüm için *Higgsfield*",
+    "platformunu açıp *görseli* yüklüyor."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Higgsfield",
+     "tagline": "Yapay Zekâ Video Üretimi",
+     "button": "Görsel Yükle",
+     "sticker_big": "AI",
+     "sticker_top": "Hızlı Kurulum",
+     "sticker_bottom": "Sinematik"
+    }
+   }
+  },
+  {
+   "say": "Kamera kontrolleri panelinden üç yüz altmış derece dönüş açısını seçiyor.",
+   "captions": [
+    "*Kamera* *kontrolleri* panelinden",
+    "*360* *derece* dönüş açısını seçiyor."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Ürünü sinematik döndür",
+     "command": "/camera orbit 360",
+     "tag": "Higgsfield",
+     "wait": "Açı hesaplanıyor...",
+     "done": "Yörünge hazır",
+     "result": "360 Orbit"
+    }
+   }
+  },
+  {
+   "say": "Dolly zoom ve kaydırma hareketlerini tek tıkla kareye bağlıyor.",
+   "captions": [
+    "*Dolly* *zoom* ve kaydırma",
+    "hareketlerini *tek* *tıkla*",
+    "kareye *bağlıyor*."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Sabit Görsel",
+     "right": "Dinamik Açı",
+     "chips": [
+      "Orbit",
+      "Dolly Zoom",
+      "Pan"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Saniyeler içinde stüdyoda çekilmiş gibi kusursuz bir reklam videosu alıyor.",
+   "captions": [
+    "Saniyeler içinde *stüdyoda* çekilmiş gibi",
+    "*kusursuz* bir *reklam* videosu alıyor."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Saatlerce stüdyo kurgusu",
+     "good": "HIGGSFIELD",
+     "good_sub": "Sinematik Reklam",
+     "good_items": [
+      "360 Orbit",
+      "Dolly Zoom",
+      "Akıcı Işık",
+      "Yüksek Kalite"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 35.9,
+ "topic": "Higgsfield'ın \"Camera Controls\" panelindeki dinamik açı ayarlarıyla tek bir ürün fotoğrafına 360 derece orbit, dolly zoom ve pan hareketleri vererek saniyeler içinde lüks bir e-ticaret reklam videosu üretmek."
+}

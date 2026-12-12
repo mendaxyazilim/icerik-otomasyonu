@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-10-submagic-auto-zoom-dinamik-kurgu",
+ "title": "submagic-auto-zoom-dinamik-kurgu",
+ "youtube_title": "Videolarını Sıkıcı Olmaktan Kurtaran 3 Adım ⚡",
+ "instagram_text": "Submagic ile konuşma videolarına otomatik dinamik zoom ekleyerek kurgu süresini kısaltabilir ve tempoyu artırabilirsiniz.\n\nKamera karşısında konuşurken tek bir açıdan çekim yapmak izleyicinin dikkatini hızla dağıtabilir. Submagic'in akıllı auto zoom özelliği, konuşmanızdaki kritik anları tespit ederek yakınlaştırma ve uzaklaştırma efektlerini otomatik yerleştirir.\n\nManuel kesme ve ölçekleme işlemleriyle uğraşmadan dinamik kısa videolar üretmek için https://submagic.co/?via=egemen-161849 aracını inceleyebilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #submagic #içeriküretimi",
+ "youtube_text": "Submagic ile konuşma videolarına otomatik dinamik zoom ekleyerek kurgu süresini kısaltabilir ve tempoyu artırabilirsiniz.\n\nKamera karşısında konuşurken tek bir açıdan çekim yapmak izleyicinin dikkatini hızla dağıtabilir. Submagic'in akıllı auto zoom özelliği, konuşmanızdaki kritik anları tespit ederek yakınlaştırma ve uzaklaştırma efektlerini otomatik yerleştirir.\n\nManuel kesme ve ölçekleme işlemleriyle uğraşmadan dinamik kısa videolar üretmek için https://submagic.co/?via=egemen-161849 aracını inceleyebilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #submagic #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolarına dinamik kurgu ve otomatik zoom eklemek için adımlar:\n1. Videonu Submagic paneline yükle\n2. Auto Zoom özelliğini tek tıkla aktif et\n3. Vurgulu kelimelere göre temponun anında değiştiğini gör!\n\nAracı incelemek için: https://submagic.co/?via=egemen-161849",
+ "first_comment": "Selam! 👋 Videolarına dinamik kurgu ve otomatik zoom eklemek için adımlar:\n1. Videonu Submagic paneline yükle\n2. Auto Zoom özelliğini tek tıkla aktif et\n3. Vurgulu kelimelere göre temponun anında değiştiğini gör!\n\nAracı incelemek için: https://submagic.co/?via=egemen-161849\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Kamera karşısında dümdüz konuşuyorsan izleyiciyi üç saniyede kaybedersin.",
+   "captions": [
+    "*Kamera* karşısında dümdüz",
+    "konuşuyorsan *izleyiciyi*",
+    "*üç* *saniyede* kaybedersin."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "DÜMDÜZ",
+      "KONUŞMAYI",
+      "BIRAK"
+     ],
+     "highlight": "BIRAK",
+     "stamp": "TEMPO KAYBI"
+    }
+   }
+  },
+  {
+   "say": "Videonun temposunu sürekli canlı tutan üç önemli özellik var.",
+   "captions": [
+    "Videonun *temposunu* canlı tutan",
+    "*üç* önemli özellik var."
+   ],
+   "scene": {
+    "type": "stat",
+    "params": {
+     "value": 3,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " ADIM",
+     "label": "Dinamik Kurgu Taktikleri",
+     "badges": [
+      "Hızlı",
+      "Akıllı",
+      "Otomasyon"
+     ],
+     "icon": "bolt"
+    }
+   }
+  },
+  {
+   "say": "Birincisi kilit kelimeleri ses tonundan ve vurgulardan yakalamak.",
+   "captions": [
+    "*Birincisi* kilit kelimeleri",
+    "ses tonundan ve",
+    "*vurgulardan* *yakalamak*."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Adım 1: Tespit",
+     "items": [
+      {
+       "title": "Kilit Kelimeler",
+       "sub": "Vurgulu anlar taranır",
+       "icon": "mic"
+      },
+      {
+       "title": "Tonlama Analizi",
+       "sub": "Ses frekansı ölçülür",
+       "icon": "spark"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkincisi bu anlarda manuel kesme yapmadan otomatik yakınlaşma uygulamak.",
+   "captions": [
+    "*İkincisi* manuel kesme yapmadan",
+    "*otomatik* *yakınlaşma* uygulamak."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ZAMAN KAYBI",
+     "strike": "Manuel Kesme ve Büyütme",
+     "good": "AUTO ZOOM",
+     "good_sub": "Yapay zekâ destekli kurgu",
+     "good_items": [
+      "Hızlı zoom",
+      "Sarsıntısız",
+      "Dinamik açı"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncüsü ise ritmi bozmadan doğru karede uzaklaşarak tempoyu korumak.",
+   "captions": [
+    "*Üçüncüsü* ritmi bozmadan",
+    "doğru karede *uzaklaşarak*",
+    "*tempoyu* *korumak*."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Vurgu anında yaklaş",
+      "Cümle bitiminde uzaklaş",
+      "Akıcı ritmi koru"
+     ],
+     "preview_title": "Dinamik Akış Kontrolü"
+    }
+   }
+  },
+  {
+   "say": "Submagic bu üç adımı tek bir tıkla otomatik olarak tamamlıyor.",
+   "captions": [
+    "*Submagic* bu üç adımı",
+    "*tek* *tıkla* otomatik tamamlıyor."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "Auto Zoom ve Altyazı Editörü",
+     "button": "Kurgula",
+     "sticker_top": "YAPAY ZEKÂ",
+     "sticker_big": "ZOOM",
+     "sticker_bottom": "Otomatik Kurgu"
+    }
+   }
+  },
+  {
+   "say": "Tek açıdan çekilmiş durağan videon birkaç saniyede hareketli bir kurguya dönüşüyor.",
+   "captions": [
+    "Durağan videon *birkaç* *saniyede*",
+    "*hareketli* bir kurguya dönüşüyor."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Süreç · 10 sn",
+     "screen_title": "Submagic Paneli",
+     "steps": [
+      "Videoyu yükle",
+      "Auto Zoom seçeneğini aç",
+      "Dinamik çıktıyı al"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 36.06,
+ "topic": "Submagic'in \"Auto Zoom\" özelliğiyle konuşma videondaki vurgulu anları ve kilit kelimeleri otomatik tespit edip dinamik yakınlaştırma-uzaklaştırma (zoom-in/zoom-out) efektleri uygulayarak videonun temposunu ve izleyici dikkatini sürekli canlı tutmak."
+}
