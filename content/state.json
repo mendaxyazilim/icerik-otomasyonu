@@ -63,19 +63,19 @@
   "OpusClip'in \"AI Co-Pilot\" özelliğiyle uzun videondan klip çıkarırken aramak istediğin spesifik bir konuyu veya anahtar kelimeyi yazarak yapay zekânın sadece o anlara odaklanan hedefe yönelik kısa videolar üretmesini sağlamak.",
   "Higgsfield'ın \"Motion Control\" özelliğiyle durağan bir portre fotoğrafındaki karakterin kafa, el veya mimik hareketlerini referans bir videoyla eşleştirip saniyeler içinde gerçeğinden ayırt edilemeyen dinamik konuşma ve tepki videoları üretmek.",
   "ElevenLabs'in \"Voice Design\" özelliğiyle yaş, cinsiyet, aksan ve tonlama tercihlerini seçip metin komutu girerek sıfırdan tamamen benzersiz bir yapay zekâ karakter sesi tasarlamak.",
-  "Submagic'in \"AI Sound FX\" özelliğiyle videondaki metin animasyonlarına, geçişlere ve önemli kelimelere tam saniyesinde \"whoosh\", \"pop\" ve \"ding\" gibi dikkat çekici ses efektlerini tek tıkla otomatik eklemek."
+  "Submagic'in \"AI Sound FX\" özelliğiyle videondaki metin animasyonlarına, geçişlere ve önemli kelimelere tam saniyesinde \"whoosh\", \"pop\" ve \"ding\" gibi dikkat çekici ses efektlerini tek tıkla otomatik eklemek.",
+  "OpusClip'in \"Active Speaker Detection\" (Aktif Konuşmacı Takibi) özelliğiyle birden fazla kişinin konuştuğu yatay podcast videolarında sözü alan kişiyi yapay zekâyla anlık tespit edip kamerayı otomatik olarak konuşmacıya odaklayarak kusursuz dikey Shorts videoları üretmek."
  ],
  "filled_slots": [
-  "2026-12-13T06:00:00.000Z",
-  "2026-12-13T12:00:00.000Z",
-  "2026-12-14T06:00:00.000Z"
+  "2026-12-14T06:00:00.000Z",
+  "2026-12-14T12:00:00.000Z"
  ],
- "tool_i": 55,
+ "tool_i": 56,
  "last_style": {
-  "theme": "okyanus",
-  "pattern": "rings",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "senaryo"
+  "theme": "gunbatimi",
+  "pattern": "grid",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "tutorial"
  }
 }
