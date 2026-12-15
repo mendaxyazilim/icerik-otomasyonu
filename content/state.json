@@ -66,19 +66,20 @@
   "Submagic'in \"AI Sound FX\" özelliğiyle videondaki metin animasyonlarına, geçişlere ve önemli kelimelere tam saniyesinde \"whoosh\", \"pop\" ve \"ding\" gibi dikkat çekici ses efektlerini tek tıkla otomatik eklemek.",
   "OpusClip'in \"Active Speaker Detection\" (Aktif Konuşmacı Takibi) özelliğiyle birden fazla kişinin konuştuğu yatay podcast videolarında sözü alan kişiyi yapay zekâyla anlık tespit edip kamerayı otomatik olarak konuşmacıya odaklayarak kusursuz dikey Shorts videoları üretmek.",
   "Higgsfield'ın \"Motion Brush\" (Hareket Fırçası) özelliğiyle durağan bir manzara veya ürün fotoğrafındaki sadece su, duman veya alev gibi belirli alanları boyayarak görselin geri kalanını sabit tutup hedeflenen bölgeye hiper-gerçekçi akışkan hareketler kazandırmak.",
-  "ElevenLabs'in \"Pronunciation Dictionary\" (Telaffuz Sözlüğü) özelliğiyle videondaki teknik terimlerin, yabancı marka adlarının veya özel kısaltmaların fonetik okunuşunu bir kez tanımlayarak yapay zekânın metni hatasız ve akıcı bir şekilde seslendirmesini sağlamak."
+  "ElevenLabs'in \"Pronunciation Dictionary\" (Telaffuz Sözlüğü) özelliğiyle videondaki teknik terimlerin, yabancı marka adlarının veya özel kısaltmaların fonetik okunuşunu bir kez tanımlayarak yapay zekânın metni hatasız ve akıcı bir şekilde seslendirmesini sağlamak.",
+  "Submagic'in \"Remove Silence & Filler Words\" özelliğiyle videondaki gereksiz duraklamaları, sessizlikleri ve \"ııı\", \"şey\" gibi dolgu kelimeleri tek tıkla otomatik temizleyerek akıcı ve dinamik bir konuşma temposu yakalamak."
  ],
  "filled_slots": [
-  "2026-12-14T12:00:00.000Z",
   "2026-12-15T06:00:00.000Z",
-  "2026-12-15T12:00:00.000Z"
+  "2026-12-15T12:00:00.000Z",
+  "2026-12-16T06:00:00.000Z"
  ],
- "tool_i": 58,
+ "tool_i": 59,
  "last_style": {
-  "theme": "gece",
-  "pattern": "stripes",
-  "layout": "kucuk",
-  "caption": "kutu",
-  "format": "mit"
+  "theme": "neon",
+  "pattern": "dots",
+  "layout": "sag",
+  "caption": "ust",
+  "format": "once_sonra"
  }
 }
