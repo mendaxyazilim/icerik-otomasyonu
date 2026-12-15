@@ -67,19 +67,21 @@
   "OpusClip'in \"Active Speaker Detection\" (Aktif Konuşmacı Takibi) özelliğiyle birden fazla kişinin konuştuğu yatay podcast videolarında sözü alan kişiyi yapay zekâyla anlık tespit edip kamerayı otomatik olarak konuşmacıya odaklayarak kusursuz dikey Shorts videoları üretmek.",
   "Higgsfield'ın \"Motion Brush\" (Hareket Fırçası) özelliğiyle durağan bir manzara veya ürün fotoğrafındaki sadece su, duman veya alev gibi belirli alanları boyayarak görselin geri kalanını sabit tutup hedeflenen bölgeye hiper-gerçekçi akışkan hareketler kazandırmak.",
   "ElevenLabs'in \"Pronunciation Dictionary\" (Telaffuz Sözlüğü) özelliğiyle videondaki teknik terimlerin, yabancı marka adlarının veya özel kısaltmaların fonetik okunuşunu bir kez tanımlayarak yapay zekânın metni hatasız ve akıcı bir şekilde seslendirmesini sağlamak.",
-  "Submagic'in \"Remove Silence & Filler Words\" özelliğiyle videondaki gereksiz duraklamaları, sessizlikleri ve \"ııı\", \"şey\" gibi dolgu kelimeleri tek tıkla otomatik temizleyerek akıcı ve dinamik bir konuşma temposu yakalamak."
+  "Submagic'in \"Remove Silence & Filler Words\" özelliğiyle videondaki gereksiz duraklamaları, sessizlikleri ve \"ııı\", \"şey\" gibi dolgu kelimeleri tek tıkla otomatik temizleyerek akıcı ve dinamik bir konuşma temposu yakalamak.",
+  "OpusClip'in \"AI Dynamic B-Roll\" özelliğiyle videoda anlattığın hikayeyi yapay zekâya analiz ettirip konuşmanın ritmine tam oturan sinematik stok videoları ve görselleri konuşmacının üzerine otomatik bindirerek izlenme süresini artırmak."
  ],
  "filled_slots": [
   "2026-12-15T06:00:00.000Z",
   "2026-12-15T12:00:00.000Z",
-  "2026-12-16T06:00:00.000Z"
+  "2026-12-16T06:00:00.000Z",
+  "2026-12-16T12:00:00.000Z"
  ],
- "tool_i": 59,
+ "tool_i": 60,
  "last_style": {
-  "theme": "neon",
-  "pattern": "dots",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "once_sonra"
+  "theme": "gunbatimi",
+  "pattern": "rings",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "hata"
  }
 }
