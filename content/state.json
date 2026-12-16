@@ -69,19 +69,19 @@
   "ElevenLabs'in \"Pronunciation Dictionary\" (Telaffuz Sözlüğü) özelliğiyle videondaki teknik terimlerin, yabancı marka adlarının veya özel kısaltmaların fonetik okunuşunu bir kez tanımlayarak yapay zekânın metni hatasız ve akıcı bir şekilde seslendirmesini sağlamak.",
   "Submagic'in \"Remove Silence & Filler Words\" özelliğiyle videondaki gereksiz duraklamaları, sessizlikleri ve \"ııı\", \"şey\" gibi dolgu kelimeleri tek tıkla otomatik temizleyerek akıcı ve dinamik bir konuşma temposu yakalamak.",
   "OpusClip'in \"AI Dynamic B-Roll\" özelliğiyle videoda anlattığın hikayeyi yapay zekâya analiz ettirip konuşmanın ritmine tam oturan sinematik stok videoları ve görselleri konuşmacının üzerine otomatik bindirerek izlenme süresini artırmak.",
-  "Higgsfield'ın \"Prompt-to-Audio Sync\" (Otomatik Ses ve Ritim Eşleme) özelliğiyle yüklediğin hareketli bir müzik parçasının vuruş ve ritim değişimlerini yapay zekâya analiz ettirerek sahnedeki patlama, aksiyon veya dans hareketlerini müziğin temposuyla tam senkronize çalışan sinematik klipler üretmek."
+  "Higgsfield'ın \"Prompt-to-Audio Sync\" (Otomatik Ses ve Ritim Eşleme) özelliğiyle yüklediğin hareketli bir müzik parçasının vuruş ve ritim değişimlerini yapay zekâya analiz ettirerek sahnedeki patlama, aksiyon veya dans hareketlerini müziğin temposuyla tam senkronize çalışan sinematik klipler üretmek.",
+  "ElevenLabs'in \"Projects\" özelliğiyle yüzlerce sayfalık bir e-kitap veya uzun bir hikaye metnini bölümlere ayırıp her karaktere farklı bir yapay zekâ sesi atayarak saniyeler içinde çok sesli profesyonel bir sesli kitap (audiobook) üretmek."
  ],
  "filled_slots": [
-  "2026-12-16T06:00:00.000Z",
-  "2026-12-16T12:00:00.000Z",
-  "2026-12-17T06:00:00.000Z"
+  "2026-12-17T06:00:00.000Z",
+  "2026-12-17T12:00:00.000Z"
  ],
- "tool_i": 61,
+ "tool_i": 62,
  "last_style": {
-  "theme": "okyanus",
-  "pattern": "dots",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "once_sonra"
+  "theme": "mint",
+  "pattern": "grid",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "senaryo"
  }
 }
