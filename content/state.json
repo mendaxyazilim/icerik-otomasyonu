@@ -71,19 +71,21 @@
   "OpusClip'in \"AI Dynamic B-Roll\" özelliğiyle videoda anlattığın hikayeyi yapay zekâya analiz ettirip konuşmanın ritmine tam oturan sinematik stok videoları ve görselleri konuşmacının üzerine otomatik bindirerek izlenme süresini artırmak.",
   "Higgsfield'ın \"Prompt-to-Audio Sync\" (Otomatik Ses ve Ritim Eşleme) özelliğiyle yüklediğin hareketli bir müzik parçasının vuruş ve ritim değişimlerini yapay zekâya analiz ettirerek sahnedeki patlama, aksiyon veya dans hareketlerini müziğin temposuyla tam senkronize çalışan sinematik klipler üretmek.",
   "ElevenLabs'in \"Projects\" özelliğiyle yüzlerce sayfalık bir e-kitap veya uzun bir hikaye metnini bölümlere ayırıp her karaktere farklı bir yapay zekâ sesi atayarak saniyeler içinde çok sesli profesyonel bir sesli kitap (audiobook) üretmek.",
-  "Submagic'in \"Hook Title\" (Kanca Başlık) özelliğiyle videonun ilk 3 saniyesine izleyiciyi ekrana kilitleyen dikkat çekici, animasyonlu viral başlık şablonlarını tek tıkla ekleyerek kaydırma oranını düşürmek."
+  "Submagic'in \"Hook Title\" (Kanca Başlık) özelliğiyle videonun ilk 3 saniyesine izleyiciyi ekrana kilitleyen dikkat çekici, animasyonlu viral başlık şablonlarını tek tıkla ekleyerek kaydırma oranını düşürmek.",
+  "OpusClip'in \"AI Reframe\" (Akıllı Yeniden Çerçeveleme) özelliğiyle yatay YouTube veya röportaj videolarındaki hareketli kişileri yapay zekâyla anbean takip edip objeyi sürekli dikey kadrajın merkezinde tutarak saniyeler içinde hatasız Shorts videoları oluşturmak."
  ],
  "filled_slots": [
   "2026-12-17T06:00:00.000Z",
   "2026-12-17T12:00:00.000Z",
-  "2026-12-18T06:00:00.000Z"
+  "2026-12-18T06:00:00.000Z",
+  "2026-12-18T12:00:00.000Z"
  ],
- "tool_i": 63,
+ "tool_i": 64,
  "last_style": {
-  "theme": "gece",
-  "pattern": "dots",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "once_sonra"
+  "theme": "neon",
+  "pattern": "rings",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "tutorial"
  }
 }
