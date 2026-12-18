@@ -73,19 +73,20 @@
   "ElevenLabs'in \"Projects\" özelliğiyle yüzlerce sayfalık bir e-kitap veya uzun bir hikaye metnini bölümlere ayırıp her karaktere farklı bir yapay zekâ sesi atayarak saniyeler içinde çok sesli profesyonel bir sesli kitap (audiobook) üretmek.",
   "Submagic'in \"Hook Title\" (Kanca Başlık) özelliğiyle videonun ilk 3 saniyesine izleyiciyi ekrana kilitleyen dikkat çekici, animasyonlu viral başlık şablonlarını tek tıkla ekleyerek kaydırma oranını düşürmek.",
   "OpusClip'in \"AI Reframe\" (Akıllı Yeniden Çerçeveleme) özelliğiyle yatay YouTube veya röportaj videolarındaki hareketli kişileri yapay zekâyla anbean takip edip objeyi sürekli dikey kadrajın merkezinde tutarak saniyeler içinde hatasız Shorts videoları oluşturmak.",
-  "Higgsfield'ın \"First & Last Frame\" (Başlangıç ve Bitiş Karesi) özelliğiyle belirlediğin iki farklı fotoğrafı aradaki sahne geçişini yapay zekâya hesaplatıp birbirine bağlayarak saniyeler içinde kusursuz bir \"öncesi/sonrası\" dönüşüm videosu üretmek."
+  "Higgsfield'ın \"First & Last Frame\" (Başlangıç ve Bitiş Karesi) özelliğiyle belirlediğin iki farklı fotoğrafı aradaki sahne geçişini yapay zekâya hesaplatıp birbirine bağlayarak saniyeler içinde kusursuz bir \"öncesi/sonrası\" dönüşüm videosu üretmek.",
+  "ElevenLabs'in \"Voice Library\" (Ses Kütüphanesi) özelliğiyle topluluk tarafından paylaşılan binlerce farklı aksan, karakter ve duygu tonundaki hazır sesi keşfedip videona en uygun sesi tek tıkla projenin seslendirmesine dahil etmek."
  ],
  "filled_slots": [
-  "2026-12-18T06:00:00.000Z",
   "2026-12-18T12:00:00.000Z",
-  "2026-12-19T06:00:00.000Z"
+  "2026-12-19T06:00:00.000Z",
+  "2026-12-19T12:00:00.000Z"
  ],
- "tool_i": 65,
+ "tool_i": 66,
  "last_style": {
-  "theme": "gece",
-  "pattern": "dots",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "senaryo"
+  "theme": "okyanus",
+  "pattern": "stripes",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "mit"
  }
 }
