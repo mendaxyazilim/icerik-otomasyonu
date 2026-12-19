@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-15-opusclip-dynamic-b-roll",
+ "title": "OpusClip Dynamic B-Roll",
+ "youtube_title": "Videoları Sıkıcı Olmaktan Kurtaran AI Taktiği 🎬",
+ "instagram_text": "Yapay zekâ ile videolara otomatik b-roll ve görsel ekleme yöntemi. Konuşan kafa videolarında izleyicinin dikkatini sürekli tutmak için saatlerce stok video aramak yerine ritme uygun görselleri tek tıkla bindirebilirsiniz. https://opus.pro/?via=egemen aracı ses analiziyle en doğru sahneyi otomatik seçiyor.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #opusclip #içeriküretimi",
+ "youtube_text": "Yapay zekâ ile videolara otomatik b-roll ve görsel ekleme yöntemi. Konuşan kafa videolarında izleyicinin dikkatini sürekli tutmak için saatlerce stok video aramak yerine ritme uygun görselleri tek tıkla bindirebilirsiniz. https://opus.pro/?via=egemen aracı ses analiziyle en doğru sahneyi otomatik seçiyor.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #opusclip #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim dinamik b-roll özelliği için adımlar:\n1. Uzun videonu https://opus.pro/?via=egemen içine yükle.\n2. AI Dynamic B-Roll seçeneğini aktif et.\n3. Konuşmanın ritmine göre eklenen stok video ve görselleri tek tıkla onayla.",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim dinamik b-roll özelliği için adımlar:\n1. Uzun videonu https://opus.pro/?via=egemen içine yükle.\n2. AI Dynamic B-Roll seçeneğini aktif et.\n3. Konuşmanın ritmine göre eklenen stok video ve görselleri tek tıkla onayla.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Kamera karşısında dakikalarca tek bir açıdan konuşuyorsan izleyiciyi kaybediyorsun.",
+   "captions": [
+    "Kamera karşısında *dakikalarca*",
+    "*tek* *açıdan* konuşuyorsan",
+    "izleyiciyi *kaybediyorsun*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "TEK AÇIDAN",
+      "KONUŞMAYI BIRAK"
+     ],
+     "highlight": "BIRAK",
+     "stamp": "HATA"
+    }
+   }
+  },
+  {
+   "say": "Yapılan ilk hata, tüm videoyu tek plan tutup konuşmanın akışını durağan bırakmak.",
+   "captions": [
+    "Yapılan *ilk* *hata*,",
+    "tüm videoyu *tek* *plan* tutup",
+    "akışı *durağan* bırakmak."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Tekdüze konuşan kafa",
+      "Hareketsiz uzun plan"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci hata ise sitelerde saatlerce dolaşıp elle tek tek stok video aramak.",
+   "captions": [
+    "İkinci hata, *saatlerce* arayıp",
+    "elle *tek* *tek*",
+    "*stok* *video* aramak."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Saatlerce stok aramak",
+     "good": "YAPAY ZEKÂ",
+     "good_sub": "Otomatik eşleştirme",
+     "good_items": [
+      "Hızlı analiz",
+      "Sıfır arama"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunun yerine OpusClip platformundaki dinamik b roll özelliğini kullan.",
+   "captions": [
+    "Bunun yerine *OpusClip* içindeki",
+    "*dinamik* *b-roll* özelliğini kullan."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "OpusClip",
+     "tagline": "AI Dynamic B-Roll",
+     "button": "Klipleri Oluştur",
+     "sticker_top": "YENİ",
+     "sticker_big": "B-ROLL",
+     "sticker_bottom": "Otomatik Montaj"
+    }
+   }
+  },
+  {
+   "say": "Yapay zekâ konuşmanın ritmini ve anlattığın hikayeyi kelime kelime analiz ediyor.",
+   "captions": [
+    "Yapay zekâ *konuşmanın* *ritmini*",
+    "ve *hikayeyi* kelime kelime",
+    "*analiz* ediyor."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Konuşma ritmini tara",
+     "command": "/analyze audio",
+     "tag": "OpusClip",
+     "wait": "Cümleler taranıyor...",
+     "done": "Ritim yakalandı",
+     "result": "B-Roll noktaları hazır"
+    }
+   }
+  },
+  {
+   "say": "Cümledeki anlama en uygun sinematik stok videoları bulup görüntünün üzerine kendisi yerleştiriyor.",
+   "captions": [
+    "Anlama *en* *uygun* stok videoları",
+    "görüntünün üzerine *kendisi*",
+    "*otomatik* yerleştiriyor."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Otomatik Eklenenler",
+     "items": [
+      {
+       "title": "Sinematik Stok Video",
+       "sub": "Konuya tam uyumlu",
+       "icon": "play"
+      },
+      {
+       "title": "Dinamik Katman",
+       "sub": "Ritme göre geçiş",
+       "icon": "spark"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece ekranda sürekli bir hareket oluşuyor ve izlenme süresi doğrudan yükseliyor.",
+   "captions": [
+    "Ekranda *sürekli* *hareket* oluşuyor",
+    "ve izlenme süresi *doğrudan*",
+    "*yükseliyor*."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "İzleyiciyi Tutma",
+     "screen_title": "Süreç",
+     "steps": [
+      "Metin tespiti",
+      "Görsel katman",
+      "Ritim eşleme"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 41.08,
+ "topic": "OpusClip'in \"AI Dynamic B-Roll\" özelliğiyle videoda anlattığın hikayeyi yapay zekâya analiz ettirip konuşmanın ritmine tam oturan sinematik stok videoları ve görselleri konuşmacının üzerine otomatik bindirerek izlenme süresini artırmak."
+}

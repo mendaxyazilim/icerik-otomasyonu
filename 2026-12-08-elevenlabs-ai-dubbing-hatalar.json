@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-08-elevenlabs-ai-dubbing-hatalar",
+ "title": "elevenlabs_ai_dubbing_hatalar",
+ "youtube_title": "Videolarını 29 Dilde Kendi Sesinle Dublajla!",
+ "instagram_text": "Yapay zekâ ile videolarınızı kendi ses tonunuzu koruyarak farklı dillere çevirebilirsiniz. ElevenLabs AI Dubbing özelliği sayesinde arka plan seslerini kaybetmeden küresel izleyiciye ulaşmak artık çok kolay. Video dublajında yapılan yaygın hataları bırakın ve içeriğinizi dünya çapında yayınlayın.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #dublaj #otomasyon #icerikureticisi",
+ "youtube_text": "Yapay zekâ ile videolarınızı kendi ses tonunuzu koruyarak farklı dillere çevirebilirsiniz. ElevenLabs AI Dubbing özelliği sayesinde arka plan seslerini kaybetmeden küresel izleyiciye ulaşmak artık çok kolay. Video dublajında yapılan yaygın hataları bırakın ve içeriğinizi dünya çapında yayınlayın.\n\n🔗 ElevenLabs: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #dublaj #otomasyon #icerikureticisi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolarını kendi sesinle 29 dile çevirmek için adımlar:\n1. https://try.elevenlabs.io/ltkcv8jbeob1 platformunda AI Dubbing aracını aç.\n2. Videonu yükle ve hedef dili seç.\n3. Arka plan sesleri ve kendi ses tonun korunarak çevrilmiş videonu indir!",
+ "first_comment": "Selam! 👋 Videolarını kendi sesinle 29 dile çevirmek için adımlar:\n1. https://try.elevenlabs.io/ltkcv8jbeob1 platformunda AI Dubbing aracını aç.\n2. Videonu yükle ve hedef dili seç.\n3. Arka plan sesleri ve kendi ses tonun korunarak çevrilmiş videonu indir!\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Videolarını farklı dillere çevirirken robotik sesler kullanıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "Videolarını farklı dillere *çevirirken*",
+    "*robotik* *sesler* kullanıyorsan",
+    "zaman *kaybediyorsun*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "BU HATAYI",
+      "YAPMAYIN"
+     ],
+     "highlight": "HATAYI",
+     "stamp": "DURUN"
+    }
+   }
+  },
+  {
+   "say": "Birinci hata, videoyu sıfırdan seslendirip tüm arka plan seslerini yok etmek.",
+   "captions": [
+    "Birinci hata videoyu *sıfırdan*",
+    "seslendirip arka planı *yok* *etmek*"
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Sıfırdan seslendirmek",
+      "Arka plan sesini silmek"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunun yerine orijinal duyguyu ve atmosferi olduğu gibi korumalısın.",
+   "captions": [
+    "Bunun yerine *orijinal* *duyguyu*",
+    "ve atmosferi *korumalısın*"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "YANLIŞ YÖNTEM",
+     "strike": "Robotik Dış Ses",
+     "good": "DOĞRU YÖNTEM",
+     "good_sub": "Orijinal Ton ve Atmosfer",
+     "good_items": [
+      "Kendi Ses Tonun",
+      "Arka Plan Sesleri",
+      "Doğal Duygu Vurgusu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci hata ise kendi ses tonunu kaybetmek ve başkasının sesiyle konuşmak.",
+   "captions": [
+    "İkinci hata *kendi* *ses* *tonunu*",
+    "kaybetmek ve başkası gibi *konuşmak*"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Yaygın Çeviri Hataları",
+     "items": [
+      {
+       "title": "Farklı Ses Kullanmak",
+       "sub": "Marka kimliğini zedeler",
+       "icon": "mic"
+      },
+      {
+       "title": "Duyguyu Kaybetmek",
+       "sub": "İzleyici bağını koparır",
+       "icon": "spark"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "ElevenLabs yapay zekâ dublaj özelliği tam bu noktada devreye giriyor.",
+   "captions": [
+    "ElevenLabs yapay zekâ *dublaj*",
+    "özelliği tam *burada* devreye giriyor"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs AI Dubbing",
+     "tagline": "29 Farklı Dilde Kendi Sesin",
+     "button": "Dublajı Başlat",
+     "sticker_top": "YAPAY ZEKÂ",
+     "sticker_big": "DUBLAJ",
+     "sticker_bottom": "Otomatik Çeviri"
+    }
+   }
+  },
+  {
+   "say": "Videonuzu yüklüyorsunuz ve sistem sizin sesinizi klonlayarak yirmi dokuz farklı dile çeviriyor.",
+   "captions": [
+    "Videoyu yüklüyorsunuz ve *sistem*",
+    "sesinizi *yirmi* *dokuz* dile çeviriyor"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Çeviri Süreci",
+     "screen_title": "AI Dubbing",
+     "steps": [
+      "Videoyu Yükle",
+      "Hedef Dili Seç",
+      "Kendi Sesinle İndir"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üstelik arka plandaki müzik ve ses efektleri hiç bozulmadan aynen kalıyor.",
+   "captions": [
+    "Üstelik *arka* *plandaki* *müzik*",
+    "ve sesler *bozulmadan* kalıyor"
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Orijinal Video",
+     "right": "Çok Dilli Video",
+     "chips": [
+      "Aynı Ses Tonu",
+      "Arka Plan Koruma",
+      "29 Dil"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Küresel izleyiciye ulaşmak ve içeriklerinizi dünyaya açmak artık bu kadar sade.",
+   "captions": [
+    "*Küresel* izleyiciye ulaşmak",
+    "artık bu kadar *sade*"
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "KÜRESEL ERİŞİM",
+     "highlight": "TÜM DÜNYAYA ULAŞIN"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 45.39,
+ "topic": "ElevenLabs'in \"AI Dubbing\" (Video Dublajı) özelliğiyle YouTube veya Shorts videonu kendi ses tonunu ve arka plan seslerini birebir koruyarak 29 farklı dilde profesyonelce dublajlatıp küresel izleyiciye sunmak."
+}

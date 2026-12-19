@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-15-submagic-ile-sessizlik-ve-dolgu-kelimeleri-temizle",
+ "title": "Submagic ile Sessizlik ve Dolgu Kelimeleri Temizleme",
+ "youtube_title": "Videolardaki Sessizlikleri ve 'Iıı' Seslerini Otomatik Silin ✂️",
+ "instagram_text": "Yapay zekâ ile videolardaki duraklamaları ve dolgu kelimeleri temizleyerek konuşma temposunu hızlandırabilirsiniz.\n\nKamera karşısında konuşurken oluşan uzun boşluklar, nefes sesleri veya 'ııı', 'şey' gibi takılmalar izleyicinin dikkatini dağıtır. Bu kısımları tek tek kesmek yerine yapay zekâya saniyeler içinde ayıklatmak mümkün.\n\nhttps://submagic.co/?via=egemen-161849 editörü konuşmanızı analiz ederek gereksiz tüm kısımları tek tıkla çıkartır ve videonuzu akıcı bir ritme kavuşturur.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoeditleme #submagic #içeriküretimi",
+ "youtube_text": "Yapay zekâ ile videolardaki duraklamaları ve dolgu kelimeleri temizleyerek konuşma temposunu hızlandırabilirsiniz.\n\nKamera karşısında konuşurken oluşan uzun boşluklar, nefes sesleri veya 'ııı', 'şey' gibi takılmalar izleyicinin dikkatini dağıtır. Bu kısımları tek tek kesmek yerine yapay zekâya saniyeler içinde ayıklatmak mümkün.\n\nhttps://submagic.co/?via=egemen-161849 editörü konuşmanızı analiz ederek gereksiz tüm kısımları tek tıkla çıkartır ve videonuzu akıcı bir ritme kavuşturur.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoeditleme #submagic #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolarındaki gereksiz boşlukları tek tıkla temizlemek için adımlar:\n\n1. Videonu https://submagic.co/?via=egemen-161849 editörüne yükle.\n2. Remove Silence & Filler Words seçeneğini aktif et.\n3. Yapay zekânın temizlediği akıcı videoyu dışa aktar.",
+ "first_comment": "Selam! 👋 Videolarındaki gereksiz boşlukları tek tıkla temizlemek için adımlar:\n\n1. Videonu https://submagic.co/?via=egemen-161849 editörüne yükle.\n2. Remove Silence & Filler Words seçeneğini aktif et.\n3. Yapay zekânın temizlediği akıcı videoyu dışa aktar.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Kamera karşısında konuşurken sürekli duraklıyorsan saatlerce kurguyla uğraşma.",
+   "captions": [
+    "*Kamera* *karşısında* konuşurken",
+    "duraklıyorsan saatlerce *uğraşma*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "KAMERA KARŞISINDA",
+      "TAKILIYOR MUSUN?"
+     ],
+     "highlight": "TAKILIYOR MUSUN?",
+     "stamp": "ZAMAN KAYBI"
+    }
+   }
+  },
+  {
+   "say": "Eskiden videodaki her sessizliği ve ııı sesini zaman çizgisinde tek tek keserdik.",
+   "captions": [
+    "Eskiden her *sessizliği*",
+    "ve *ııı* sesini tek tek keserdik."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Tek tek kesme",
+      "Sessizlik arama",
+      "Iıı seslerini silme"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yüzlerce küçük parça arasında kaybolmak enerjini ve vaktini tüketirdi.",
+   "captions": [
+    "Yüzlerce küçük *parça* arasında",
+    "kaybolmak *enerjini* tüketirdi."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "YÜZLERCE KESİK",
+     "highlight": "BİTMEYEN MONTAJ"
+    }
+   }
+  },
+  {
+   "say": "Artık Submagic ile bu zahmetli süreci tamamen otomatik hale getirebilirsin.",
+   "captions": [
+    "Artık *Submagic* ile",
+    "bu süreci *otomatik* yapabilirsin."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "Yapay Zekâ Video Editörü",
+     "button": "Temizle",
+     "sticker_top": "TEK TIKLA",
+     "sticker_big": "OTOMATİK",
+     "sticker_bottom": "AKICI VİDEO"
+    }
+   }
+  },
+  {
+   "say": "Yapay zekâ ses kaydını tarayıp boşlukları ve gereksiz dolgu kelimeleri anında saptıyor.",
+   "captions": [
+    "Yapay zekâ ses kaydını tarayıp",
+    "*boşlukları* ve *kelimeleri* saptıyor."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Sessizlikleri ve duraklamaları temizle",
+     "command": "/remove-silence",
+     "tag": "Submagic AI",
+     "wait": "Ses dalgaları analiz ediliyor...",
+     "done": "Gereksiz kısımlar temizlendi!",
+     "result": "Akıcı Konuşma"
+    }
+   }
+  },
+  {
+   "say": "Tek bir dokunuşla tüm duraklamalar siliniyor ve konuşman kusursuz bir tempoya ulaşıyor.",
+   "captions": [
+    "Tek dokunuşla *duraklamalar* siliniyor,",
+    "konuşman *kusursuz* bir tempoya ulaşıyor."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Hızlı Temizlik",
+     "screen_title": "Submagic Paneli",
+     "steps": [
+      "Videoyu yükle",
+      "Sessizlik filtresini aç",
+      "Dolgu kelimeleri sil"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Eski usul elle kesme yöntemleri bitti, yerini yapay zekâ destekli ritim aldı.",
+   "captions": [
+    "*Eski* elle kesme yöntemleri bitti,",
+    "yerini *akıllı* ritim aldı."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Manuel Kesme & Biçme",
+     "good": "SUBMAGIC",
+     "good_sub": "Otomatik Ayıklama",
+     "good_items": [
+      "Hızlı tempo",
+      "Sıfır duraklama",
+      "Dinamik ses",
+      "Zaman tasarrufu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 43.37,
+ "topic": "Submagic'in \"Remove Silence & Filler Words\" özelliğiyle videondaki gereksiz duraklamaları, sessizlikleri ve \"ııı\", \"şey\" gibi dolgu kelimeleri tek tıkla otomatik temizleyerek akıcı ve dinamik bir konuşma temposu yakalamak."
+}

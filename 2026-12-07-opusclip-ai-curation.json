@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-07-opusclip-ai-curation",
+ "title": "opusclip_ai_curation",
+ "youtube_title": "Uzun Videoları Kırpmayı Bırak: Tek Komutla Viral Klipler Çıkar ✂️",
+ "instagram_text": "OpusClip yapay zekâ filtreleme özelliğiyle saatler süren videolardan tam istediğiniz viral anları saniyeler içinde ayıklayın.\n\nUzun yayınları baştan sona izleyip klip aramak yerine, yapay zekâya doğrudan ne aradığınızı söyleyin. İster sadece belirli bir konuşmacıyı, ister en komik anları tek bir komutla filtreleyebilirsiniz.\n\nAracı hemen denemek için: https://opus.pro/?via=egemen\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #otomasyon #opusclip #içeriküretimi #videoedit",
+ "youtube_text": "OpusClip yapay zekâ filtreleme özelliğiyle saatler süren videolardan tam istediğiniz viral anları saniyeler içinde ayıklayın.\n\nUzun yayınları baştan sona izleyip klip aramak yerine, yapay zekâya doğrudan ne aradığınızı söyleyin. İster sadece belirli bir konuşmacıyı, ister en komik anları tek bir komutla filtreleyebilirsiniz.\n\nAracı hemen denemek için: https://opus.pro/?via=egemen\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #otomasyon #opusclip #içeriküretimi #videoedit #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımları aşağıda bulabilirsin:\n\n1. OpusClip paneline uzun videonu yükle\n2. AI Curation filtresine aradığın konuyu veya duyguyu prompt olarak yaz\n3. Tek tıkla sadece o kısımlardan oluşan dikey klipleri al\n\nAraca ulaşmak için: https://opus.pro/?via=egemen",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımları aşağıda bulabilirsin:\n\n1. OpusClip paneline uzun videonu yükle\n2. AI Curation filtresine aradığın konuyu veya duyguyu prompt olarak yaz\n3. Tek tıkla sadece o kısımlardan oluşan dikey klipleri al\n\nAraca ulaşmak için: https://opus.pro/?via=egemen\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Uzun videolardan klip çıkarmak için saatlerce izliyorsan dur.",
+   "captions": [
+    "*Uzun* videolardan klip çıkarmak için",
+    "*saatlerce* izliyorsan *dur*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SAATLERCE İZLEME",
+      "ZAMAN KAYBI"
+     ],
+     "highlight": "ZAMAN KAYBI",
+     "stamp": "YANLIŞ YÖNTEM"
+    }
+   }
+  },
+  {
+   "say": "İlk büyük hata, saatler süren yayını tek tek elle kesmeye çalışmak.",
+   "captions": [
+    "İlk büyük hata,",
+    "yayını *elle* *kesmeye* çalışmak."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Dakikalarca izlemek",
+      "Elle zaman damgası",
+      "Tek tek kesmek"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci hata ise standart araçların her konuyu rastgele kesmesine razı olmak.",
+   "captions": [
+    "İkinci hata, her konuyu",
+    "*rastgele* *kesilmesine* razı olmak."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "RASTGELE",
+     "strike": "Alakasız Klipler",
+     "good": "FİLTRELİ",
+     "good_sub": "Tam odaklı üretim",
+     "good_items": [
+      "Hedef Konu",
+      "Doğru Duygu",
+      "Doğru Kişi"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Doğru yöntem OpusClip içerisindeki yapay zekâ filtreleme özelliğini kullanmak.",
+   "captions": [
+    "Doğru yöntem *OpusClip* içindeki",
+    "*filtreleme* *özelliğini* kullanmak."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "OpusClip",
+     "tagline": "AI Video Curation",
+     "button": "Klipleri Üret",
+     "sticker_top": "Akıllı Filtre",
+     "sticker_big": "YAPAY ZEKA",
+     "sticker_bottom": "Otomatik Kurgu"
+    }
+   }
+  },
+  {
+   "say": "Videonun linkini yapıştırıyorsun ve aradığın konuyu metin olarak yazıyorsun.",
+   "captions": [
+    "*Linkini* yapıştırıyorsun ve",
+    "konuyu *metin* olarak yazıyorsun."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Sadece yapay zekâ tartışılan anları bul",
+     "command": "/curate",
+     "tag": "OpusClip AI",
+     "wait": "Konuşmalar analiz ediliyor",
+     "done": "Hedef anlar yakalandı",
+     "result": "Hazır Klipler"
+    }
+   }
+  },
+  {
+   "say": "İster sadece belirli bir konuşmacıyı, ister en heyecanlı tartışmaları seçtir.",
+   "captions": [
+    "İster *belirli* *konuşmacıyı*,",
+    "ister *en* *heyecanlı* anları seçtir."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Filtreleme Seçenekleri",
+     "items": [
+      {
+       "title": "Konuşmacı Filtresi",
+       "sub": "Sadece tek bir kişiyi ayır",
+       "icon": "mic"
+      },
+      {
+       "title": "Duygu Analizi",
+       "sub": "Tartışma ve kahkaha anları",
+       "icon": "spark"
+      },
+      {
+       "title": "Anahtar Kelime",
+       "sub": "Yalnızca ilgili başlıklar",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Sistem uzun videoyu tarayıp altyazıları ve dinamik geçişleri hazır dikey kliplere dönüştürüyor.",
+   "captions": [
+    "Altyazıları ve dinamik geçişleri",
+    "*otomatik* *dikey* kurguluyor."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Kurgu Süreci",
+     "screen_title": "OpusClip",
+     "steps": [
+      "Yayını Tara",
+      "İlgili Konuyu Bul",
+      "Altyazı Ekle",
+      "Dikey Boyutla"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 38.71,
+ "topic": "OpusClip'in \"AI Curation\" (Gelişmiş Filtreleme) özelliğiyle saatler süren uzun bir yayından sadece belirli bir konuya, duyguya veya konuşmacıya ait en dikkat çekici anları prompt ile filtreleyip tek seferde viral klipler halinde çıkartmak."
+}

@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-19-submagic-magic-cut-otomatik-kurgu",
+ "title": "submagic-magic-cut-otomatik-kurgu",
+ "youtube_title": "Uzun Videoları Tek Tıkla Kısaltan Yapay Zekâ: Magic Cut ✂️",
+ "instagram_text": "Submagic Magic Cut ile tek plan uzun videolarınızı saniyeler içinde dinamik Reels ve Shorts formatına getirin.\n\nKamera karşısında konuşurken takıldığınız, sustuğunuz veya tekrara düştüğünüz kısımları tek tek kesmek saatlerinizi alabilir. Yapay zekâ destekli kurgu aracı https://submagic.co/?via=egemen-161849, videonuzdaki en akıcı kısımları otomatik tespit edip gereksiz sahneleri tek hamlede temizliyor.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #submagic #içeriküretimi",
+ "youtube_text": "Submagic Magic Cut ile tek plan uzun videolarınızı saniyeler içinde dinamik Reels ve Shorts formatına getirin.\n\nKamera karşısında konuşurken takıldığınız, sustuğunuz veya tekrara düştüğünüz kısımları tek tek kesmek saatlerinizi alabilir. Yapay zekâ destekli kurgu aracı https://submagic.co/?via=egemen-161849, videonuzdaki en akıcı kısımları otomatik tespit edip gereksiz sahneleri tek hamlede temizliyor.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #submagic #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim akıllı kurgu adımları:\n\n1. Uzun konuşma videonu Submagic paneline yükle.\n2. 'Magic Cut' özelliğini seçerek duraklama ve tekrarları yapay zekâya temizlet.\n3. Otomatik oluşan dinamik kurguyu indir ve paylaş.\n\nAracı incelemek için link: https://submagic.co/?via=egemen-161849",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim akıllı kurgu adımları:\n\n1. Uzun konuşma videonu Submagic paneline yükle.\n2. 'Magic Cut' özelliğini seçerek duraklama ve tekrarları yapay zekâya temizlet.\n3. Otomatik oluşan dinamik kurguyu indir ve paylaş.\n\nAracı incelemek için link: https://submagic.co/?via=egemen-161849\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Kamera karşısında yaptığın hataları tek tek keserek saatlerini harcıyorsun.",
+   "captions": [
+    "Kamera karşısında *yaptığın* *hataları*",
+    "tek tek *keserek* zaman harcama."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SAATLERCE",
+      "MONTAJ YAPMA"
+     ],
+     "highlight": "MONTAJ",
+     "stamp": "HIZLI KURGU"
+    }
+   }
+  },
+  {
+   "say": "Oysa tek plan çekilmiş uzun bir konuşmayı üç adımda dinamik videoya çevirebilirsin.",
+   "captions": [
+    "Uzun konuşmanı *üç* *adımda*",
+    "dinamik videoya *çevirebilirsin*."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Akıllı Kurgu · 3 Adım",
+     "screen_title": "Video İşleme",
+     "steps": [
+      "Videoyu Yükle",
+      "Magic Cut Çalıştır",
+      "Hazır Kurguyu Al"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İlk adım, duraksadığın veya takıldığın tüm kaydı doğrudan Submagic içine yüklemek.",
+   "captions": [
+    "İlk adım, kaydını doğrudan",
+    "*Submagic* paneline *yüklemek*."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "Yapay Zekâ Video Editörü",
+     "button": "Video Yükle",
+     "sticker_top": "ADIM 1",
+     "sticker_big": "YÜKLE",
+     "sticker_bottom": "Tek Plan Kayıt"
+    }
+   }
+  },
+  {
+   "say": "İkinci adımda Magic Cut modunu açarak gereksiz yerleri yapay zekâya bırakıyorsun.",
+   "captions": [
+    "İkinci adımda *Magic* *Cut* ile",
+    "gereksiz yerleri *temizlet*."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Konuşmadaki hataları ve duraklamaları sil",
+     "command": "/magic-cut",
+     "tag": "Submagic AI",
+     "wait": "Sahneler analiz ediliyor...",
+     "done": "Gereksiz anlar temizlendi",
+     "result": "Dinamik Akış"
+    }
+   }
+  },
+  {
+   "say": "Sistem uzun sessizlikleri, kelime tekrarlarını ve donuk anları anında eliyor.",
+   "captions": [
+    "Uzun *sessizlikler* ve *tekrarlar*",
+    "videodan anında *eleniyor*."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Uzun Sessizlikler",
+      "Kelime Hataları",
+      "Tekrarlanan Cümleler"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü adımda geriye sadece enerjik ve en akıcı cümlelerin birleşimi kalıyor.",
+   "captions": [
+    "Üçüncü adımda geriye sadece",
+    "*enerjik* ve *akıcı* anlar kalıyor."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "KLASİK MONTAJ",
+     "strike": "Dakikalarca Kırpma",
+     "good": "MAGIC CUT",
+     "good_sub": "Otomatik Ayıklama",
+     "good_items": [
+      "Hızlı Akış",
+      "Sıfır Duraklama",
+      "Temiz Ses",
+      "Yayına Hazır"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece tek bir tuşla dakikalar süren çekim, saniyeler içinde hazır hale geliyor.",
+   "captions": [
+    "Dakikalar süren çekim",
+    "*saniyeler* içinde *hazır*."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "preview_title": "Kısa Video Çıktısı",
+     "items": [
+      "Gereksiz yerler kesildi",
+      "Akış optimize edildi",
+      "Kısa video üretildi"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 40.08,
+ "topic": "Submagic'in \"Magic Cut\" (Akıllı Sahne Kesme) özelliğiyle tek plan çekilmiş uzun konuşma videondaki gereksiz, hatalı veya tekrara düşen sahneleri yapay zekâya otomatik tespit ettirip en dinamik anları birleştirerek saniyeler içinde akıcı bir kısa videoya dönüştürmek."
+}

@@ -1,0 +1,187 @@
+{
+ "id": "2026-12-12-elevenlabs-voice-design-hatalari",
+ "title": "elevenlabs-voice-design-hatalari",
+ "youtube_title": "Yapay Zekâ Seslerini Yanlış Kullanıyorsun! 🎙️",
+ "instagram_text": "ElevenLabs Voice Design ile sıfırdan benzersiz yapay zekâ karakter sesleri oluşturun. Hazır ses kütüphanelerindeki aynı tonları kullanmak yerine kendi karakterinizin yaşını, aksanını ve tonlamasını metin komutlarıyla belirleyebilirsiniz. Tüm detayları ElevenLabs üzerinden keşfedebilirsiniz: https://try.elevenlabs.io/ltkcv8jbeob1\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #seslendirme #elevenlabs #içeriküretimi",
+ "youtube_text": "ElevenLabs Voice Design ile sıfırdan benzersiz yapay zekâ karakter sesleri oluşturun. Hazır ses kütüphanelerindeki aynı tonları kullanmak yerine kendi karakterinizin yaşını, aksanını ve tonlamasını metin komutlarıyla belirleyebilirsiniz. Tüm detayları ElevenLabs üzerinden keşfedebilirsiniz: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #seslendirme #elevenlabs #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımlarla kendi özgün sesini tasarlayabilirsin:\n\n1. https://try.elevenlabs.io/ltkcv8jbeob1 paneline girip Voice Design bölümünü aç.\n2. Cinsiyet, yaş aralığı ve aksan tercihlerini belirle.\n3. Karakterin duygu durumunu ve konuşma tarzını metinle tarif et.\n\nAraca buradan ulaşabilirsin: https://try.elevenlabs.io/ltkcv8jbeob1",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımlarla kendi özgün sesini tasarlayabilirsin:\n\n1. https://try.elevenlabs.io/ltkcv8jbeob1 paneline girip Voice Design bölümünü aç.\n2. Cinsiyet, yaş aralığı ve aksan tercihlerini belirle.\n3. Karakterin duygu durumunu ve konuşma tarzını metinle tarif et.\n\nAraca buradan ulaşabilirsin: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Videolarında herkesin kullandığı hazır yapay zekâ seslerini seçiyorsan hemen dur.",
+   "captions": [
+    "*Hazır* yapay zekâ *seslerini*",
+    "seçiyorsan *hemen* *dur.*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "AYNI SESLERİ",
+      "KULLANMAYI DURDUR"
+     ],
+     "highlight": "DURDUR",
+     "stamp": "BÜYÜK HATA"
+    }
+   }
+  },
+  {
+   "say": "İlk hata, binlerce kişinin kullandığı standart ses kütüphanesine takılıp kalmak.",
+   "captions": [
+    "İlk hata, *standart* ses",
+    "kütüphanesine *takılıp* *kalmak.*"
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Popüler hazır sesler",
+      "Robotik klişeler",
+      "Tekdüze tonlama"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Doğrusu ise ElevenLabs içerisindeki Voice Design sekmesini kullanmak.",
+   "captions": [
+    "Doğrusu *ElevenLabs* içindeki",
+    "*Voice* *Design* özelliğidir."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs",
+     "tagline": "Voice Design Aracı",
+     "button": "Ses Tasarla",
+     "sticker_top": "ÖZGÜN",
+     "sticker_big": "TASARLA",
+     "sticker_bottom": "Karakter Sesi"
+    }
+   }
+  },
+  {
+   "say": "İkinci hata, sadece kadın veya erkek seçip rastgele bir ton beklemek.",
+   "captions": [
+    "Sadece *cinsiyet* *seçip*",
+    "rastgele *ton* *beklemeyin.*"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "YÜZEYSEL SEÇİM",
+     "strike": "Sadece cinsiyet seçmek",
+     "good": "TAM KONTROL",
+     "good_sub": "Detaylı parametreler",
+     "good_items": [
+      "Yaş grubu",
+      "Aksan",
+      "Tonlama şiddeti",
+      "Özgün kimlik"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Voice Design üzerinde yaş aralığını, aksanı ve tonlama gücünü netleştirin.",
+   "captions": [
+    "Yaş aralığını, *aksanı*",
+    "ve *tonlama* *gücünü* netleştirin."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Karakter Ayarları",
+     "items": [
+      {
+       "title": "Yaş Seçimi",
+       "sub": "Genç, orta yaş veya yaşlı",
+       "icon": "gear"
+      },
+      {
+       "title": "Aksan & Dil",
+       "sub": "Bölgesel ve doğal tını",
+       "icon": "mic"
+      },
+      {
+       "title": "Vurgu Gücü",
+       "sub": "Dinamik duygu kontrolü",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü hata ise metin kutusuna karakterin konuşma tarzını tarif etmemek.",
+   "captions": [
+    "Karakterin *konuşma* *tarzını*",
+    "metinle *tarif* *etmemek.*"
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "KAYBOLAN DETAYLAR",
+     "highlight": "Eksik Prompt"
+    }
+   }
+  },
+  {
+   "say": "Kutuya enerjik, fısıldayan ya da sakin bir belgesel anlatıcısı gibi komutlar yazabilirsiniz.",
+   "captions": [
+    "*Enerjik* veya *sakin*",
+    "bir *belgesel* *anlatıcısı* yazın."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Karakter Tarzı",
+     "command": "Derin, sakin ve merak uyandıran bir anlatıcı",
+     "tag": "Prompt",
+     "wait": "Ses üretiliyor...",
+     "done": "Özel ses hazır",
+     "result": "Benzersiz Karakter"
+    }
+   }
+  },
+  {
+   "say": "Böylece sadece sizin projelerinize özel, başka hiçbir yerde olmayan bir ses kimliği oluşur.",
+   "captions": [
+    "Sadece *size* *özel*",
+    "bir *ses* *kimliği* oluşur."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Karakter parametrelerini gir",
+      "Tarz komutunu yaz",
+      "Özgün sesi projende kullan"
+     ],
+     "preview_title": "Özgün Ses Kimliği"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 46.3,
+ "topic": "ElevenLabs'in \"Voice Design\" özelliğiyle yaş, cinsiyet, aksan ve tonlama tercihlerini seçip metin komutu girerek sıfırdan tamamen benzersiz bir yapay zekâ karakter sesi tasarlamak."
+}

@@ -1,0 +1,192 @@
+{
+ "id": "2026-12-14-higgsfield-motion-brush-ile-fotografa-hareket",
+ "title": "higgsfield-motion-brush-ile-fotografa-hareket",
+ "youtube_title": "Fotoğraftaki Suyu ve Dumanı Canlandıran Yapay Zekâ 🌊",
+ "instagram_text": "Durağan fotoğraflara hareket fırçasıyla sinematik akış kazandırın.\n\nHiggsfield platformundaki Motion Brush özelliği sayesinde ürün veya manzara çekimlerinde sadece su, alev veya duman gibi alanları seçerek canlandırmak mümkün. Görselin geri kalanı sabit kalırken seçilen bölge doğal bir akışkanlık kazanıyor.\n\nİçeriklerinizi video formatına dönüştürmek için aracı hemen inceleyebilirsiniz: https://higgsfield.ai?fpr=egemen-b32749\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #higgsfield #videoüretimi #içeriküretimi",
+ "youtube_text": "Durağan fotoğraflara hareket fırçasıyla sinematik akış kazandırın.\n\nHiggsfield platformundaki Motion Brush özelliği sayesinde ürün veya manzara çekimlerinde sadece su, alev veya duman gibi alanları seçerek canlandırmak mümkün. Görselin geri kalanı sabit kalırken seçilen bölge doğal bir akışkanlık kazanıyor.\n\nİçeriklerinizi video formatına dönüştürmek için aracı hemen inceleyebilirsiniz: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #higgsfield #videoüretimi #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Fotoğraflarındaki belirli alanları canlandırma adımları:\n1. Higgsfield paneline durağan fotoğrafını yükle.\n2. Motion Brush fırçasıyla sadece su, alev veya duman alanını boya.\n3. Akış yönünü belirleyip sinematik videoyu oluştur.\n\nAraca buradan ulaşabilirsin: https://higgsfield.ai?fpr=egemen-b32749",
+ "first_comment": "Selam! 👋 Fotoğraflarındaki belirli alanları canlandırma adımları:\n1. Higgsfield paneline durağan fotoğrafını yükle.\n2. Motion Brush fırçasıyla sadece su, alev veya duman alanını boya.\n3. Akış yönünü belirleyip sinematik videoyu oluştur.\n\nAraca buradan ulaşabilirsin: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Durağan ürün fotoğraflarını videoya dönüştürmek için saatlerce uğraşıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "Durağan *ürün* *fotoğraflarını*",
+    "videoya dönüştürmek için *uğraşıyorsan*",
+    "*zaman* *kaybediyorsun.*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "FOTOĞRAFLARI",
+      "CANLANDIR"
+     ],
+     "highlight": "CANLANDIR",
+     "stamp": "YENİ YÖNTEM"
+    }
+   }
+  },
+  {
+   "say": "Bir içerik üreticisi düşün, elinde harika bir kahve fincanı fotoğrafı var ama akışta hiç dikkat çekmiyor.",
+   "captions": [
+    "*Bir* *içerik* *üreticisi* düşün,",
+    "elinde harika bir kahve fincanı var",
+    "ama *akışta* dikkat çekmiyor."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "SIRADAN PAYLAŞIMLAR",
+     "highlight": "DURAĞAN GÖRSEL"
+    }
+   }
+  },
+  {
+   "say": "Fotoğrafın tamamını videoya çevirdiğinde ise bardak bükülüyor ve yazıların formu tamamen bozuluyor.",
+   "captions": [
+    "Fotoğrafın *tamamını* çevirince",
+    "bardak *bükülüyor*",
+    "ve formu tamamen *bozuluyor.*"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "HATALI HAREKET",
+     "strike": "Tüm Görseli Oynatmak",
+     "good": "BÖLGESEL AKIŞ",
+     "good_sub": "Sadece dumanı seç",
+     "good_items": [
+      "Sabit Ürün",
+      "Doğal Akış",
+      "Bozulmayan Form"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bu üretici Higgsfield platformuna girip görseli yüklüyor.",
+   "captions": [
+    "Bu üretici *Higgsfield*",
+    "platformuna girip *görseli* yüklüyor."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Higgsfield",
+     "tagline": "Yapay Zekâ Video Stüdyosu",
+     "button": "Görsel Yükle",
+     "sticker_top": "AI",
+     "sticker_big": "FIRÇA",
+     "sticker_bottom": "Motion Brush"
+    }
+   }
+  },
+  {
+   "say": "Ardından hareket fırçasını seçip sadece fincandan tüten dumanı boyuyor.",
+   "captions": [
+    "Ardından *hareket* *fırçasını* seçip",
+    "sadece tüten *dumanı* *boyuyor.*"
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Görsel yüklendi",
+     "command": "/motion-brush duman_alani",
+     "tag": "Higgsfield",
+     "wait": "Bölge taranıyor...",
+     "done": "Duman alanı seçildi",
+     "result": "Hareket Yönü: Yukarı"
+    }
+   }
+  },
+  {
+   "say": "Sistem görselin geri kalanını tamamen sabit tutarak yalnızca boyanan alana doğal bir akışkanlık kazandırıyor.",
+   "captions": [
+    "Görselin *kalanı* *sabit* duruyor,",
+    "yalnızca seçilen alana",
+    "*doğal* *akışkanlık* veriliyor."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Sabit Görsel",
+     "right": "Canlı Duman",
+     "chips": [
+      "Sıfır Bozulma",
+      "Kusursuz Akış"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Aynı taktikle şelale suyunu, kamp ateşini veya dalgaları saniyeler içinde canlandırabilirsin.",
+   "captions": [
+    "Aynı taktikle *şelale* *suyunu*,",
+    "*kamp* *ateşini* veya dalgaları",
+    "kolayca *canlandırabilirsin.*"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "KULLANIM ALANLARI",
+     "items": [
+      {
+       "title": "Akan Su ve Dalga",
+       "sub": "Doğal Nehir Akışı",
+       "icon": "play"
+      },
+      {
+       "title": "Alev ve Kıvılcım",
+       "sub": "Gerçekçi Yanma",
+       "icon": "bolt"
+      },
+      {
+       "title": "Duman ve Buhar",
+       "sub": "Ürün Çekimleri",
+       "icon": "spark"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Haftalarca animasyon kurgusuyla uğraşmadan profesyonel video içerikleri üretmek işte bu kadar pratik.",
+   "captions": [
+    "*Animasyonla* uğraşmadan",
+    "profesyonel *video* üretmek",
+    "işte bu kadar *pratik.*"
+   ],
+   "scene": {
+    "type": "calendar",
+    "params": {
+     "top": "ÇALIŞMA SÜRESİ",
+     "big": "1",
+     "unit": "DAKİKA",
+     "note": "Kurgu Masrafı Yok",
+     "banner": "HIZLI ÜRETİM"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 50.97,
+ "topic": "Higgsfield'ın \"Motion Brush\" (Hareket Fırçası) özelliğiyle durağan bir manzara veya ürün fotoğrafındaki sadece su, duman veya alev gibi belirli alanları boyayarak görselin geri kalanını sabit tutup hedeflenen bölgeye hiper-gerçekçi akışkan hareketler kazandırmak."
+}

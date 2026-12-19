@@ -1,0 +1,188 @@
+{
+ "id": "2026-12-10-elevenlabs-ses-efekti-rehberi",
+ "title": "elevenlabs-ses-efekti-rehberi",
+ "youtube_title": "Metinden Ses Efekti Üretme: Stok Sitelerine Son! 🔊",
+ "instagram_text": "Yapay zekâ ile metinden telifsiz ses efekti üretmek artık mümkün. Video kurgularınız, animasyonlarınız veya oyun projeleriniz için doğru ses efektini bulmak saatlerinizi alabilir.\n\nElevenLabs Sound Effects özelliğiyle sahneyi sadece metin olarak yazarak saniyeler içinde özel efektler ve ambiyans sesleri oluşturabilirsiniz. Tüm süreci https://try.elevenlabs.io/ltkcv8jbeob1 üzerinden yönetebilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #sesefekti #videoeditleme #otomasyon",
+ "youtube_text": "Yapay zekâ ile metinden telifsiz ses efekti üretmek artık mümkün. Video kurgularınız, animasyonlarınız veya oyun projeleriniz için doğru ses efektini bulmak saatlerinizi alabilir.\n\nElevenLabs Sound Effects özelliğiyle sahneyi sadece metin olarak yazarak saniyeler içinde özel efektler ve ambiyans sesleri oluşturabilirsiniz. Tüm süreci https://try.elevenlabs.io/ltkcv8jbeob1 üzerinden yönetebilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #sesefekti #videoeditleme #otomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoların veya oyunların için özel ses efekti üretme adımları:\n\n1. https://try.elevenlabs.io/ltkcv8jbeob1 paneline girip Sound Effects sekmesini aç.\n2. Sahneyi veya istediğin sesi İngilizce komut olarak yaz (örn: futuristic door opening).\n3. Saniyeler içinde üretilen varyasyonlardan dilediğini indirip kullan.",
+ "first_comment": "Selam! 👋 Videoların veya oyunların için özel ses efekti üretme adımları:\n\n1. https://try.elevenlabs.io/ltkcv8jbeob1 paneline girip Sound Effects sekmesini aç.\n2. Sahneyi veya istediğin sesi İngilizce komut olarak yaz (örn: futuristic door opening).\n3. Saniyeler içinde üretilen varyasyonlardan dilediğini indirip kullan.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Videoların için saatlerce telifsiz ses efekti arıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Saatlerce* ses efekti",
+    "aramakla *zaman* kaybetme"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SES EFEKTİ",
+      "ARAMAYI BIRAK"
+     ],
+     "highlight": "SES EFEKTİ",
+     "stamp": "YENİ YÖNTEM"
+    }
+   }
+  },
+  {
+   "say": "Eski yöntemde stok kütüphanelerini gezer, reklamlarla boğuşur ve istediğin tonu asla tam bulamazdın.",
+   "captions": [
+    "Eski usul *stok* kütüphaneleri",
+    "ve *bitmeyen* reklamlar"
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Saatlerce stok arama",
+      "Telif riskleri",
+      "Uymayan ses tonları"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üstelik binlerce kişinin kullandığı klişe sesleri projenize eklemek zorunda kalırdınız.",
+   "captions": [
+    "Herkesin kullandığı",
+    "*klişe* sesler artık bitti"
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "HERKES AYNI SESİ KULLANIYOR",
+     "highlight": "KENDİ EFEKTİNİ ÜRET"
+    }
+   }
+  },
+  {
+   "say": "Artık ElevenLabs ile sadece hayalindeki sesi tarif etmen yeterli.",
+   "captions": [
+    "*ElevenLabs* ile sadece",
+    "istediğin sesi *tarif* *et*"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YOL",
+     "strike": "Stok kütüphanesi",
+     "good": "YENİ YOL",
+     "good_sub": "ElevenLabs Sound Effects",
+     "good_items": [
+      "Yapay Zekâ",
+      "Tam Özelleştirme",
+      "Saniyeler İçinde"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Örneğin fütüristik bir kapı açılışı veya yağmur altında ayak sesleri yazıyorsun.",
+   "captions": [
+    "*Fütüristik* kapı sesi ya da",
+    "yağmurda *ayak* *sesleri*"
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "İstediğin sahneyi tarif et",
+     "command": "futuristic spaceship door opening",
+     "tag": "ElevenLabs",
+     "wait": "Ses sentezleniyor...",
+     "done": "Efekt hazır!",
+     "result": "4 alternatif ses"
+    }
+   }
+  },
+  {
+   "say": "Saniyeler içinde projene birebir uyan dört farklı alternatif hazırlanıyor.",
+   "captions": [
+    "Saniyeler içinde *dört*",
+    "farklı *alternatif* hazır"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs",
+     "tagline": "AI Sound Generator",
+     "button": "İndir",
+     "sticker_top": "ANINDA",
+     "sticker_big": "4 SES",
+     "sticker_bottom": "Yüksek Kalite"
+    }
+   }
+  },
+  {
+   "say": "Süreyi belirleyebilir, komutu güncelleyerek tam aradığın ritmi kolayca yakalayabilirsin.",
+   "captions": [
+    "*Süreyi* belirle ve",
+    "tam istediğin *ritmi* yakala"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Üretim Adımları",
+     "screen_title": "Sound Effects",
+     "steps": [
+      "Metin komutunu gir",
+      "Ses süresini ayarla",
+      "Beğendiğin varyasyonu seç",
+      "Projeye ekle"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üstelik üretilen tüm sesler tamamen telifsiz olduğu için her platformda güvenle kullanılıyor.",
+   "captions": [
+    "Tamamen *telifsiz* sesler",
+    "her platformda *güvenli*"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Kullanım Alanları",
+     "items": [
+      {
+       "title": "Video İçerikleri",
+       "sub": "Shorts, Reels, YouTube",
+       "icon": "play"
+      },
+      {
+       "title": "Oyun Geliştirme",
+       "sub": "Özgün atmosfer sesleri",
+       "icon": "spark"
+      },
+      {
+       "title": "Animasyon & Sinema",
+       "sub": "Temiz ses tasarımı",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 49.98,
+ "topic": "ElevenLabs'in \"Sound Effects\" (Ses Efektleri) özelliğiyle sadece sahneyi anlatan bir metin komutu yazarak videoların, oyunların veya animasyonların için ihtiyaç duyduğun patlama, ayak sesi ya da fütüristik ambiyans seslerini telifsiz olarak saniyeler içinde üretmek."
+}

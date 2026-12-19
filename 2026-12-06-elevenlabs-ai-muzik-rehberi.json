@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-06-elevenlabs-ai-muzik-rehberi",
+ "title": "elevenlabs-ai-muzik-rehberi",
+ "youtube_title": "Videolarına Telifsiz Müzik Üretmenin 4 Adımı 🎵",
+ "instagram_text": "Yapay zekâ ile telifsiz fon müziği üretme yöntemi sayesinde içerikleriniz telif engeline takılmadan öne çıkıyor.\n\nStok müzik sitelerinde saatlerce arama yapmak yerine sahnenizin ritmini tarif edebilirsiniz. https://try.elevenlabs.io/ltkcv8jbeob1 Music özelliği tek komutla videonuzun havasına uyan özgün parçalar oluşturur.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #içeriküretimi #müzik",
+ "youtube_text": "Yapay zekâ ile telifsiz fon müziği üretme yöntemi sayesinde içerikleriniz telif engeline takılmadan öne çıkıyor.\n\nStok müzik sitelerinde saatlerce arama yapmak yerine sahnenizin ritmini tarif edebilirsiniz. https://try.elevenlabs.io/ltkcv8jbeob1 Music özelliği tek komutla videonuzun havasına uyan özgün parçalar oluşturur.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #içeriküretimi #müzik #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videodaki adımların özeti:\n1. ElevenLabs panelinde Music sekmesine girin.\n2. Sahnenin türünü, temposunu ve enstrümanlarını yazın.\n3. Telifsiz parçayı indirip videonuza ekleyin.\n\nAracı incelemek için: https://try.elevenlabs.io/ltkcv8jbeob1",
+ "first_comment": "Selam! 👋 Videodaki adımların özeti:\n1. ElevenLabs panelinde Music sekmesine girin.\n2. Sahnenin türünü, temposunu ve enstrümanlarını yazın.\n3. Telifsiz parçayı indirip videonuza ekleyin.\n\nAracı incelemek için: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Stok sitelerinde fon müziği aramaktan yorulduysan bu yöntemi dene.",
+   "captions": [
+    "*Stok* *sitelerinde* müzik aramaktan",
+    "yorulduysan bu *yöntemi* dene."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "FON MÜZİĞİ",
+      "ARAMAYI BIRAK"
+     ],
+     "highlight": "BIRAK",
+     "stamp": "YENİ YÖNTEM"
+    }
+   }
+  },
+  {
+   "say": "Tek bir cümleyle videona özel telifsiz müzik üretebiliyorsun.",
+   "captions": [
+    "*Tek* *bir* *cümleyle*",
+    "videona *özel* müzik üret."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "KLASİK YOL",
+     "strike": "Saatlerce stok müzik ara",
+     "good": "YAPAY ZEKÂ",
+     "good_sub": "Tek komutla sıfırdan üretim",
+     "good_items": [
+      "Telifsiz",
+      "Tam ritim",
+      "Özgün ses"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İlk adım, ElevenLabs panelinde müzik sekmesini açmak.",
+   "captions": [
+    "İlk adım, *ElevenLabs* panelinde",
+    "*müzik* *sekmesini* açmak."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Üretim Adımları",
+     "screen_title": "Adım 1",
+     "steps": [
+      "Paneli aç",
+      "Türü seç",
+      "Komutu yaz",
+      "İndir"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci adım, sahnenin hissini ve ritmini net şekilde yaz.",
+   "captions": [
+    "İkinci adım, *sahnenin* *hissini*",
+    "ve *ritmini* net şekilde yaz."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Komut oluşturucu",
+     "command": "Enerjik lo-fi ritim, odaklanma hissi",
+     "tag": "ElevenLabs",
+     "wait": "Parça besteleniyor...",
+     "done": "Müzik hazır",
+     "result": "Özgün Ses"
+    }
+   }
+  },
+  {
+   "say": "İster gerilim dolu bir sinematik ses, ister enerjik bir tempo seç.",
+   "captions": [
+    "İster *gerilim* dolu sinematik ses,",
+    "ister *enerjik* bir tempo seç."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Müzik Tarzları",
+     "items": [
+      {
+       "title": "Sinematik Gerilim",
+       "sub": "Derin baslar",
+       "icon": "spark"
+      },
+      {
+       "title": "Dinamik Lo-Fi",
+       "sub": "Tempolu vuruşlar",
+       "icon": "play"
+      },
+      {
+       "title": "Teknoloji Fonu",
+       "sub": "Fütüristik ritimler",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü adım, üretilen alternatifleri dinle ve beğendiğini hemen indir.",
+   "captions": [
+    "Üçüncü adım, *alternatifleri* *dinle*",
+    "ve beğendiğini hemen *indir*."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "preview_title": "Arka Plan Müziği",
+     "items": [
+      "Varyasyonları dinle",
+      "Süreyi ayarla",
+      "Projeye yerleştir"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Artık telif uyarısı korkusu olmadan videolarını yayınlayabilirsin.",
+   "captions": [
+    "Artık *telif* *korkusu* olmadan",
+    "videolarını *yayınlayabilirsin*."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs Music",
+     "tagline": "Yapay zekâ destekli fon müziği",
+     "button": "Kullanmaya Başla",
+     "sticker_top": "Telifsiz",
+     "sticker_big": "ÖZGÜN",
+     "sticker_bottom": "Sıfır Risk"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 34.27,
+ "topic": "ElevenLabs'in \"AI Music\" (Müzik Üretici) özelliğiyle sadece sahnenin türünü ve ritmini anlatan tek bir komut yazarak videona özel telifsiz ve tam senkronize arka plan müzikleri üretmek."
+}

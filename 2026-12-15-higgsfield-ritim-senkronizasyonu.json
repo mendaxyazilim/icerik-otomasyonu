@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-15-higgsfield-ritim-senkronizasyonu",
+ "title": "Higgsfield Ritim Senkronizasyonu",
+ "youtube_title": "Müziğin Ritmine Göre Video Üreten Yapay Zekâ 🎬",
+ "instagram_text": "Yapay zekâ ile müziğin temposuna tam oturan sinematik sahneler üretin. Higgsfield platformundaki yeni özellikle video kurgusunda saatler süren ritim eşleme derdi son buluyor. Detaylar ve erişim bağlantısı: https://higgsfield.ai?fpr=egemen-b32749\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #higgsfield #otomasyon",
+ "youtube_text": "Yapay zekâ ile müziğin temposuna tam oturan sinematik sahneler üretin. Higgsfield platformundaki yeni özellikle video kurgusunda saatler süren ritim eşleme derdi son buluyor. Detaylar ve erişim bağlantısı: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #higgsfield #otomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videodaki ritim eşleme özelliğini denemek için adımlar:\n1. https://higgsfield.ai?fpr=egemen-b32749 platformuna giriş yapın.\n2. Müziğinizi yükleyip ritim analizini başlatın.\n3. Sahne prompt'unuzu yazarak videoyu üretin.",
+ "first_comment": "Selam! 👋 Videodaki ritim eşleme özelliğini denemek için adımlar:\n1. https://higgsfield.ai?fpr=egemen-b32749 platformuna giriş yapın.\n2. Müziğinizi yükleyip ritim analizini başlatın.\n3. Sahne prompt'unuzu yazarak videoyu üretin.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Videolarında müziğin ritmine sahne uydurmak için saatlerce kesme yapıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "Videolarında *müziğin* *ritmine*",
+    "sahne uydurmak için",
+    "saatlerce *kesme* yapıyorsan *vakit* *kaybı*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "RİTME GÖRE",
+      "VİDEO KURGUSU"
+     ],
+     "highlight": "RİTME",
+     "stamp": "ESKİ YÖNTEM"
+    }
+   }
+  },
+  {
+   "say": "Eskiden vuruş noktalarını tek tek işaretleyip patlama anlarını elle hizalamak gerekiyordu.",
+   "captions": [
+    "Eskiden *vuruş* noktalarını",
+    "tek tek işaretleyip",
+    "elle *hizalamak* gerekiyordu."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Timeline işaretleme",
+      "Elle kare kesme",
+      "Uymayan geçişler"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Higgsfield yeni ritim eşleme özelliğiyle bu süreci tamamen otomatik hale getirdi.",
+   "captions": [
+    "*Higgsfield* yeni ritim özelliğiyle",
+    "bu süreci *tamamen*",
+    "otomatik hale *getirdi*."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Higgsfield",
+     "tagline": "Audio Sync Motoru",
+     "button": "Analiz Et",
+     "sticker_top": "YENİ",
+     "sticker_big": "SYNC",
+     "sticker_bottom": "Yapay Zekâ"
+    }
+   }
+  },
+  {
+   "say": "İstediğin hareketli bir ses dosyasını sisteme yüklüyorsun.",
+   "captions": [
+    "İstediğin *hareketli* bir",
+    "ses dosyasını *sisteme* yüklüyorsun."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "İşlem Sırası",
+     "screen_title": "Adım Bir",
+     "steps": [
+      "Müziği Seç",
+      "Ses Dosyasını Yükle",
+      "Türü Belirle"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yapay zekâ parçadaki bas vuruşlarını ve tempo değişimlerini saniyeler içinde analiz ediyor.",
+   "captions": [
+    "Yapay zekâ *bas* *vuruşlarını*",
+    "ve tempo değişimlerini",
+    "*saniyeler* içinde analiz ediyor."
+   ],
+   "scene": {
+    "type": "terminal",
+    "params": {
+     "title": "Audio Beats Analyzer",
+     "lines": [
+      "Müzik dosyası okundu",
+      "Vuruş haritası çıkarıldı",
+      "✓ Tempo kilitlendi"
+     ],
+     "typed": "sync --beats --audio track.mp3"
+    }
+   }
+  },
+  {
+   "say": "Ardından oluşturmak istediğin görsel sahneyi komut olarak yazıyorsun.",
+   "captions": [
+    "Ardından *oluşturmak* istediğin",
+    "görsel sahneyi *komut* olarak yaz."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Sinematik yarış arabası",
+     "command": "/generate scene: drift on beat",
+     "tag": "Higgsfield",
+     "wait": "Kareler üretiliyor...",
+     "done": "Senkron tamamlandı",
+     "result": "Video Hazır"
+    }
+   }
+  },
+  {
+   "say": "Sahnedeki araba drifti veya dans figürleri doğrudan müziğin vuruş anlarında değişiyor.",
+   "captions": [
+    "Sahnedeki *araba* *drifti*",
+    "doğrudan müziğin",
+    "*vuruş* anlarında değişiyor."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ USUL",
+     "strike": "Kaymış senkron",
+     "good": "YENİ NESİL",
+     "good_sub": "Ritimle Tam Eşzamanlı",
+     "good_items": [
+      "Hatasız Vuruş",
+      "Akıcı Sahne",
+      "Tam Zamanlama"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece kurgu masasında vakit harcamadan profesyonel bir klip elde ediyorsun.",
+   "captions": [
+    "Böylece *kurgu* masasında",
+    "vakit harcamadan",
+    "*profesyonel* klip alıyorsun."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "Kurgu Masası Derdi Yok",
+     "highlight": "Kusursuz Klip"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 43.61,
+ "topic": "Higgsfield'ın \"Prompt-to-Audio Sync\" (Otomatik Ses ve Ritim Eşleme) özelliğiyle yüklediğin hareketli bir müzik parçasının vuruş ve ritim değişimlerini yapay zekâya analiz ettirerek sahnedeki patlama, aksiyon veya dans hareketlerini müziğin temposuyla tam senkronize çalışan sinematik klipler üretmek."
+}

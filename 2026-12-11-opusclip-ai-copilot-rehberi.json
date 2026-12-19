@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-11-opusclip-ai-copilot-rehberi",
+ "title": "opusclip_ai_copilot_rehberi",
+ "youtube_title": "Uzun Videolardan İstediğin Konuyu Kliple: AI Co-Pilot 🎯",
+ "instagram_text": "Uzun videolardan sadece istediğin konuyu kliplemenin yolu https://opus.pro/?via=egemen AI Co-Pilot özelliğinde saklı.\n\nÇoğu kişi yapay zekânın sadece rastgele anları yakaladığını düşünür. Oysa anahtar kelime veya konu aramasıyla saatler süren kayıtlardan nokta atışı dikey videolar çıkarabilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #içeriküretimi #otomasyon #videoedit",
+ "youtube_text": "Uzun videolardan sadece istediğin konuyu kliplemenin yolu https://opus.pro/?via=egemen AI Co-Pilot özelliğinde saklı.\n\nÇoğu kişi yapay zekânın sadece rastgele anları yakaladığını düşünür. Oysa anahtar kelime veya konu aramasıyla saatler süren kayıtlardan nokta atışı dikey videolar çıkarabilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #içeriküretimi #otomasyon #videoedit #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. https://opus.pro/?via=egemen paneline uzun videonun bağlantısını ekle.\n2. AI Co-Pilot kutusuna aradığın konuyu veya anahtar kelimeyi yaz.\n3. Yapay zekânın sadece o bölümleri kesip hazırlamasını bekle.\n\nAraç linki: https://opus.pro/?via=egemen",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. https://opus.pro/?via=egemen paneline uzun videonun bağlantısını ekle.\n2. AI Co-Pilot kutusuna aradığın konuyu veya anahtar kelimeyi yaz.\n3. Yapay zekânın sadece o bölümleri kesip hazırlamasını bekle.\n\nAraç linki: https://opus.pro/?via=egemen\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Çoğu kişi yapay zekânın sadece rastgele anları kestiğini sanıyor.",
+   "captions": [
+    "Çoğu kişi yapay zekânın",
+    "sadece *rastgele* *anları*",
+    "kestiğini *sanıyor*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "YAPAY ZEKÂ",
+      "KLİPLERİ"
+     ],
+     "highlight": "YANLIŞ",
+     "stamp": "BÜYÜK YANILGI"
+    }
+   }
+  },
+  {
+   "say": "Yüzlerce dakikalık videodan şansa bağlı klipler beklemek zaman kaybıdır.",
+   "captions": [
+    "Yüzlerce dakikalık videodan",
+    "*şansa* *bağlı* klipler beklemek",
+    "*zaman* *kaybıdır*."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Şansa bırakmak",
+      "Saatlerce beklemek",
+      "Alakasız kesitler"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Oysa OpusClip aracındaki yapay zekâ asistanı bambaşka çalışıyor.",
+   "captions": [
+    "Oysa *OpusClip* aracındaki",
+    "yapay zekâ *asistanı*",
+    "*bambaşka* *çalışıyor*."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "OpusClip",
+     "tagline": "AI Co-Pilot Özelliği",
+     "button": "Kullan",
+     "sticker_top": "AKILLI",
+     "sticker_big": "ASİSTAN",
+     "sticker_bottom": "Hedef Odaklı"
+    }
+   }
+  },
+  {
+   "say": "Rastgele seçim yerine tam istediğin konuyu doğrudan filtreleyebilirsin.",
+   "captions": [
+    "Rastgele seçim yerine",
+    "tam *istediğin* *konuyu*",
+    "doğrudan *filtreleyebilirsin*."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "RASTGELE KESİM",
+     "strike": "Otomatik Tüm Video",
+     "good": "AI CO-PILOT",
+     "good_sub": "Nokta Atışı Konu",
+     "good_items": [
+      "Anahtar Kelime",
+      "Özel Konu",
+      "Hızlı Sonuç",
+      "Doğru Odak"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Sistem arama kutusuna odaklanmak istediğin kelimeyi veya cümleyi yazıyorsun.",
+   "captions": [
+    "Sistem arama kutusuna",
+    "odaklanmak istediğin *kelimeyi*",
+    "veya *cümleyi* *yazıyorsun*."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Podcastteki satış taktikleri kısmını çıkar",
+     "command": "/ara: Satış Taktikleri",
+     "tag": "OpusClip",
+     "wait": "Konuşmalar taranıyor...",
+     "done": "Bölümler bulundu",
+     "result": "3 Özel Klip Hazır"
+    }
+   }
+  },
+  {
+   "say": "İşlem üç basit adımla tamamlanıyor.",
+   "captions": [
+    "İşlem *üç* *basit*",
+    "adımla *tamamlanıyor*."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Hazırlık · 3 Adım",
+     "screen_title": "OpusClip Panel",
+     "steps": [
+      "Videonun linkini yapıştır",
+      "Co-Pilot kutusuna konuyu yaz",
+      "Hedef odaklı klipleri al"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece tüm kaydı izlemeden tam aradığın kesiti paylaşıma hazır alırsın.",
+   "captions": [
+    "Böylece *tüm* *kaydı* izlemeden",
+    "tam *aradığın* *kesiti*",
+    "paylaşıma *hazır* *alırsın*."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Konu taraması bitti",
+      "Altyazılar eklendi",
+      "Dikey formata girdi"
+     ],
+     "preview_title": "Hedef Odaklı Klip"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 34.03,
+ "topic": "OpusClip'in \"AI Co-Pilot\" özelliğiyle uzun videondan klip çıkarırken aramak istediğin spesifik bir konuyu veya anahtar kelimeyi yazarak yapay zekânın sadece o anlara odaklanan hedefe yönelik kısa videolar üretmesini sağlamak."
+}
