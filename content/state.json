@@ -79,19 +79,21 @@
   "OpusClip'in \"Auto Post & Schedule\" (Otomatik Paylaşım ve Planlama) özelliğiyle uzun videondan üretilen viral kısa klipleri TikTok, Instagram Reels ve YouTube Shorts hesaplarına tek panelden en doğru saatlerde otomatik paylaşılacak şekilde takvime bağlamak.",
   "Higgsfield'ın \"Text-to-Video\" panelindeki sinematik lens ve aydınlatma hazır ayarlarıyla tek bir metin komutundan 35mm film dokusunda, dramatik ışık gölge dengesine sahip Hollywood kalitesinde sahneler üretmek.",
   "ElevenLabs'in \"Speech to Speech\" (Sesten Sese Dönüştürme) özelliğiyle kendi mikrofon kaydındaki konuşma ritmini, fısıltı veya heyecan gibi duygusal iniş çıkışları koruyarak kendi sesini tek tıkla bambaşka bir yapay zekâ karakter sesine dönüştürmek.",
-  "Submagic'in \"Auto Emojis\" özelliğiyle konuşma videondaki altyazı kelimelerini analiz ettirip en doğru saniyelerde kelimelerin yanına hareketli ve renkli emojileri otomatik yerleştirerek videonun dinamizmini tek tıkla artırmak."
+  "Submagic'in \"Auto Emojis\" özelliğiyle konuşma videondaki altyazı kelimelerini analiz ettirip en doğru saniyelerde kelimelerin yanına hareketli ve renkli emojileri otomatik yerleştirerek videonun dinamizmini tek tıkla artırmak.",
+  "OpusClip'in \"Brand Template\" (Marka Şablonu) özelliğiyle videolara kurumsal yazı fontunu, marka renklerini, logonu ve özel kapanış kartını tek tıkla otomatik uygulayarak tüm kısa içeriklerinde tutarlı bir marka kimliği oluşturmak."
  ],
  "filled_slots": [
   "2026-12-21T06:00:00.000Z",
   "2026-12-21T12:00:00.000Z",
-  "2026-12-22T06:00:00.000Z"
+  "2026-12-22T06:00:00.000Z",
+  "2026-12-22T12:00:00.000Z"
  ],
- "tool_i": 71,
+ "tool_i": 72,
  "last_style": {
-  "theme": "neon",
-  "pattern": "grid",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "senaryo"
+  "theme": "gunbatimi",
+  "pattern": "stripes",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "tutorial"
  }
 }
