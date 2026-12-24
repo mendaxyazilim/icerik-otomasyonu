@@ -85,19 +85,21 @@
   "ElevenLabs'in \"Voice Changer\" özelliğiyle kendi ses tonunla okuduğun bir repliği dilediğin ünlü veya karakter sesine dönüştürürken aradaki nefes, fısıltı ve vurgu gibi gerçekçi oyunculuk nüanslarını kaybetmeden sinematik seslendirmeler üretmek.",
   "Submagic'in \"AI Background Music\" (Akıllı Arka Plan Müziği) özelliğiyle konuşmanın duygusunu ve temposunu analiz ettirip videonun ruhuna en uygun telifsiz arka plan müziğini ses seviyesi konuşmayı bastırmayacak şekilde otomatik olarak videoya eklemek.",
   "OpusClip'in \"AI Virality Score\" (Viral Puanı) özelliğiyle uzun videondan çıkarılan onlarca kısa klibi izlenme potansiyeline, kanca gücüne ve trend dinamiklerine göre 100 üzerinden puanlatıp en çok izlenecek klibi nokta atışı seçmek.",
-  "Higgsfield'ın \"Character Consistency\" (Karakter Tutarlılığı) özelliğiyle tasarladığın yapay zekâ karakterinin yüzünü, saçını ve tarzını hiç bozmadan farklı mekanlarda, kostümlerde ve açılarda koşturarak saniyeler içinde sinematik bir dizi sahnesi üretmek."
+  "Higgsfield'ın \"Character Consistency\" (Karakter Tutarlılığı) özelliğiyle tasarladığın yapay zekâ karakterinin yüzünü, saçını ve tarzını hiç bozmadan farklı mekanlarda, kostümlerde ve açılarda koşturarak saniyeler içinde sinematik bir dizi sahnesi üretmek.",
+  "ElevenLabs'in \"Voice Isolator\" (Ses İzolasyonu) özelliğiyle kalabalık sokak veya rüzgarlı dış mekan gibi gürültülü ortamlarda çekilmiş bir videodaki tüm arka plan uğultularını tek tıkla tamamen silip konuşmacının sesini stüdyo kalitesinde kristal netliğe kavuşturmak."
  ],
  "filled_slots": [
   "2026-12-24T06:00:00.000Z",
   "2026-12-24T12:00:00.000Z",
-  "2026-12-25T06:00:00.000Z"
+  "2026-12-25T06:00:00.000Z",
+  "2026-12-25T12:00:00.000Z"
  ],
- "tool_i": 77,
+ "tool_i": 78,
  "last_style": {
-  "theme": "mint",
-  "pattern": "rings",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "once_sonra"
+  "theme": "neon",
+  "pattern": "dots",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "liste"
  }
 }
