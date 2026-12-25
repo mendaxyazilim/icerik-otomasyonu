@@ -88,20 +88,20 @@
   "Higgsfield'ın \"Character Consistency\" (Karakter Tutarlılığı) özelliğiyle tasarladığın yapay zekâ karakterinin yüzünü, saçını ve tarzını hiç bozmadan farklı mekanlarda, kostümlerde ve açılarda koşturarak saniyeler içinde sinematik bir dizi sahnesi üretmek.",
   "ElevenLabs'in \"Voice Isolator\" (Ses İzolasyonu) özelliğiyle kalabalık sokak veya rüzgarlı dış mekan gibi gürültülü ortamlarda çekilmiş bir videodaki tüm arka plan uğultularını tek tıkla tamamen silip konuşmacının sesini stüdyo kalitesinde kristal netliğe kavuşturmak.",
   "Submagic'in \"Alex Hormozi & Iman Gadzhi Style Captions\" özelliğiyle dikey videondaki konuşmaları tek tıkla dünyanın en çok izlenen içerik üreticilerinin kullandığı parlak renkli, kelime kelime yanan ve dinamik animasyonlu viral altyazı tarzına dönüştürmek.",
-  "OpusClip'in \"Split Screen\" (Bölünmüş Ekran) özelliğiyle iki kişinin konuştuğu yatay bir podcast videosunu hem konuşanı hem de dinleyenin tepkilerini aynı anda alt alta gösteren dinamik bir dikey Shorts videosuna tek tıkla dönüştürmek."
+  "OpusClip'in \"Split Screen\" (Bölünmüş Ekran) özelliğiyle iki kişinin konuştuğu yatay bir podcast videosunu hem konuşanı hem de dinleyenin tepkilerini aynı anda alt alta gösteren dinamik bir dikey Shorts videosuna tek tıkla dönüştürmek.",
+  "Higgsfield'ın \"Speed Ramping\" (Zaman Bükme) özelliğiyle aksiyon sahnelerindeki hareket temposunu metin komutlarıyla yavaşlatıp hızlandırarak tek bir görselden Matrix tarzı ultra ağır çekimli sinematik sahneler üretmek."
  ],
  "filled_slots": [
-  "2026-12-25T06:00:00.000Z",
-  "2026-12-25T12:00:00.000Z",
   "2026-12-26T06:00:00.000Z",
-  "2026-12-26T12:00:00.000Z"
+  "2026-12-26T12:00:00.000Z",
+  "2026-12-27T06:00:00.000Z"
  ],
- "tool_i": 80,
+ "tool_i": 81,
  "last_style": {
-  "theme": "okyanus",
-  "pattern": "stripes",
-  "layout": "kucuk",
-  "caption": "kutu",
-  "format": "mit"
+  "theme": "neon",
+  "pattern": "grid",
+  "layout": "sag",
+  "caption": "ust",
+  "format": "liste"
  }
 }
