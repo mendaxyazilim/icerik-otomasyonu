@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-20-submagic-otomatik-emoji-ekleme",
+ "title": "Submagic Otomatik Emoji Ekleme",
+ "youtube_title": "Videolara Tek Tıkla Hareketli Emoji Ekleme ⚡",
+ "instagram_text": "Yapay zekâ ile videolara dinamik ve hareketli emojiler ekleyin. Konuşma videolarında altyazıyı zenginleştirmek izlenme süresini doğrudan etkiler. https://submagic.co/?via=egemen-161849 konuşulan kelimeleri analiz ederek en doğru anlara renkli ve hareketli emojileri otomatik olarak yerleştirir.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #içeriküretimi #altyazı #otomasyon",
+ "youtube_text": "Yapay zekâ ile videolara dinamik ve hareketli emojiler ekleyin. Konuşma videolarında altyazıyı zenginleştirmek izlenme süresini doğrudan etkiler. https://submagic.co/?via=egemen-161849 konuşulan kelimeleri analiz ederek en doğru anlara renkli ve hareketli emojileri otomatik olarak yerleştirir.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #içeriküretimi #altyazı #otomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolarına tek tıkla hareketli emoji eklemek için adımlar:\n1. https://submagic.co/?via=egemen-161849 paneline konuşma videonu yükle.\n2. Altyazı stilinden 'Auto Emojis' seçeneğini aktif et.\n3. Yapay zekânın kelimelere göre yerleştirdiği emojileri incele ve videonu dışa aktar.",
+ "first_comment": "Selam! 👋 Videolarına tek tıkla hareketli emoji eklemek için adımlar:\n1. https://submagic.co/?via=egemen-161849 paneline konuşma videonu yükle.\n2. Altyazı stilinden 'Auto Emojis' seçeneğini aktif et.\n3. Yapay zekânın kelimelere göre yerleştirdiği emojileri incele ve videonu dışa aktar.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Altyazılara tek tek emoji eklemekle saatlerini harcıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "Altyazılara *tek* *tek* emoji eklemekle",
+    "*saatlerini* harcıyorsan *zaman* kaybediyorsun."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "EMOJİLERLE",
+      "ZAMAN KAYBETME"
+     ],
+     "highlight": "KAYBETME",
+     "stamp": "HIZLI KURGU"
+    }
+   }
+  },
+  {
+   "say": "Bir içerik üreticisi düşün, her gün harika bilgiler anlatıyor ama videoları çok durağan kalıyor.",
+   "captions": [
+    "*Bir* *içerik* üreticisi düşün,",
+    "anlatımı iyi ama *videoları* *durağan*."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "SIRADAN VİDEOLAR",
+     "highlight": "DURAĞAN ANLATIM"
+    }
+   }
+  },
+  {
+   "say": "İzleyicilerin dikkatini tutmak için kelimelerin yanına doğru hissi veren emojiler koymak gerekiyor.",
+   "captions": [
+    "İzleyiciyi *tutmak* için doğru anlara",
+    "hareketli *emojiler* eklemek gerekiyor."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Videoyu hareketlendir",
+     "command": "Altyazıya duygu ekle",
+     "tag": "Video Edit",
+     "wait": "Kelimeler taranıyor...",
+     "done": "Duygular eşleşti",
+     "result": "Hareketli İfadeler"
+    }
+   }
+  },
+  {
+   "say": "Fakat yüzlerce kelime arasından tek tek saniye seçip emoji aramak tam bir eziyet.",
+   "captions": [
+    "Yüzlerce kelime için *tek* *tek*",
+    "*emoji* aramak tam bir eziyet."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Manuel emoji arama",
+      "Saniye hizalama",
+      "Zaman kaybı"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bu noktada devreye yapay zekâ video editörü Submagic giriyor.",
+   "captions": [
+    "Bu noktada *devreye*",
+    "yapay zekâ editörü *Submagic* giriyor."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "AI Video Editor",
+     "button": "Auto Emojis",
+     "sticker_top": "YAPAY ZEKÂ",
+     "sticker_big": "EMOJİ",
+     "sticker_bottom": "TEK TIK"
+    }
+   }
+  },
+  {
+   "say": "Aracın otomatik emoji özelliği konuşmandaki bağlamı kelime kelime analiz ediyor.",
+   "captions": [
+    "Otomatik emoji özelliği",
+    "konuşmanın *bağlamını* *kelime* kelime çözüyor."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Konuşma Metni",
+     "right": "Doğru Emoji",
+     "chips": [
+      "Anlamsal Analiz",
+      "Tam Zamanlama",
+      "Dinamik Efekt"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece doğru saniyede tam kelimenin yanına renkli ve hareketli simgeler kendiliğinden yerleşiyor.",
+   "captions": [
+    "Doğru saniyede kelimenin yanına",
+    "*renkli* ve *hareketli* simgeler yerleşiyor."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Submagic Akışı",
+     "screen_title": "Auto Emojis",
+     "steps": [
+      "Videoyu Yükle",
+      "Bağlamı Analiz Et",
+      "Hareketli Emojileri Ekle"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Sonuçta dakikalar süren yorucu kurgu işi sadece tek bir tıkla bitmiş oluyor.",
+   "captions": [
+    "Dakikalar süren yorucu iş",
+    "*tek* *tıkla* tamamen bitiyor."
+   ],
+   "scene": {
+    "type": "calendar",
+    "params": {
+     "top": "EDİT SÜRESİ",
+     "big": "1",
+     "unit": "TIK",
+     "note": "Zahmetsiz dinamizm",
+     "banner": "OTOMATİK KURGU"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 48.86,
+ "topic": "Submagic'in \"Auto Emojis\" özelliğiyle konuşma videondaki altyazı kelimelerini analiz ettirip en doğru saniyelerde kelimelerin yanına hareketli ve renkli emojileri otomatik yerleştirerek videonun dinamizmini tek tıkla artırmak."
+}

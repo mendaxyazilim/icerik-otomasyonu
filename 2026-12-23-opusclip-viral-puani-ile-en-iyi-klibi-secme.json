@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-23-opusclip-viral-puani-ile-en-iyi-klibi-secme",
+ "title": "OpusClip Viral Puanı ile En İyi Klibi Seçme",
+ "youtube_title": "Uzun Videodan En Çok İzlenecek Klibi Seçmenin Yolu 🚀",
+ "instagram_text": "Yapay zekâ ile uzun videolardan en yüksek izlenme potansiyeline sahip klibi saniyeler içinde belirleyin.\n\nSaatlerce süren podcast ve YouTube videolarından çıkan onlarca kesit arasından hangisini paylaşacağınızı kestirmek zor olabilir. https://opus.pro/?via=egemen geliştirdiği puanlama sistemiyle videoları kanca gücüne ve trend dinamiklerine göre analiz ediyor.\n\nİçerik üretiminde tahmin yürütmek yerine algoritma dinamiklerine dayalı seçim yapabilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #içeriküretimi #videoüretimi #reelsipuçları",
+ "youtube_text": "Yapay zekâ ile uzun videolardan en yüksek izlenme potansiyeline sahip klibi saniyeler içinde belirleyin.\n\nSaatlerce süren podcast ve YouTube videolarından çıkan onlarca kesit arasından hangisini paylaşacağınızı kestirmek zor olabilir. https://opus.pro/?via=egemen geliştirdiği puanlama sistemiyle videoları kanca gücüne ve trend dinamiklerine göre analiz ediyor.\n\nİçerik üretiminde tahmin yürütmek yerine algoritma dinamiklerine dayalı seçim yapabilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #içeriküretimi #videoüretimi #reelsipuçları #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda anlattığım akış:\n\n1. https://opus.pro/?via=egemen paneline uzun videonun bağlantısını ekleyin.\n2. Yapay zekânın yüz üzerinden verdiği viral puanlarını inceleyin.\n3. En yüksek kanca puanına sahip klibi doğrudan indirin.\n\nAracı incelemek için: https://opus.pro/?via=egemen",
+ "first_comment": "Selam! 👋 Videoda anlattığım akış:\n\n1. https://opus.pro/?via=egemen paneline uzun videonun bağlantısını ekleyin.\n2. Yapay zekânın yüz üzerinden verdiği viral puanlarını inceleyin.\n3. En yüksek kanca puanına sahip klibi doğrudan indirin.\n\nAracı incelemek için: https://opus.pro/?via=egemen\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Uzun videondan çıkan onlarca klibi rastgele seçiyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Rastgele* klip seçerek",
+    "*zaman* *kaybediyorsun.*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "VİRAL KLİBİ",
+      "NOKTA ATIŞI SEÇ"
+     ],
+     "highlight": "NOKTA ATIŞI SEÇ",
+     "stamp": "YAPAY ZEKÂ"
+    }
+   }
+  },
+  {
+   "say": "Tek yapışta en çok izlenecek kesiti bulmanın dört adımı var.",
+   "captions": [
+    "En çok *izlenecek* *kesiti*",
+    "bulmanın *dört* adımı."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Adım Adım",
+     "screen_title": "Klip Seçimi",
+     "steps": [
+      "Video linkini yapıştır",
+      "Puan tablosunu aç",
+      "Kanca gücünü incele",
+      "En yüksek klibi al"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İlk adımda uzun video bağlantını OpusClip sistemine yapıştırıyorsun.",
+   "captions": [
+    "*İlk* *adım:*",
+    "Uzun linki *OpusClip*e yapıştır."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "YouTube video linki",
+     "command": "/klipleri-cikar",
+     "tag": "OpusClip",
+     "wait": "Videonun analizi yapılıyor",
+     "done": "Klipler hazırlandı",
+     "result": "Analiz Tamamlandı"
+    }
+   }
+  },
+  {
+   "say": "İkinci adımda yapay zekâ her klibe yüz üzerinden bir viral puanı veriyor.",
+   "captions": [
+    "*İkinci* *adım:*",
+    "Yüz üzerinden *viral* puanı."
+   ],
+   "scene": {
+    "type": "stat",
+    "params": {
+     "value": 100,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "label": "Maksimum Viral Puanı",
+     "badges": [
+      "Kanca",
+      "Trend",
+      "Akış"
+     ],
+     "icon": "star"
+    }
+   }
+  },
+  {
+   "say": "Üçüncü adımda kliplerin açılış kancasını ve akış temposunu kıyaslıyorsun.",
+   "captions": [
+    "*Üçüncü* *adım:*",
+    "*Açılış* *kancasını* kontrol et."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "DÜŞÜK PUAN",
+     "strike": "Zayıf kanca ve yavaş tempo",
+     "good": "YÜKSEK PUAN",
+     "good_sub": "Güçlü kanca ve hızlı akış",
+     "good_items": [
+      "Net Giriş",
+      "Altyazı",
+      "Yüksek İlgi"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Son adımda ise en yüksek puana sahip klibi tek tıkla dışa aktarıyorsun.",
+   "captions": [
+    "*Son* *adım:*",
+    "En *yüksek* *puanlıyı* indir."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Otomatik altyazı hazır",
+      "Dikey formata uygun",
+      "En yüksek puan seçildi"
+     ],
+     "preview_title": "Klip Yayına Hazır"
+    }
+   }
+  },
+  {
+   "say": "Böylece saatlerce video izlemeden en dikkat çekici anları öne çıkarabilirsin.",
+   "captions": [
+    "*Saatlerce* *izlemeden*",
+    "en iyi anı *öne* *çıkar.*"
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "ONLARCA KLİP ARASINDAN",
+     "highlight": "EN İYİ KESİT"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 34.39,
+ "topic": "OpusClip'in \"AI Virality Score\" (Viral Puanı) özelliğiyle uzun videondan çıkarılan onlarca kısa klibi izlenme potansiyeline, kanca gücüne ve trend dinamiklerine göre 100 üzerinden puanlatıp en çok izlenecek klibi nokta atışı seçmek."
+}

@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-21-higgsfield-sinematik-araba-reklami",
+ "title": "higgsfield-sinematik-araba-reklami",
+ "youtube_title": "Sabit Araba Fotoğrafından Reklam Filmi Yapmanın 3 Adımı 🚗",
+ "instagram_text": "Yapay zekâ ile tek bir araba fotoğrafını sinematik bir reklam sahnesine dönüştürmek artık saniyeler sürüyor.\n\nHiggsfield platformundaki hazır sinematik şablonları kullanarak durağan fotoğraflara sis, gece ışıkları ve yağmur efektleri ekleyebilirsiniz: https://higgsfield.ai?fpr=egemen-b32749\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #higgsfield #videoüretimi #otomasyon",
+ "youtube_text": "Yapay zekâ ile tek bir araba fotoğrafını sinematik bir reklam sahnesine dönüştürmek artık saniyeler sürüyor.\n\nHiggsfield platformundaki hazır sinematik şablonları kullanarak durağan fotoğraflara sis, gece ışıkları ve yağmur efektleri ekleyebilirsiniz: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #higgsfield #videoüretimi #otomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Sabit bir araba fotoğrafını sinematik videoya çevirmek için adımlar:\n1. Higgsfield paneline fotoğrafı yükleyin\n2. Cinematic Presets içinden yağmur veya sis şablonunu seçin\n3. Render alarak videoyu indirin\n\nAraca buradan ulaşabilirsiniz: https://higgsfield.ai?fpr=egemen-b32749",
+ "first_comment": "Selam! 👋 Sabit bir araba fotoğrafını sinematik videoya çevirmek için adımlar:\n1. Higgsfield paneline fotoğrafı yükleyin\n2. Cinematic Presets içinden yağmur veya sis şablonunu seçin\n3. Render alarak videoyu indirin\n\nAraca buradan ulaşabilirsiniz: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Sabit araba fotoğraflarıyla vakit kaybetmek yerine sinematik reklam sahneleri üretebilirsiniz.",
+   "captions": [
+    "Sabit *fotoğraflarla* vakit kaybetmeyin",
+    "Sinematik *reklam* *sahneleri* üretin"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "ARABA REKLAMINI",
+      "AI İLE ÇEK"
+     ],
+     "highlight": "ARABA",
+     "stamp": "3 ADIM"
+    }
+   }
+  },
+  {
+   "say": "Bu yöntem için bilmeniz gereken sadece üç basit adım var.",
+   "captions": [
+    "Bilmeniz gereken",
+    "sadece *üç* *basit* *adım* var"
+   ],
+   "scene": {
+    "type": "stat",
+    "params": {
+     "value": 3,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " ADIM",
+     "label": "Sinematik video rehberi",
+     "badges": [
+      "Hızlı",
+      "Pratik"
+     ],
+     "icon": "bolt"
+    }
+   }
+  },
+  {
+   "say": "Birinci adım, Higgsfield platformuna girip görselden videoya panelini açmak.",
+   "captions": [
+    "*Birinci* *adım*:",
+    "Higgsfield üzerinde *paneli* *açmak*"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Higgsfield AI",
+     "tagline": "Image to Video",
+     "button": "Paneli Aç",
+     "sticker_top": "ADIM 1",
+     "sticker_big": "PANEL",
+     "sticker_bottom": "Görsel Yükle"
+    }
+   }
+  },
+  {
+   "say": "İkinci adım, hazır sinematik şablonlar sekmesini seçip sisli havayı işaretlemek.",
+   "captions": [
+    "*İkinci* *adım*:",
+    "*Sinematik* *şablonlar* sekmesine git",
+    "*Sisli* *hava* efektini seç"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Efekt Seçimi",
+     "items": [
+      {
+       "title": "Sisli Atmosfer",
+       "sub": "Gece modu",
+       "icon": "spark"
+      },
+      {
+       "title": "Yağmur Damlaları",
+       "sub": "Gerçekçi yansıma",
+       "icon": "play"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü adım, sokak lambalarının ıslak zemine yansımasını aktif hale getirmek.",
+   "captions": [
+    "*Üçüncü* *adım*:",
+    "*Islak* *zemin* yansımalarını aç"
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Fotoğraf Yüklendi",
+      "Sis Efekti Eklendi",
+      "Zemin Yansımaları Aktif"
+     ],
+     "preview_title": "Reklam Hazır"
+    }
+   }
+  },
+  {
+   "say": "Saniyeler içinde sıradan bir araba karesi atmosferik bir reklam klibine dönüşüyor.",
+   "captions": [
+    "Sıradan bir *araba* *karesi*",
+    "Atmosferik bir *reklama* *dönüşüyor*"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ÖNCESİ",
+     "strike": "Sabit Araba Fotoğrafı",
+     "good": "SONRASI",
+     "good_sub": "Sinematik Video",
+     "good_items": [
+      "Yağmur",
+      "Sis",
+      "Işık Yansıması",
+      "Dinamik Kamera"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 33.73,
+ "topic": "Higgsfield'ın \"Image-to-Video\" panelindeki \"Cinematic Presets\" şablonlarıyla sabit bir otomobil fotoğrafına sisli hava, gece sokak lambaları yansıması ve yağmur damlaları gibi dinamik hava efektleri ekleyerek saniyeler içinde atmosferik bir reklam filmi sahnesi üretmek."
+}

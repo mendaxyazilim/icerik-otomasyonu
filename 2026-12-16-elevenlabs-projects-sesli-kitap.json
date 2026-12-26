@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-16-elevenlabs-projects-sesli-kitap",
+ "title": "elevenlabs-projects-sesli-kitap",
+ "youtube_title": "Yapay Zekâ ile Çok Sesli Kitap Üretme Rehberi 🎧",
+ "instagram_text": "Yapay zekâ ile e-kitaplarınızı profesyonel sesli kitaplara dönüştürün. Uzun metinleri tek tek seslendirmek yerine ElevenLabs Projects özelliğini kullanarak her karaktere farklı bir ses atayabilirsiniz. Tüm bölümleri organize edip dakikalar içinde stüdyo kalitesinde sesli kitaplar hazırlamak artık çok kolay: https://try.elevenlabs.io/ltkcv8jbeob1\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #seslendirme #audiobook #elevenlabs",
+ "youtube_text": "Yapay zekâ ile e-kitaplarınızı profesyonel sesli kitaplara dönüştürün. Uzun metinleri tek tek seslendirmek yerine ElevenLabs Projects özelliğini kullanarak her karaktere farklı bir ses atayabilirsiniz. Tüm bölümleri organize edip dakikalar içinde stüdyo kalitesinde sesli kitaplar hazırlamak artık çok kolay: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #seslendirme #audiobook #elevenlabs #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımlarla kendi çok sesli kitabını hazırlayabilirsin:\n\n1. https://try.elevenlabs.io/ltkcv8jbeob1 paneline girip Projects sekmesini aç.\n2. E-kitap veya uzun metin dosyanı yükle.\n3. Bölümleri ve diyalogları farklı karakter seslerine ata.",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımlarla kendi çok sesli kitabını hazırlayabilirsin:\n\n1. https://try.elevenlabs.io/ltkcv8jbeob1 paneline girip Projects sekmesini aç.\n2. E-kitap veya uzun metin dosyanı yükle.\n3. Bölümleri ve diyalogları farklı karakter seslerine ata.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Sesli kitap üretmek için stüdyo kiralamakla zaman kaybediyorsun.",
+   "captions": [
+    "*Sesli* *kitap* üretmek için",
+    "stüdyo kiralamakla *zaman* kaybediyorsun."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SESLİ KİTAP",
+      "ÜRETİMİ"
+     ],
+     "highlight": "SESLİ KİTAP",
+     "stamp": "YENİ YÖNTEM"
+    }
+   }
+  },
+  {
+   "say": "Bir içerik üreticisi düşün, elinde yüz sayfalık harika bir roman var.",
+   "captions": [
+    "Bir *içerik* *üreticisi* düşün,",
+    "elinde yüz sayfalık *roman* var."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "YÜZLERCE SAYFA METİN",
+     "highlight": "Tek Başına Seslendirmek İmkânsız"
+    }
+   }
+  },
+  {
+   "say": "Tüm karakterleri tek başına seslendirmek ve düzenlemek haftalarını alacaktı.",
+   "captions": [
+    "Tüm *karakterleri* tek başına seslendirmek",
+    "ve düzenlemek *haftalarını* alacaktı."
+   ],
+   "scene": {
+    "type": "calendar",
+    "params": {
+     "top": "GELENEKSEL KAYIT",
+     "big": "4",
+     "unit": "HAFTA SÜRER",
+     "note": "Stüdyo ve montaj süreci",
+     "banner": "ZAMAN KAYBI"
+    }
+   }
+  },
+  {
+   "say": "Metnini ElevenLabs platformundaki Projects bölümüne aktardı.",
+   "captions": [
+    "Metnini *ElevenLabs* platformundaki",
+    "*Projects* bölümüne aktardı."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs",
+     "tagline": "Projects Editörü",
+     "button": "Metni Yükle",
+     "sticker_top": "YAPAY ZEKÂ",
+     "sticker_big": "PROJE",
+     "sticker_bottom": "Bölüm Düzenleme"
+    }
+   }
+  },
+  {
+   "say": "Sistem uzun metni bölümlere ve paragraflara otomatik olarak ayırdı.",
+   "captions": [
+    "Sistem uzun metni bölümlere",
+    "ve paragraflara *otomatik* ayırdı."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "E-kitap dosyası yüklendi",
+     "command": "/bölümlere_ayır",
+     "tag": "ElevenLabs",
+     "wait": "Paragraflar taranıyor...",
+     "done": "Bölümler hazırlandı",
+     "result": "Tam Yapılandırma"
+    }
+   }
+  },
+  {
+   "say": "Anlatıcı için sakin bir ses, diyaloglardaki karakterler içinse farklı sesler seçti.",
+   "captions": [
+    "Anlatıcı için *sakin* bir ses,",
+    "karakterler için *farklı* *sesler* seçti."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Anlatıcı Sesi",
+     "right": "Karakter Sesleri",
+     "chips": [
+      "Farklı Tonlar",
+      "Diyalog Ayrımı",
+      "Doğal Vurgu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Sonuçta profesyonel bir ekibin elinden çıkmış gibi çok sesli bir sesli kitap oluştu.",
+   "captions": [
+    "Sonuçta profesyonel bir ekibin elinden",
+    "çıkmış gibi *çok* *sesli* bir kitap oluştu."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Tek Düze Monoton Okuma",
+     "good": "ELEVENLABS PROJECTS",
+     "good_sub": "Çok Sesli Canlandırma",
+     "good_items": [
+      "Bölüm Yönetimi",
+      "Farklı Karakterler",
+      "Hızlı Üretim",
+      "Stüdyo Kalitesi"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 37.52,
+ "topic": "ElevenLabs'in \"Projects\" özelliğiyle yüzlerce sayfalık bir e-kitap veya uzun bir hikaye metnini bölümlere ayırıp her karaktere farklı bir yapay zekâ sesi atayarak saniyeler içinde çok sesli profesyonel bir sesli kitap (audiobook) üretmek."
+}

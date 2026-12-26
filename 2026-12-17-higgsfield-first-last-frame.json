@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-17-higgsfield-first-last-frame",
+ "title": "higgsfield_first_last_frame",
+ "youtube_title": "İki Fotoğrafı Kusursuz Videoya Dönüştürün 🎬",
+ "instagram_text": "Yapay zekâ ile başlangıç ve bitiş karesini bağlayarak sinematik geçiş videoları üretin.\n\nHiggsfield platformunun başlangıç ve bitiş karesi özelliği, yüklediğiniz iki farklı görsel arasındaki tüm ara sahneleri sıfırdan hesaplıyor. Bu sayede öncesi ve sonrası dönüşümleri veya karmaşık sahne geçişleri tek tıkla akıcı bir videoya dönüşüyor.\n\nFarklı modelleri tek çatı altında toplayan aracı keşfetmek için: https://higgsfield.ai?fpr=egemen-b32749\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #higgsfield #içeriküretimi",
+ "youtube_text": "Yapay zekâ ile başlangıç ve bitiş karesini bağlayarak sinematik geçiş videoları üretin.\n\nHiggsfield platformunun başlangıç ve bitiş karesi özelliği, yüklediğiniz iki farklı görsel arasındaki tüm ara sahneleri sıfırdan hesaplıyor. Bu sayede öncesi ve sonrası dönüşümleri veya karmaşık sahne geçişleri tek tıkla akıcı bir videoya dönüşüyor.\n\nFarklı modelleri tek çatı altında toplayan aracı keşfetmek için: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #higgsfield #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 İki kareyi akıcı videoya bağlayan yöntem:\n\n1. https://higgsfield.ai?fpr=egemen-b32749 platformunu aç.\n2. İlk ve son kare olarak iki fotoğrafını yükle.\n3. Yapay zekânın aradaki geçişi üretmesini bekle.",
+ "first_comment": "Selam! 👋 İki kareyi akıcı videoya bağlayan yöntem:\n\n1. https://higgsfield.ai?fpr=egemen-b32749 platformunu aç.\n2. İlk ve son kare olarak iki fotoğrafını yükle.\n3. Yapay zekânın aradaki geçişi üretmesini bekle.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Öncesi ve sonrası videoları için saatlerce kurgu yapıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Öncesi* ve *sonrası* videoları için",
+    "saatlerce *kurgu* yapıyorsan",
+    "*zaman* *kaybediyorsun*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SAATLERCE KURGU",
+      "YAPMA"
+     ],
+     "highlight": "YAPMA",
+     "stamp": "GEÇİŞ VİDEOSU"
+    }
+   }
+  },
+  {
+   "say": "Bir içerik üreticisi düşün, elinde sadece eski ve yeni iki fotoğraf var.",
+   "captions": [
+    "Bir *içerik* *üreticisi* düşün,",
+    "elinde sadece *eski* ve *yeni*",
+    "iki *fotoğraf* var."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "İÇERİK ÜRETİCİSİ",
+     "highlight": "2 FOTOĞRAF"
+    }
+   }
+  },
+  {
+   "say": "Normalde bu iki kareyi akıcı bir geçişle bağlamak profesyonel kurgu gerektirir.",
+   "captions": [
+    "Normalde bu *iki* *kareyi*",
+    "akıcı bir *geçişle* bağlamak",
+    "*profesyonel* *kurgu* gerektirir."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Saatlerce montaj",
+      "Karmaşık efektler",
+      "Sert kesmeler"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Oysa Higgsfield platformu başlangıç ve bitiş karesi özelliğiyle bu sorunu çözüyor.",
+   "captions": [
+    "Oysa *Higgsfield* platformu",
+    "*başlangıç* ve *bitiş* karesiyle",
+    "bu sorunu *çözüyor*."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Higgsfield",
+     "tagline": "AI Video Üretimi",
+     "button": "Kareleri Bağla",
+     "sticker_top": "YENİ",
+     "sticker_big": "KARE",
+     "sticker_bottom": "Özelliği"
+    }
+   }
+  },
+  {
+   "say": "Sisteme ilk fotoğrafı ve varmak istediğin son kareyi yüklüyorsun.",
+   "captions": [
+    "Sisteme *ilk* *fotoğrafı*",
+    "ve varmak istediğin",
+    "*son* *kareyi* yüklüyorsun."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "İlk Kare",
+     "right": "Son Kare",
+     "chips": [
+      "Başlangıç",
+      "Dönüşüm",
+      "Bitiş"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yapay zekâ iki görsel arasındaki tüm hareketi hesaplayıp sahneyi kusursuz bağlıyor.",
+   "captions": [
+    "Yapay zekâ *tüm* *hareketi*",
+    "kendi *hesaplayıp*",
+    "sahneyi *kusursuz* bağlıyor."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "İki kareyi bağla",
+     "command": "/generate transition",
+     "tag": "Higgsfield",
+     "wait": "Ara kareler üretiliyor...",
+     "done": "Geçiş tamamlandı",
+     "result": "Akıcı Video"
+    }
+   }
+  },
+  {
+   "say": "Aylar süren kurgu tecrübesine gerek kalmadan sinematik bir dönüşüm elde ediyorsun.",
+   "captions": [
+    "*Aylar* süren tecrübeye",
+    "gerek kalmadan *sinematik*",
+    "bir *dönüşüm* elde ediyorsun."
+   ],
+   "scene": {
+    "type": "calendar",
+    "params": {
+     "top": "KURGU SÜRECİ",
+     "big": "0",
+     "unit": "DAKİKA",
+     "note": "Kurgu tecrübesi gerekmez",
+     "banner": "TAMAMEN OTOMATİK"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 39.04,
+ "topic": "Higgsfield'ın \"First & Last Frame\" (Başlangıç ve Bitiş Karesi) özelliğiyle belirlediğin iki farklı fotoğrafı aradaki sahne geçişini yapay zekâya hesaplatıp birbirine bağlayarak saniyeler içinde kusursuz bir \"öncesi/sonrası\" dönüşüm videosu üretmek."
+}

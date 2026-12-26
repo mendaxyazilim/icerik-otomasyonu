@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-19-higgsfield-sinematik-video-hatalari",
+ "title": "Higgsfield Sinematik Video Hatalari",
+ "youtube_title": "Yapay Zekâ Videolarında Yapılan 3 Büyük Hata 🎬",
+ "instagram_text": "Higgsfield Text-to-Video ile sinematik lens ve dramatik ışık ayarlarını kullanarak Hollywood kalitesinde sahneler üretin.\n\nYapay zekâdan video alırken dümdüz komut yazmak çoğu zaman yapay ve plastik bir görüntü verir. Doğru lens seçimi ve aydınlatma şablonlarıyla çok daha gerçekçi sonuçlar alabilirsiniz.\n\nPlatformu test etmek için https://higgsfield.ai?fpr=egemen-b32749 aracını inceleyebilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #higgsfield #sinematik",
+ "youtube_text": "Higgsfield Text-to-Video ile sinematik lens ve dramatik ışık ayarlarını kullanarak Hollywood kalitesinde sahneler üretin.\n\nYapay zekâdan video alırken dümdüz komut yazmak çoğu zaman yapay ve plastik bir görüntü verir. Doğru lens seçimi ve aydınlatma şablonlarıyla çok daha gerçekçi sonuçlar alabilirsiniz.\n\nPlatformu test etmek için https://higgsfield.ai?fpr=egemen-b32749 aracını inceleyebilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #higgsfield #sinematik #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim sinematik üretim adımları:\n1. Metin kutusuna sadece sahneyi değil, lens ve ışığı ekle\n2. Higgsfield Text-to-Video panelinde 35 milimetre ve dramatik ışık hazır ayarlarını seç\n3. Aracı denemek için: https://higgsfield.ai?fpr=egemen-b32749",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim sinematik üretim adımları:\n1. Metin kutusuna sadece sahneyi değil, lens ve ışığı ekle\n2. Higgsfield Text-to-Video panelinde 35 milimetre ve dramatik ışık hazır ayarlarını seç\n3. Aracı denemek için: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Yapay zekâ videolarında dümdüz metin yazıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "Yapay zekâ videolarında",
+    "*dümdüz* *metin* yazıyorsan",
+    "zaman *kaybediyorsun*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "DÜMDÜZ METİN",
+      "YAZMAYI BIRAK"
+     ],
+     "highlight": "BIRAK",
+     "stamp": "BÜYÜK HATA"
+    }
+   }
+  },
+  {
+   "say": "İlk hata, sadece sahneyi tarif edip kamera açısını boş bırakmak.",
+   "captions": [
+    "İlk hata, sadece *sahneyi*",
+    "tarif edip kamera açısını",
+    "*boş* *bırakmak*."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Kamera açısı yok",
+      "Varsayılan kadraj",
+      "Rastgele çekim"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunun yerine Higgsfield panelinde otuz beş milimetre sinematik lensi seç.",
+   "captions": [
+    "Bunun yerine *Higgsfield* panelinde",
+    "*35mm* *sinematik* lensi seç."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "STANDART",
+     "strike": "Rastgele Kamera",
+     "good": "35MM LENS",
+     "good_sub": "Sinematik derinlik",
+     "good_items": [
+      "Film dokusu",
+      "Doğal bokeh",
+      "Karakter odağı"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci hata, aydınlatmayı yapay zekânın rastgele insiyatifine terk etmek.",
+   "captions": [
+    "İkinci hata, *aydınlatmayı*",
+    "rastgele insiyatife",
+    "*terk* *etmek*."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Düz beyaz ışık",
+      "Yapay parlama",
+      "Plastik gölgeler"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Doğrusu, paneldeki dramatik ışık gölge hazır ayarını aktif etmektir.",
+   "captions": [
+    "Doğrusu, paneldeki *dramatik*",
+    "*ışık* *gölge* hazır ayarını",
+    "aktif etmektir."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Işık Ayarları",
+     "items": [
+      {
+       "title": "Dramatik Kontrast",
+       "sub": "Hollywood tarzı gölgeler",
+       "icon": "spark"
+      },
+      {
+       "title": "Sinematik Doku",
+       "sub": "Gerçekçi film hissi",
+       "icon": "play"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü hata ise tek bir modelden mucize beklemektir.",
+   "captions": [
+    "Üçüncü hata ise *tek* *modelden*",
+    "mucize *beklemektir*."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "TEK MODEL KULLANMAK",
+     "highlight": "MODELLERİ BİRLEŞTİR"
+    }
+   }
+  },
+  {
+   "say": "Higgsfield içerisinde farklı video modellerini tek metin komutuyla kolayca test edebilirsin.",
+   "captions": [
+    "*Higgsfield* içerisinde",
+    "farklı *video* *modellerini*",
+    "tek komutla *test* *et*."
+   ],
+   "scene": {
+    "type": "offer",
+    "params": {}
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 34.86,
+ "topic": "Higgsfield'ın \"Text-to-Video\" panelindeki sinematik lens ve aydınlatma hazır ayarlarıyla tek bir metin komutundan 35mm film dokusunda, dramatik ışık gölge dengesine sahip Hollywood kalitesinde sahneler üretmek."
+}

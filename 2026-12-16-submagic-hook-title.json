@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-16-submagic-hook-title",
+ "title": "submagic-hook-title",
+ "youtube_title": "İlk 3 Saniyede İzleten Kanca Başlıklar Nasıl Yapılır? 🪝",
+ "instagram_text": "Videolarınızın ilk üç saniyesinde izleyiciyi tutmak için hareketli kanca başlıklar kullanabilirsiniz.\n\nKısa videolarda izleyicinin kaydırmasını engellemek kurgunun ilk saniyelerine bağlı. Submagic içindeki hazır kanca başlık şablonları, videonun girişine animasyonlu ve dikkat çekici metinler eklemeyi kolaylaştırıyor.\n\nAracı incelemek için: https://submagic.co/?via=egemen-161849\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #submagic #videoedit #icerikureticisi",
+ "youtube_text": "Videolarınızın ilk üç saniyesinde izleyiciyi tutmak için hareketli kanca başlıklar kullanabilirsiniz.\n\nKısa videolarda izleyicinin kaydırmasını engellemek kurgunun ilk saniyelerine bağlı. Submagic içindeki hazır kanca başlık şablonları, videonun girişine animasyonlu ve dikkat çekici metinler eklemeyi kolaylaştırıyor.\n\nAracı incelemek için: https://submagic.co/?via=egemen-161849\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #submagic #videoedit #icerikureticisi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolarda ilk üç saniyede dikkat çeken başlıklar eklemek için adımlar:\n\n1. Videonu https://submagic.co/?via=egemen-161849 içine yükle.\n2. Hook Title sekmesinden viral şablonlardan birini seç.\n3. Yazıyı ve renkleri videona göre düzenleyip dışa aktar.",
+ "first_comment": "Selam! 👋 Videolarda ilk üç saniyede dikkat çeken başlıklar eklemek için adımlar:\n\n1. Videonu https://submagic.co/?via=egemen-161849 içine yükle.\n2. Hook Title sekmesinden viral şablonlardan birini seç.\n3. Yazıyı ve renkleri videona göre düzenleyip dışa aktar.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Videolarının ilk üç saniyesine başlık eklemiyorsan izleyiciyi hemen kaybediyorsun.",
+   "captions": [
+    "Videolarının *ilk* *üç* *saniyesine*",
+    "başlık eklemiyorsan *izleyiciyi* kaybediyorsun."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "İLK 3 SANİYE",
+      "KAYDIRMA KURALI"
+     ],
+     "highlight": "KAYDIRMA"
+    }
+   }
+  },
+  {
+   "say": "Eski yöntemde her video için kurgu programında dakikalarca yazı animasyonu hazırlamak gerekiyordu.",
+   "captions": [
+    "Eski yöntemde *dakikalarca*",
+    "*yazı* *animasyonu* hazırlamak gerekiyordu."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Tek tek keyframe",
+      "Yazı animasyonu",
+      "Zaman kaybı"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Çoğu içerik üreticisi sıkıcı statik metinler kullandığı için videolar kalabalıkta kaybolup gidiyor.",
+   "captions": [
+    "Sıkıcı *statik* *metinler* yüzünden",
+    "videolar *kalabalıkta* kayboluyor."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "SIRADAN VİDEOLAR",
+     "highlight": "FARK EDİLMEYENLER"
+    }
+   }
+  },
+  {
+   "say": "Artık Submagic ile bu süreci tek bir adıma indirebiliyorsun.",
+   "captions": [
+    "Artık *Submagic* ile",
+    "bu süreci *tek* *adıma* indirebiliyorsun."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "AI Video Editor",
+     "button": "Projeyi Aç",
+     "sticker_big": "YENİ",
+     "sticker_top": "Hook Title"
+    }
+   }
+  },
+  {
+   "say": "Aracın Kanca Başlık özelliği videonun konusuna uygun hareketli tasarımları anında sunuyor.",
+   "captions": [
+    "Aracın *Kanca* *Başlık* özelliği",
+    "hareketli tasarımları *anında* sunuyor."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "İlk 3 saniye için başlık ekle",
+     "command": "/hook-title",
+     "tag": "Submagic",
+     "wait": "Şablonlar yükleniyor...",
+     "done": "Hazır",
+     "result": "Dinamik Başlık"
+    }
+   }
+  },
+  {
+   "say": "Hazır viral şablonlardan birini seçiyor, renkleri ve başlık metnini tek tıkla özelleştiriyorsun.",
+   "captions": [
+    "Hazır *viral* *şablonu* seçip",
+    "tek tıkla *özelleştiriyorsun*."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Hızlı Kanca · 3 Adım",
+     "steps": [
+      "Videoyu yükle",
+      "Şablonu seç",
+      "Başlığı yaz"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece kaydırma anında göz yakalayan profesyonel bir giriş elde ediyorsun.",
+   "captions": [
+    "Böylece *göz* *yakalayan*",
+    "profesyonel bir *giriş* elde ediyorsun."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "DÜZ METİN",
+     "strike": "Hareketsiz Başlık",
+     "good": "HOOK TITLE",
+     "good_sub": "Animasyonlu Şablon",
+     "good_items": [
+      "Dinamik",
+      "Göz Alıcı",
+      "Hızlı Kurgu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 43.72,
+ "topic": "Submagic'in \"Hook Title\" (Kanca Başlık) özelliğiyle videonun ilk 3 saniyesine izleyiciyi ekrana kilitleyen dikkat çekici, animasyonlu viral başlık şablonlarını tek tıkla ekleyerek kaydırma oranını düşürmek."
+}

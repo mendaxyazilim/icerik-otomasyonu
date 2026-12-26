@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-24-submagic-viral-altyazi-taktigi",
+ "title": "Submagic Viral Altyazi Taktigi",
+ "youtube_title": "Videolarına Hâlâ Düz Altyazı mı Ekliyorsun? 🤫",
+ "instagram_text": "Yapay zekâ ile viral altyazı hazırlamak artık saniyeler sürüyor. Büyük içerik üreticilerinin kullandığı kelime kelime yanan ve animasyonlu stilleri tek tıkla videonuza ekleyin.\n\nVideolarınızı tek tek elle yazıya dökmek veya ekranda kaybolan gri altyazılar kullanmak izleyicinin hemen kaydırmasına neden olur. https://submagic.co/?via=egemen-161849 ile sesinizi analiz edip otomatik olarak dinamik kurgular oluşturabilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #içeriküretimi #videoedit #sosyalmedya",
+ "youtube_text": "Yapay zekâ ile viral altyazı hazırlamak artık saniyeler sürüyor. Büyük içerik üreticilerinin kullandığı kelime kelime yanan ve animasyonlu stilleri tek tıkla videonuza ekleyin.\n\nVideolarınızı tek tek elle yazıya dökmek veya ekranda kaybolan gri altyazılar kullanmak izleyicinin hemen kaydırmasına neden olur. https://submagic.co/?via=egemen-161849 ile sesinizi analiz edip otomatik olarak dinamik kurgular oluşturabilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #içeriküretimi #videoedit #sosyalmedya #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolara dinamik viral altyazı eklemek için adımlar:\n1. Videonu https://submagic.co/?via=egemen-161849 aracına yükle.\n2. Hazır popüler şablonlardan birini seç.\n3. Otomatik kelime animasyonlarını dışa aktar.",
+ "first_comment": "Selam! 👋 Videolara dinamik viral altyazı eklemek için adımlar:\n1. Videonu https://submagic.co/?via=egemen-161849 aracına yükle.\n2. Hazır popüler şablonlardan birini seç.\n3. Otomatik kelime animasyonlarını dışa aktar.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Videolarına hâlâ elle altyazı yazıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "Videolarına *hâlâ* *elle*",
+    "*altyazı* yazıyorsan *zaman* kaybediyorsun."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "ELLE ALTYAZI",
+      "YAZMAYI BIRAK"
+     ],
+     "highlight": "BIRAK",
+     "stamp": "HATA"
+    }
+   }
+  },
+  {
+   "say": "İlk büyük hata, ekranda kaybolan renksiz ve küçük metinler kullanmak.",
+   "captions": [
+    "İlk *büyük* *hata*, ekranda kaybolan",
+    "*renksiz* ve *küçük* metinler kullanmak."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Renksiz fontlar",
+      "Hareketsiz metin",
+      "Küçük punto"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Sessiz izleyen biri o yazıyı fark etmeden videoyu geçer.",
+   "captions": [
+    "*Sessiz* izleyen biri o *yazıyı*",
+    "fark etmeden videoyu *geçer*."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "KAYDIRILAN VİDEOLAR",
+     "highlight": "FARK EDİLMEYEN YAZI"
+    }
+   }
+  },
+  {
+   "say": "İkinci hata, tüm cümleyi aynı anda ekrana yığarak merakı öldürmek.",
+   "captions": [
+    "İkinci *hata*, tüm *cümleyi*",
+    "aynı anda *ekrana* yığmak."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "CÜMLE YIĞINI",
+     "strike": "Tüm paragraf aynı anda",
+     "good": "DİNAMİK AKIŞ",
+     "good_sub": "Kelime kelime",
+     "good_items": [
+      "Hızlı tempo",
+      "Merak unsuru",
+      "Göz takibi"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunun yerine küresel içerik üreticileri kelime kelime parlayan stilleri seçiyor.",
+   "captions": [
+    "Bunun yerine *büyük* üreticiler",
+    "*kelime* *kelime* parlayan stilleri seçiyor."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "VİRAL STİLLER",
+     "items": [
+      {
+       "title": "Canlı Vurgu",
+       "sub": "Konuşmayla parlayan renk",
+       "icon": "spark"
+      },
+      {
+       "title": "Dinamik Boyut",
+       "sub": "Hızlı göz takibi",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu yapmak için saatlerce uğraşmana hiç gerek yok.",
+   "captions": [
+    "Bunu yapmak için *saatlerce*",
+    "uğraşmana *hiç* *gerek* yok."
+   ],
+   "scene": {
+    "type": "calendar",
+    "params": {
+     "top": "KURGU SÜRESİ",
+     "big": "0",
+     "unit": "DAKİKA",
+     "note": "Elle kurgu bitti",
+     "banner": "OTOMATİK ÇÖZÜM"
+    }
+   }
+  },
+  {
+   "say": "Submagic aracına videonu yüklüyorsun ve konuşmanı otomatik algılıyor.",
+   "captions": [
+    "*Submagic* aracına videonu *yüklüyorsun*",
+    "ve konuşmanı *otomatik* algılıyor."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "AI Altyazı ve Kurgu",
+     "button": "Videoyu Yükle",
+     "sticker_top": "TEK TIK",
+     "sticker_big": "AI",
+     "sticker_bottom": "Hazır Şablon"
+    }
+   }
+  },
+  {
+   "say": "Popüler hazır şablonlardan birini seçtiğinde altyazıların tek tıkla hazır hale geliyor.",
+   "captions": [
+    "*Popüler* hazır *şablonları* seçtiğinde",
+    "altyazıların *tek* *tıkla* hazır."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "3 Adımda Altyazı",
+     "screen_title": "Dinamik Kurgu",
+     "steps": [
+      "Videoyu yükle",
+      "Şablonu seç",
+      "Dışa aktar"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 41.5,
+ "topic": "Submagic'in \"Alex Hormozi & Iman Gadzhi Style Captions\" özelliğiyle dikey videondaki konuşmaları tek tıkla dünyanın en çok izlenen içerik üreticilerinin kullandığı parlak renkli, kelime kelime yanan ve dinamik animasyonlu viral altyazı tarzına dönüştürmek."
+}

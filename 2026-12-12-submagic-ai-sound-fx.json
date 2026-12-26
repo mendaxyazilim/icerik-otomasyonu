@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-12-submagic-ai-sound-fx",
+ "title": "submagic-ai-sound-fx",
+ "youtube_title": "Videolara Otomatik Ses Efekti Ekleyen Yapay Zekâ 🎧",
+ "instagram_text": "Videolardaki metin ve geçişlere otomatik ses efekti ekleme yöntemi. Saatlerce efekt aramak yerine yapay zekâ desteğiyle kurgu sürecini hızlandırabilirsiniz.\n\nSubmagic içerisindeki AI Sound FX özelliği konuşmadaki vurguları, ekrandaki animasyonları ve sahne geçişlerini algılayıp doğru sesleri saniyesine yerleştirir. Aracı incelemek için: https://submagic.co/?via=egemen-161849\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #submagic #içeriküretimi",
+ "youtube_text": "Videolardaki metin ve geçişlere otomatik ses efekti ekleme yöntemi. Saatlerce efekt aramak yerine yapay zekâ desteğiyle kurgu sürecini hızlandırabilirsiniz.\n\nSubmagic içerisindeki AI Sound FX özelliği konuşmadaki vurguları, ekrandaki animasyonları ve sahne geçişlerini algılayıp doğru sesleri saniyesine yerleştirir. Aracı incelemek için: https://submagic.co/?via=egemen-161849\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #submagic #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolara tek tıkla ses efekti ekleyen sistemin özeti:\n\n1. Videonu https://submagic.co/?via=egemen-161849 içine yükle.\n2. AI Sound FX özelliğini aktif et.\n3. Vurgulara ve animasyonlara otomatik eklenen efektleri dışa aktar.",
+ "first_comment": "Selam! 👋 Videolara tek tıkla ses efekti ekleyen sistemin özeti:\n\n1. Videonu https://submagic.co/?via=egemen-161849 içine yükle.\n2. AI Sound FX özelliğini aktif et.\n3. Vurgulara ve animasyonlara otomatik eklenen efektleri dışa aktar.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Ses efekti aramak için kurgu başında saatler harcıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "Ses efekti için *saatler* *harcıyorsan*",
+    "*zaman* *kaybediyorsun*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SES EFEKTİ",
+      "ARAMAYI BIRAK"
+     ],
+     "highlight": "ARAMAYI BIRAK",
+     "stamp": "ZAMAN KAYBI"
+    }
+   }
+  },
+  {
+   "say": "Bir içerik üreticisi düşün, videosunu kaydetmiş ve yayına hazır hale getirmek istiyor.",
+   "captions": [
+    "Bir *içerik* *üreticisi* düşün,",
+    "videoyu yayına hazırlamak istiyor."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "İÇERİK ÜRETİCİSİ",
+     "highlight": "KURGU SÜRECİ"
+    }
+   }
+  },
+  {
+   "say": "Fakat dinamik bir tempo yakalamak için onlarca farklı ses dosyasını tek tek arıyor.",
+   "captions": [
+    "*Dinamik* bir tempo için",
+    "onlarca ses dosyası arıyor."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Geçiş ve metinlere ses efekti ekle",
+     "command": "/sound-effects",
+     "tag": "Klasik Kurgu",
+     "wait": "Kütüphanede ses aranıyor...",
+     "done": "Manuel işlem",
+     "result": "Zaman tükeniyor"
+    }
+   }
+  },
+  {
+   "say": "Bu aşamada Submagic aracını devreye sokarak videosunu yüklüyor.",
+   "captions": [
+    "Bu aşamada *Submagic* aracını",
+    "devreye sokuyor."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "AI Video Editor",
+     "button": "Projeyi Başlat",
+     "sticker_top": "OTOMASYON",
+     "sticker_big": "YÜKLE",
+     "sticker_bottom": "AI Sound FX"
+    }
+   }
+  },
+  {
+   "say": "Sistemdeki yapay zekâ ses efekti özelliğini tek tıkla aktif hale getiriyor.",
+   "captions": [
+    "Yapay zekâ ses özelliğini",
+    "*tek* *tıkla* aktif ediyor."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Hızlı Kurulum",
+     "screen_title": "AI Sound FX",
+     "steps": [
+      "Videoyu yükle",
+      "Ses efektlerini aç",
+      "Otomatik eşleştir"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Araç konuşmadaki önemli kelimeleri, açılan metinleri ve geçişleri anında tespit ediyor.",
+   "captions": [
+    "Önemli kelimeleri ve *geçişleri*",
+    "*anında* *tespit* ediyor."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Metin ve Geçiş",
+     "right": "Doğru Efekt",
+     "chips": [
+      "Animasyon",
+      "Zamanlama",
+      "Vurgu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Her animasyonun tam saniyesine pop, vuş veya çan seslerini kendi yerleştiriyor.",
+   "captions": [
+    "Tam saniyesine *uygun* *sesleri*",
+    "kendi *yerleştiriyor*."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "MANUEL",
+     "strike": "Sesleri tek tek kesip yapıştırmak",
+     "good": "SUBMAGIC",
+     "good_sub": "Otomatik Eşleşme",
+     "good_items": [
+      "Hatasız senkron",
+      "Zengin kütüphane",
+      "Tek tık"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece dakikalar içinde izlemesi keyifli ve akıcı bir video ortaya çıkıyor.",
+   "captions": [
+    "Dakikalar içinde *akıcı* ve",
+    "*keyifli* bir video çıkıyor."
+   ],
+   "scene": {
+    "type": "calendar",
+    "params": {
+     "top": "KURGU SÜRESİ",
+     "big": "1",
+     "unit": "TIKLA",
+     "note": "Hızlı tamamlama",
+     "banner": "YAYINA HAZIR"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 47.4,
+ "topic": "Submagic'in \"AI Sound FX\" özelliğiyle videondaki metin animasyonlarına, geçişlere ve önemli kelimelere tam saniyesinde \"whoosh\", \"pop\" ve \"ding\" gibi dikkat çekici ses efektlerini tek tıkla otomatik eklemek."
+}

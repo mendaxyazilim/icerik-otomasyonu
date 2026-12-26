@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-17-opusclip-ai-reframe-shorts",
+ "title": "opusclip_ai_reframe_shorts",
+ "youtube_title": "Yatay Videoları Dikey Kadraja Otomatik Sığdırma Yöntemi 🎬",
+ "instagram_text": "Uzun YouTube videolarından veya podcast kayıtlarından dikey klipler üretmek için https://opus.pro/?via=egemen aracını kullanabilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #opusclip #içeriküretimi",
+ "youtube_text": "Uzun YouTube videolarından veya podcast kayıtlarından dikey klipler üretmek için https://opus.pro/?via=egemen aracını kullanabilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #opusclip #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda anlattığım akıllı kadraj adımları:\n\n1. https://opus.pro/?via=egemen paneline YouTube video bağlantısını yapıştırın.\n2. AI Reframe seçeneğini aktif edip işlem başlatın.\n3. Konuşmacıyı merkezde tutan dikey klibi indirin.",
+ "first_comment": "Selam! 👋 Videoda anlattığım akıllı kadraj adımları:\n\n1. https://opus.pro/?via=egemen paneline YouTube video bağlantısını yapıştırın.\n2. AI Reframe seçeneğini aktif edip işlem başlatın.\n3. Konuşmacıyı merkezde tutan dikey klibi indirin.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Yatay videoları tek tek elle kırparak dikey yapıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Yatay* *videoları* elle kırpmak",
+    "büyük bir *zaman* *kaybı.*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "YATAY VİDEOYU",
+      "DİKEYE ÇEVİR"
+     ],
+     "highlight": "DİKEYE ÇEVİR",
+     "stamp": "OTOMATİK"
+    }
+   }
+  },
+  {
+   "say": "Hareketli bir konuşmacıyı dikey ekranda tam ortada tutmak sadece üç adım sürüyor.",
+   "captions": [
+    "Konuşmacıyı *merkezde* *tutmak*",
+    "yalnızca *üç* *adım.*"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Manuel Keyframe Kurgusu",
+     "good": "AI REFRAME",
+     "good_sub": "Otomatik Odaklama",
+     "good_items": [
+      "Yüz Takibi",
+      "Merkezleme",
+      "Hızlı Çıktı"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Birinci adım, uzun videonun bağlantısını kopyalayıp doğrudan OpusClip paneline yapıştır.",
+   "captions": [
+    "1. Adım: *Video* *linkini*",
+    "*OpusClip* paneline yapıştır."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "İş Akışı",
+     "screen_title": "Kurulum",
+     "steps": [
+      "1. Video Linkini Yapıştır",
+      "2. AI Reframe Seç",
+      "3. Klibi Dışa Aktar"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci adım, ayarlardan akıllı yeniden çerçeveleme yani AI Reframe özelliğini aktif et.",
+   "captions": [
+    "2. Adım: *AI* *Reframe*",
+    "özelliğini *aktif* et."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "OpusClip",
+     "tagline": "AI Reframe Özelliği",
+     "button": "Aktif Et",
+     "sticker_top": "KADRAJ",
+     "sticker_big": "9:16",
+     "sticker_bottom": "Otomatik Takip"
+    }
+   }
+  },
+  {
+   "say": "Sistem görüntüdeki yüzleri algılar ve hareket eden kişiyi dikey kadrajın merkezine sabitler.",
+   "captions": [
+    "Yapay zekâ *yüzü* *algılar*",
+    "ve *merkeze* *sabitler.*"
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Yüz Algılama",
+      "Dinamik Takip",
+      "Merkez Kadraj"
+     ],
+     "preview_title": "Akıllı Odaklama"
+    }
+   }
+  },
+  {
+   "say": "Üçüncü adım, konuşmacının kadraj dışına çıkmadığı dikey klibi anında dışa aktar.",
+   "captions": [
+    "3. Adım: *Dikey* *klibi*",
+    "anında *dışa* *aktar.*"
+   ],
+   "scene": {
+    "type": "terminal",
+    "params": {
+     "title": "Dışa Aktarma",
+     "lines": [
+      "Görüntü analiz edildi",
+      "✓ Kadraj hizalandı",
+      "✓ Klip hazırlandı"
+     ],
+     "typed": "export --format 9:16"
+    }
+   }
+  },
+  {
+   "say": "Böylece saatler süren manuel anahtar kare ayarlarına gerek kalmadan içerik üretebilirsin.",
+   "captions": [
+    "*Saatler* süren kurgu yerine",
+    "*pratik* *üretim.*"
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Manuel Keyframe",
+      "Kadraj Kayması",
+      "Tekrarlayan Kurgu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 47.29,
+ "topic": "OpusClip'in \"AI Reframe\" (Akıllı Yeniden Çerçeveleme) özelliğiyle yatay YouTube veya röportaj videolarındaki hareketli kişileri yapay zekâyla anbean takip edip objeyi sürekli dikey kadrajın merkezinde tutarak saniyeler içinde hatasız Shorts videoları oluşturmak."
+}

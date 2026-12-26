@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-14-elevenlabs-telaffuz-sozlugu",
+ "title": "elevenlabs-telaffuz-sozlugu",
+ "youtube_title": "Yapay Zekâ Seslendirmesinde Hatalı Telaffuza Son! 🎙️",
+ "instagram_text": "ElevenLabs telaffuz sözlüğü ile yabancı terimleri ve kısaltmaları hatasız seslendirin.\n\nYapay zekâ seslendiriciler bazen teknik marka adlarını veya Türkçe kısaltmaları yanlış okuyabiliyor. Çoğu kişi her seferinde metni fonetik olarak bozarak yazmaya çalışıyor. Oysa https://try.elevenlabs.io/ltkcv8jbeob1 içindeki Pronunciation Dictionary özelliğiyle kelimenin okunuşunu bir defa tanımlamanız yeterli.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #seslendirme #içeriküretimi",
+ "youtube_text": "ElevenLabs telaffuz sözlüğü ile yabancı terimleri ve kısaltmaları hatasız seslendirin.\n\nYapay zekâ seslendiriciler bazen teknik marka adlarını veya Türkçe kısaltmaları yanlış okuyabiliyor. Çoğu kişi her seferinde metni fonetik olarak bozarak yazmaya çalışıyor. Oysa https://try.elevenlabs.io/ltkcv8jbeob1 içindeki Pronunciation Dictionary özelliğiyle kelimenin okunuşunu bir defa tanımlamanız yeterli.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #seslendirme #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim telaffuz kuralını tanımlamak çok kolay:\n\n1. https://try.elevenlabs.io/ltkcv8jbeob1 paneline girin.\n2. Pronunciation Dictionary sekmesinden yeni kural ekleyin.\n3. Kelimeyi ve fonetik okunuşunu kaydedin, tüm seslendirmeler otomatik düzelsin!",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim telaffuz kuralını tanımlamak çok kolay:\n\n1. https://try.elevenlabs.io/ltkcv8jbeob1 paneline girin.\n2. Pronunciation Dictionary sekmesinden yeni kural ekleyin.\n3. Kelimeyi ve fonetik okunuşunu kaydedin, tüm seslendirmeler otomatik düzelsin!\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Çoğu kişi yapay zekâ seslendirmesinde yabancı terimleri düzeltmek için metni bozuyor.",
+   "captions": [
+    "Çoğu kişi *seslendirmede*",
+    "yabancı terimleri düzeltmek için",
+    "*metni* *bozuyor*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "YANLIŞ",
+      "METİN DÜZELTME"
+     ],
+     "highlight": "YANLIŞ",
+     "stamp": "HATA"
+    }
+   }
+  },
+  {
+   "say": "Teknik marka adlarını veya kısaltmaları okutmak için kelimeleri Türkçe gibi yazmakla uğraşıyorlar.",
+   "captions": [
+    "Markaları okutmak için",
+    "kelimeleri *Türkçe* *yazmakla*",
+    "saatlerce uğraşıyorlar"
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Fonetikle metin bozma",
+      "Her videoda elle düzeltme",
+      "Hatalı telaffuzlar"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Oysa bu yöntem hem altyazılarınızı bozar hem de her projede aynı hatayı tekrarlatır.",
+   "captions": [
+    "Bu yöntem *altyazıyı* bozar",
+    "ve her projede",
+    "*aynı* *hatayı* tekrarlatır"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Metni Değiştirmek",
+     "good": "DOĞRU YÖNTEM",
+     "good_sub": "Sözlük Tanımı",
+     "good_items": [
+      "Temiz Metin",
+      "Doğru Altyazı",
+      "Kalıcı Fonetik"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Doğru yöntem ElevenLabs içindeki telaffuz sözlüğü özelliğini kullanmaktır.",
+   "captions": [
+    "Doğru yöntem *ElevenLabs*",
+    "*telaffuz* *sözlüğü*",
+    "özelliğini kullanmaktır"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs",
+     "tagline": "Pronunciation Dictionary",
+     "button": "Kural Ekle",
+     "sticker_top": "FONETİK",
+     "sticker_big": "SÖZLÜK",
+     "sticker_bottom": "Hatasız Ses"
+    }
+   }
+  },
+  {
+   "say": "Panele girip telaffuz sözlüğü sekmesinden yeni bir kural oluşturuyorsunuz.",
+   "captions": [
+    "Panele girip *sözlük*",
+    "sekmesinden *yeni* *kural*",
+    "oluşturuyorsunuz"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Sözlük Kurulumu",
+     "screen_title": "ElevenLabs Panel",
+     "steps": [
+      "Sözlük sekmesini aç",
+      "Kural ekle butonuna bas",
+      "Kelimeyi ve okunuşu gir",
+      "Sözlüğü projeye bağla"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Kelimelerin orijinal yazılışını ve nasıl okunması gerektiğini sadece bir defa tanımlıyorsunuz.",
+   "captions": [
+    "Kelimelerin *yazılışını*",
+    "ve *okunuşunu*",
+    "yalnızca *bir* *defa* tanımlayın"
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Teknik terim telaffuzu",
+     "command": "/pronounce SQL as seküel",
+     "tag": "ElevenLabs",
+     "wait": "Kural kaydediliyor...",
+     "done": "Sözlük güncellendi",
+     "result": "Hatasız Fonetik"
+    }
+   }
+  },
+  {
+   "say": "Böylece orijinal metniniz hiç bozulmadan tüm videolarda doğru ses tonuyla okunuyor.",
+   "captions": [
+    "Orijinal metin *bozulmadan*",
+    "tüm videolarda",
+    "*doğru* *okunur*"
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Temiz altyazı metni",
+      "Kusursuz yabancı kelimeler",
+      "Zaman tasarrufu"
+     ],
+     "preview_title": "Kusursuz Seslendirme"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 41.13,
+ "topic": "ElevenLabs'in \"Pronunciation Dictionary\" (Telaffuz Sözlüğü) özelliğiyle videondaki teknik terimlerin, yabancı marka adlarının veya özel kısaltmaların fonetik okunuşunu bir kez tanımlayarak yapay zekânın metni hatasız ve akıcı bir şekilde seslendirmesini sağlamak."
+}

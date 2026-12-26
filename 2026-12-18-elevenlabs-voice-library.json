@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-18-elevenlabs-voice-library",
+ "title": "elevenlabs-voice-library",
+ "youtube_title": "Yapay Zekâ Seslendirmesinde Herkesin Yanıldığı Nokta 🎙️",
+ "instagram_text": "ElevenLabs Voice Library ile videolarınıza en uygun karakter sesini bulun.\n\nÇoğu kişi yapay zekâ seslendirmesinde sadece varsayılan birkaç robotik sese mahkûm olduğunu düşünüyor. Oysa topluluk kütüphanesinde farklı aksan ve duygu tonlarında binlerce hazır ses mevcut.\n\nİstediğiniz tonu filtreleyip tek tıkla projenize eklemek için https://try.elevenlabs.io/ltkcv8jbeob1 kütüphanesini hemen keşfedebilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #seslendirme #elevenlabs #içeriküretimi",
+ "youtube_text": "ElevenLabs Voice Library ile videolarınıza en uygun karakter sesini bulun.\n\nÇoğu kişi yapay zekâ seslendirmesinde sadece varsayılan birkaç robotik sese mahkûm olduğunu düşünüyor. Oysa topluluk kütüphanesinde farklı aksan ve duygu tonlarında binlerce hazır ses mevcut.\n\nİstediğiniz tonu filtreleyip tek tıkla projenize eklemek için https://try.elevenlabs.io/ltkcv8jbeob1 kütüphanesini hemen keşfedebilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #seslendirme #elevenlabs #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim ses kütüphanesine buradan ulaşabilirsin:\n\n1. https://try.elevenlabs.io/ltkcv8jbeob1 paneline girip Voice Library sekmesini aç.\n2. Kategori, aksan ve duygu filtresini seç.\n3. Beğendiğin sesi tek tıkla projene ekle.",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim ses kütüphanesine buradan ulaşabilirsin:\n\n1. https://try.elevenlabs.io/ltkcv8jbeob1 paneline girip Voice Library sekmesini aç.\n2. Kategori, aksan ve duygu filtresini seç.\n3. Beğendiğin sesi tek tıkla projene ekle.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Çoğu kişi yapay zekâ seslerini sadece birkaç robotik tondan ibaret sanıyor.",
+   "captions": [
+    "Çoğu kişi yapay zekâ seslerini",
+    "*sadece* *robotik* tonlardan ibaret sanıyor."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "AYNI SESLERİ",
+      "KULLANMAKTAN",
+      "SIKILDIN MI?"
+     ],
+     "highlight": "KULLANMAKTAN",
+     "stamp": "YANLIŞ BİLİNEN"
+    }
+   }
+  },
+  {
+   "say": "Oysa herkesin bildiği o varsayılan sesleri kullanmak zorunda değilsiniz.",
+   "captions": [
+    "Oysa herkesin bildiği",
+    "*varsayılan* *sesleri* kullanmak zorunda değilsiniz."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Tekdüze robotik sesler",
+      "Her videoda aynı spiker",
+      "Duygusuz yapay tonlama"
+     ]
+    }
+   }
+  },
+  {
+   "say": "ElevenLabs içindeki Ses Kütüphanesi sayesinde topluluğun paylaştığı binlerce sesi keşfedebilirsiniz.",
+   "captions": [
+    "*ElevenLabs* Ses Kütüphanesi sayesinde",
+    "binlerce *özgün* *sesi* keşfedebilirsiniz."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "KLASİK YÖNTEM",
+     "strike": "Sınırlı varsayılan sesler",
+     "good": "VOICE LIBRARY",
+     "good_sub": "Topluluk kütüphanesi",
+     "good_items": [
+      "Farklı aksanlar",
+      "Karakter sesleri",
+      "Duygusal tonlar",
+      "Anında dinleme"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Tek yapmanız gereken kütüphane sekmesine girip istediğiniz duygu ve aksanı seçmek.",
+   "captions": [
+    "Kütüphane sekmesine girip",
+    "istediğiniz *duygu* ve *aksanı* seçin."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Adım Adım Keşfet",
+     "screen_title": "Voice Library Filtreleme",
+     "steps": [
+      "Voice Library sekmesini aç",
+      "Karakter ve ton filtrele",
+      "Ön dinleme yap",
+      "Koleksiyonuna kaydet"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Hikaye anlatımı, belgesel veya enerjik bir reklam için tam aradığınız tonu filtreleyin.",
+   "captions": [
+    "Belgesel veya enerjik reklam için",
+    "tam *aradığınız* *tonu* filtreleyin."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Popüler Ses Kategorileri",
+     "items": [
+      {
+       "title": "Belgesel & Hikaye",
+       "sub": "Derin ve sakin tonlar",
+       "icon": "mic"
+      },
+      {
+       "title": "Dinamik Reklam",
+       "sub": "Yüksek tempolu ve enerjik",
+       "icon": "bolt"
+      },
+      {
+       "title": "Karakter Sesleri",
+       "sub": "Farklı yaş ve aksanlar",
+       "icon": "star"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Beğendiğiniz sesi tek tıkla kendi stüdyonuza ekleyip hemen metinlerinizi seslendirin.",
+   "captions": [
+    "Beğendiğiniz sesi *tek* *tıkla* ekleyin",
+    "ve hemen metinlerinizi *seslendirin*."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Yeni karakteri stüdyoma ekle",
+     "command": "/add-to-voice-lab",
+     "tag": "ElevenLabs",
+     "wait": "Ses aktarılıyor...",
+     "done": "Ses stüdyonuza başarıyla eklendi",
+     "result": "Kullanıma Hazır"
+    }
+   }
+  },
+  {
+   "say": "Böylece videolarınız diğer içeriklerin arasından anında sıyrılır.",
+   "captions": [
+    "Videolarınız diğer içeriklerin arasından",
+    "*anında* *fark* yaratır."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "SIRADAN VİDEOLAR ARASINDA",
+     "highlight": "BENZERSİZ SESİNLE ÖNE ÇIK"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 38.38,
+ "topic": "ElevenLabs'in \"Voice Library\" (Ses Kütüphanesi) özelliğiyle topluluk tarafından paylaşılan binlerce farklı aksan, karakter ve duygu tonundaki hazır sesi keşfedip videona en uygun sesi tek tıkla projenin seslendirmesine dahil etmek."
+}

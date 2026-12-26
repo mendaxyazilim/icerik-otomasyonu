@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-13-opusclip-aktif-konusmaci-takibi",
+ "title": "opusclip-aktif-konusmaci-takibi",
+ "youtube_title": "Yatay Podcast'leri Otomatik Dikey Videoya Çevirme 🎙️",
+ "instagram_text": "📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #opusclip #podcast #videoedit #içeriküretimi",
+ "youtube_text": "🔗 OpusClip: https://opus.pro/?via=egemen\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #opusclip #podcast #videoedit #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Yatay podcast videolarından otomatik dikey klip üretme adımları:\n\n1. https://opus.pro/?via=egemen paneline yatay videonun linkini yapıştır.\n2. Aktif konuşmacı takibi özelliğini seç.\n3. Yapay zekâ sözü alanı otomatik ortalasın.\n\nAracı doğrudan denemek için bağlantı: https://opus.pro/?via=egemen",
+ "first_comment": "Selam! 👋 Yatay podcast videolarından otomatik dikey klip üretme adımları:\n\n1. https://opus.pro/?via=egemen paneline yatay videonun linkini yapıştır.\n2. Aktif konuşmacı takibi özelliğini seç.\n3. Yapay zekâ sözü alanı otomatik ortalasın.\n\nAracı doğrudan denemek için bağlantı: https://opus.pro/?via=egemen\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Yatay podcast videolarını tek tek elle dikey kadraja almakla vakit kaybediyorsun.",
+   "captions": [
+    "*Yatay* *podcast* videolarını",
+    "elle *dikey* *kadraja* almakla",
+    "vakit *kaybediyorsun*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "YATAY VİDEOYU",
+      "DİKEYE ÇEVİR"
+     ],
+     "highlight": "DİKEYE ÇEVİR",
+     "stamp": "OTOMATİK"
+    }
+   }
+  },
+  {
+   "say": "Masada üç kişi varken kimin konuştuğunu takip etmek montajda saatler harcatır.",
+   "captions": [
+    "Masada *üç* *kişi* varken",
+    "konuşanı *takip* *etmek*",
+    "saatler *harcatır*."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {}
+   }
+  },
+  {
+   "say": "Birinci adım, uzun videonun bağlantısını kopyalayıp OpusClip paneline yapıştır.",
+   "captions": [
+    "Birinci adım, *bağlantıyı*",
+    "*OpusClip* paneline *yapıştır*."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {}
+   }
+  },
+  {
+   "say": "İkinci adım, aktif konuşmacı tespiti modunu işaretle.",
+   "captions": [
+    "İkinci adım, *aktif*",
+    "*konuşmacı* modunu *seç*."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {}
+   }
+  },
+  {
+   "say": "Yapay zekâ ses ve yüz hareketini anlık eşleştirip sözü alan kişiye otomatik odaklanıyor.",
+   "captions": [
+    "Yapay zekâ *ses* ve *yüzü*",
+    "eşleyip *sözü* *alana*",
+    "otomatik *odaklanıyor*."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {}
+   }
+  },
+  {
+   "say": "Biri diğerinin lafını kestiğinde bile kamera yumuşak bir geçişle yeni konuşmacıya dönüyor.",
+   "captions": [
+    "Biri *lafı* *kestiğinde* bile",
+    "kamera *yumuşak* *geçişle*",
+    "yeni *konuşmacıya* *dönüyor*."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {}
+   }
+  },
+  {
+   "say": "Üçüncü adım, üretilen dikey klibi altyazılarıyla birlikte indirip doğrudan paylaş.",
+   "captions": [
+    "Üçüncü adım, *klibi*",
+    "*altyazısıyla* *birlikte*",
+    "indirip *paylaş*."
+   ],
+   "scene": {
+    "type": "offer",
+    "params": {}
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 39.11,
+ "topic": "OpusClip'in \"Active Speaker Detection\" (Aktif Konuşmacı Takibi) özelliğiyle birden fazla kişinin konuştuğu yatay podcast videolarında sözü alan kişiyi yapay zekâyla anlık tespit edip kamerayı otomatik olarak konuşmacıya odaklayarak kusursuz dikey Shorts videoları üretmek."
+}
