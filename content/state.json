@@ -91,19 +91,20 @@
   "OpusClip'in \"Split Screen\" (Bölünmüş Ekran) özelliğiyle iki kişinin konuştuğu yatay bir podcast videosunu hem konuşanı hem de dinleyenin tepkilerini aynı anda alt alta gösteren dinamik bir dikey Shorts videosuna tek tıkla dönüştürmek.",
   "Higgsfield'ın \"Speed Ramping\" (Zaman Bükme) özelliğiyle aksiyon sahnelerindeki hareket temposunu metin komutlarıyla yavaşlatıp hızlandırarak tek bir görselden Matrix tarzı ultra ağır çekimli sinematik sahneler üretmek.",
   "ElevenLabs'in \"Instant Voice Cloning\" (Anlık Ses Klonlama) özelliğiyle sadece 1 dakikalık temiz bir ses kaydını sisteme yükleyerek kendi sesinin birebir yapay zekâ kopyasını çıkartıp metin yazarak saatlerce stüdyoya girmeden içeriklerini kendi sesinle seslendirmek.",
-  "Submagic'in \"AI Description & Hashtag Generator\" özelliğiyle videonun kurgusu biter bitmez içeriğin konusunu yapay zekâya analiz ettirip TikTok, Reels ve Shorts algoritmalarına tam uyumlu dikkat çekici video açıklamalarını ve viral hashtag listelerini tek tıkla otomatik oluşturmak."
+  "Submagic'in \"AI Description & Hashtag Generator\" özelliğiyle videonun kurgusu biter bitmez içeriğin konusunu yapay zekâya analiz ettirip TikTok, Reels ve Shorts algoritmalarına tam uyumlu dikkat çekici video açıklamalarını ve viral hashtag listelerini tek tıkla otomatik oluşturmak.",
+  "OpusClip'in \"AI Captions & Translation\" özelliğiyle Türkçe uzun bir videodan çıkarılan kısa kliplerin altyazılarını İngilizce, İspanyolca veya Almanca gibi farklı dillere tek tıkla otomatik çevirip küresel kitleye hitap eden yabancı dilde dikey videolar üretmek."
  ],
  "filled_slots": [
-  "2026-12-27T06:00:00.000Z",
   "2026-12-27T12:00:00.000Z",
-  "2026-12-28T06:00:00.000Z"
+  "2026-12-28T06:00:00.000Z",
+  "2026-12-28T12:00:00.000Z"
  ],
- "tool_i": 83,
+ "tool_i": 84,
  "last_style": {
-  "theme": "okyanus",
-  "pattern": "grid",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "senaryo"
+  "theme": "gece",
+  "pattern": "stripes",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "liste"
  }
 }
