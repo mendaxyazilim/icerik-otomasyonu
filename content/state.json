@@ -92,19 +92,20 @@
   "Higgsfield'ın \"Speed Ramping\" (Zaman Bükme) özelliğiyle aksiyon sahnelerindeki hareket temposunu metin komutlarıyla yavaşlatıp hızlandırarak tek bir görselden Matrix tarzı ultra ağır çekimli sinematik sahneler üretmek.",
   "ElevenLabs'in \"Instant Voice Cloning\" (Anlık Ses Klonlama) özelliğiyle sadece 1 dakikalık temiz bir ses kaydını sisteme yükleyerek kendi sesinin birebir yapay zekâ kopyasını çıkartıp metin yazarak saatlerce stüdyoya girmeden içeriklerini kendi sesinle seslendirmek.",
   "Submagic'in \"AI Description & Hashtag Generator\" özelliğiyle videonun kurgusu biter bitmez içeriğin konusunu yapay zekâya analiz ettirip TikTok, Reels ve Shorts algoritmalarına tam uyumlu dikkat çekici video açıklamalarını ve viral hashtag listelerini tek tıkla otomatik oluşturmak.",
-  "OpusClip'in \"AI Captions & Translation\" özelliğiyle Türkçe uzun bir videodan çıkarılan kısa kliplerin altyazılarını İngilizce, İspanyolca veya Almanca gibi farklı dillere tek tıkla otomatik çevirip küresel kitleye hitap eden yabancı dilde dikey videolar üretmek."
+  "OpusClip'in \"AI Captions & Translation\" özelliğiyle Türkçe uzun bir videodan çıkarılan kısa kliplerin altyazılarını İngilizce, İspanyolca veya Almanca gibi farklı dillere tek tıkla otomatik çevirip küresel kitleye hitap eden yabancı dilde dikey videolar üretmek.",
+  "Higgsfield'ın \"AI Outfit & Style Swap\" (Kıyafet ve Tarz Değiştirme) özelliğiyle bir modelin veya karakterin sabit fotoğrafındaki kıyafetlerini metin komutuyla fütüristik zırh, lüks gece elbisesi ya da sokak modasına dönüştürüp kumaş dalgalanmalarıyla birlikte dinamik bir podyum yürüyüş videosu üretmek."
  ],
  "filled_slots": [
-  "2026-12-27T12:00:00.000Z",
   "2026-12-28T06:00:00.000Z",
-  "2026-12-28T12:00:00.000Z"
+  "2026-12-28T12:00:00.000Z",
+  "2026-12-29T06:00:00.000Z"
  ],
- "tool_i": 84,
+ "tool_i": 85,
  "last_style": {
-  "theme": "gece",
-  "pattern": "stripes",
-  "layout": "kucuk",
-  "caption": "kutu",
-  "format": "liste"
+  "theme": "gunbatimi",
+  "pattern": "dots",
+  "layout": "sag",
+  "caption": "ust",
+  "format": "once_sonra"
  }
 }
