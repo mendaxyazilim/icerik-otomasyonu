@@ -93,19 +93,21 @@
   "ElevenLabs'in \"Instant Voice Cloning\" (Anlık Ses Klonlama) özelliğiyle sadece 1 dakikalık temiz bir ses kaydını sisteme yükleyerek kendi sesinin birebir yapay zekâ kopyasını çıkartıp metin yazarak saatlerce stüdyoya girmeden içeriklerini kendi sesinle seslendirmek.",
   "Submagic'in \"AI Description & Hashtag Generator\" özelliğiyle videonun kurgusu biter bitmez içeriğin konusunu yapay zekâya analiz ettirip TikTok, Reels ve Shorts algoritmalarına tam uyumlu dikkat çekici video açıklamalarını ve viral hashtag listelerini tek tıkla otomatik oluşturmak.",
   "OpusClip'in \"AI Captions & Translation\" özelliğiyle Türkçe uzun bir videodan çıkarılan kısa kliplerin altyazılarını İngilizce, İspanyolca veya Almanca gibi farklı dillere tek tıkla otomatik çevirip küresel kitleye hitap eden yabancı dilde dikey videolar üretmek.",
-  "Higgsfield'ın \"AI Outfit & Style Swap\" (Kıyafet ve Tarz Değiştirme) özelliğiyle bir modelin veya karakterin sabit fotoğrafındaki kıyafetlerini metin komutuyla fütüristik zırh, lüks gece elbisesi ya da sokak modasına dönüştürüp kumaş dalgalanmalarıyla birlikte dinamik bir podyum yürüyüş videosu üretmek."
+  "Higgsfield'ın \"AI Outfit & Style Swap\" (Kıyafet ve Tarz Değiştirme) özelliğiyle bir modelin veya karakterin sabit fotoğrafındaki kıyafetlerini metin komutuyla fütüristik zırh, lüks gece elbisesi ya da sokak modasına dönüştürüp kumaş dalgalanmalarıyla birlikte dinamik bir podyum yürüyüş videosu üretmek.",
+  "ElevenLabs'in \"Audio Native\" (Gömülü Ses Çalar) özelliğiyle web sitendeki veya blogundaki uzun makaleleri tek satır kod ekleyerek otomatik olarak dinlenebilir sesli içeriklere dönüştürüp ziyaretçilerine sitenden ayrılmadan podcast gibi dinleme deneyimi sunmak."
  ],
  "filled_slots": [
   "2026-12-28T06:00:00.000Z",
   "2026-12-28T12:00:00.000Z",
-  "2026-12-29T06:00:00.000Z"
+  "2026-12-29T06:00:00.000Z",
+  "2026-12-29T12:00:00.000Z"
  ],
- "tool_i": 85,
+ "tool_i": 86,
  "last_style": {
-  "theme": "gunbatimi",
-  "pattern": "dots",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "once_sonra"
+  "theme": "okyanus",
+  "pattern": "rings",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "mit"
  }
 }
