@@ -98,19 +98,20 @@
   "Submagic'in \"AI Transitions\" (Yapay Zekâ Sahne Geçişleri) özelliğiyle konuşma videondaki konu ve sahne değişimlerini otomatik tespit ettirip kesinti noktalarına \"glitch\", \"warp\" veya \"zoom\" gibi dinamik geçiş efektlerini tek tıkla yerleştirerek izleyicinin odağını kaybetmeden videonun akıcılığını korumak.",
   "OpusClip'in \"Auto Trim & Text-Based Editing\" (Metin Üzerinden Kurgu) özelliğiyle videonun yapay zekâ tarafından çıkarılan metin dökümündeki istemediğin cümleleri bir Word belgesinde yazı siler gibi silerek videodaki karşılık gelen sahneleri zaman çizelgesine dokunmadan saniyeler içinde kırpmak.",
   "Higgsfield'ın \"Model Comparison\" (Çoklu Model Kıyaslama) özelliğiyle aynı metin komutunu veya görseli Kling, Veo ve Seedance gibi farklı yapay zekâ video motorlarına tek tıkla aynı anda gönderip sonuçları yan yana karşılaştırarak projen için en kusursuz sinematik sahneyi saniyeler içinde seçmek.",
-  "ElevenLabs'in \"AI Dubbing\" (Otomatik Video Dublajı) özelliğiyle Türkçe konuşma videonu yükleyip 29 farklı dile çevirirken kendi orijinal ses tonunu, konuşma duygusunu ve hatta dudak hareketlerini (lip-sync) koruyarak saniyeler içinde küresel kitleye hitap eden yabancı dilde videolar üretmek."
+  "ElevenLabs'in \"AI Dubbing\" (Otomatik Video Dublajı) özelliğiyle Türkçe konuşma videonu yükleyip 29 farklı dile çevirirken kendi orijinal ses tonunu, konuşma duygusunu ve hatta dudak hareketlerini (lip-sync) koruyarak saniyeler içinde küresel kitleye hitap eden yabancı dilde videolar üretmek.",
+  "Submagic'in \"AI B-Roll\" özelliğiyle videondaki konuşmaları yapay zekâya analiz ettirip anlatılan kavrama ve sahneye tam uyan yüksek kaliteli stok videoları tek tıkla otomatik olarak zaman çizgisine yerleştirerek kurgu sürecini saniyeler içinde tamamlamak."
  ],
  "filled_slots": [
-  "2026-12-30T12:00:00.000Z",
   "2026-12-31T06:00:00.000Z",
-  "2026-12-31T12:00:00.000Z"
+  "2026-12-31T12:00:00.000Z",
+  "2027-01-01T06:00:00.000Z"
  ],
- "tool_i": 90,
+ "tool_i": 91,
  "last_style": {
-  "theme": "gunbatimi",
-  "pattern": "grid",
-  "layout": "kucuk",
-  "caption": "kutu",
-  "format": "once_sonra"
+  "theme": "neon",
+  "pattern": "stripes",
+  "layout": "sag",
+  "caption": "ust",
+  "format": "liste"
  }
 }
