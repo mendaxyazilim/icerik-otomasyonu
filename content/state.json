@@ -101,19 +101,20 @@
   "ElevenLabs'in \"AI Dubbing\" (Otomatik Video Dublajı) özelliğiyle Türkçe konuşma videonu yükleyip 29 farklı dile çevirirken kendi orijinal ses tonunu, konuşma duygusunu ve hatta dudak hareketlerini (lip-sync) koruyarak saniyeler içinde küresel kitleye hitap eden yabancı dilde videolar üretmek.",
   "Submagic'in \"AI B-Roll\" özelliğiyle videondaki konuşmaları yapay zekâya analiz ettirip anlatılan kavrama ve sahneye tam uyan yüksek kaliteli stok videoları tek tıkla otomatik olarak zaman çizgisine yerleştirerek kurgu sürecini saniyeler içinde tamamlamak.",
   "OpusClip'in \"Screen Share + Speaker Reframe\" (Ekran Paylaşımı ve Konuşmacı Çerçeveleme) özelliğiyle uzun yazılım veya sunum videolarındaki slayt/ekran görüntüsünü üstte, anlatan kişiyi ise altta gösterecek şekilde kadrajı otomatik ikiye bölerek saniyeler içinde dinamik eğitim Shorts'ları üretmek.",
-  "Higgsfield'ın \"Camera Controls\" (Kamera Hareket Kontrolü) özelliğiyle durağan bir ürün veya manzara fotoğrafına pan, tilt, zoom ya da 360 derece orbit kamera açıları atayarak saniyeler içinde profesyonel drone ve vinç çekimi hissi veren dinamik reklam videoları üretmek."
+  "Higgsfield'ın \"Camera Controls\" (Kamera Hareket Kontrolü) özelliğiyle durağan bir ürün veya manzara fotoğrafına pan, tilt, zoom ya da 360 derece orbit kamera açıları atayarak saniyeler içinde profesyonel drone ve vinç çekimi hissi veren dinamik reklam videoları üretmek.",
+  "ElevenLabs'in \"AI Sound Effects\" (Yapay Zekâ Ses Efektleri) özelliğiyle aklındaki sahneyi sadece metin olarak yazıp \"fırtınalı havada kırılan cam\" veya \"fütüristik uzay gemisi motoru\" gibi karmaşık ve sinematik ses efektlerini kütüphanelerde saatlerce aramadan saniyeler içinde sıfırdan üretmek."
  ],
  "filled_slots": [
-  "2027-01-01T06:00:00.000Z",
   "2027-01-01T12:00:00.000Z",
-  "2027-01-02T06:00:00.000Z"
+  "2027-01-02T06:00:00.000Z",
+  "2027-01-02T12:00:00.000Z"
  ],
- "tool_i": 93,
+ "tool_i": 94,
  "last_style": {
-  "theme": "gunbatimi",
-  "pattern": "stripes",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "liste"
+  "theme": "okyanus",
+  "pattern": "rings",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "senaryo"
  }
 }
