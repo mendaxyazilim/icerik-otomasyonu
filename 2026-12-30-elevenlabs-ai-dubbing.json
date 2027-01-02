@@ -1,0 +1,191 @@
+{
+ "id": "2026-12-30-elevenlabs-ai-dubbing",
+ "title": "elevenlabs-ai-dubbing",
+ "youtube_title": "Videolarını Kendi Sesinle 29 Dile Çevir 🌍",
+ "instagram_text": "Yapay zekâ ile video dublajı yaparak içeriklerinizi tek tıkla onlarca farklı dilde yayınlayabilirsiniz.\n\nElevenLabs AI Dubbing aracı, Türkçe konuşma videonuzu alıp kendi ses tonunuzu ve mimiklerinizi koruyarak çeviriyor. Artık küresel kitleye ulaşmak için yabancı dil bilmenize gerek yok. Aracı incelemek için: https://try.elevenlabs.io/ltkcv8jbeob1\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #dublaj #içeriküretimi #otomasyon",
+ "youtube_text": "Yapay zekâ ile video dublajı yaparak içeriklerinizi tek tıkla onlarca farklı dilde yayınlayabilirsiniz.\n\nElevenLabs AI Dubbing aracı, Türkçe konuşma videonuzu alıp kendi ses tonunuzu ve mimiklerinizi koruyarak çeviriyor. Artık küresel kitleye ulaşmak için yabancı dil bilmenize gerek yok. Aracı incelemek için: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #dublaj #içeriküretimi #otomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolarını kendi sesinle farklı dillere çevirmek için adımlar:\n1. https://try.elevenlabs.io/ltkcv8jbeob1 sayfasına git ve AI Dubbing panelini aç.\n2. Türkçe konuşma videonu yükleyip hedef dili seç.\n3. Ses tonun ve dudak hareketlerin korunarak çevrilmiş videonu indir!",
+ "first_comment": "Selam! 👋 Videolarını kendi sesinle farklı dillere çevirmek için adımlar:\n1. https://try.elevenlabs.io/ltkcv8jbeob1 sayfasına git ve AI Dubbing panelini aç.\n2. Türkçe konuşma videonu yükleyip hedef dili seç.\n3. Ses tonun ve dudak hareketlerin korunarak çevrilmiş videonu indir!\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Videolarını sadece Türkçe yayınlıyorsan küresel izleyicileri baştan kaçırıyorsun.",
+   "captions": [
+    "Videolarını *sadece* *Türkçe* yayınlıyorsan",
+    "küresel izleyicileri baştan *kaçırıyorsun*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "KÜRESEL KİTLEYİ",
+      "KAÇIRIYOR MUSUN?"
+     ],
+     "highlight": "KÜRESEL",
+     "stamp": "DİL ENGELİ"
+    }
+   }
+  },
+  {
+   "say": "Eski yöntemde yabancı dilde sıfırdan konuşmak veya pahalı çevirmenler tutmak gerekiyordu.",
+   "captions": [
+    "Eski yöntemde *sıfırdan* konuşmak",
+    "veya pahalı *çevirmenler* gerekiyordu."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Aksanla İngilizce çekmek",
+      "Pahalı çevirmen tutmak",
+      "Yeniden kurgu yapmak"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üstelik robotik çeviri sesleri izleyicinin videodan hemen çıkmasına yol açıyordu.",
+   "captions": [
+    "Üstelik *robotik* sesler",
+    "izleyicinin videodan *çıkmasına* yol açıyordu."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Ruhsuz robot sesleri",
+     "good": "YENİ NESİL",
+     "good_sub": "Doğal aktarım",
+     "good_items": [
+      "Orijinal ses tonu",
+      "Konuşma ritmi",
+      "Dudak uyumu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "ElevenLabs bu süreci yapay zekâ dublaj özelliğiyle tek bir adıma indirdi.",
+   "captions": [
+    "*ElevenLabs* bu süreci",
+    "tek bir *adıma* indirdi."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs Dubbing",
+     "tagline": "AI Video Translation",
+     "button": "Dosya Yükle",
+     "sticker_top": "YENİ NESİL",
+     "sticker_big": "DUBLAJ",
+     "sticker_bottom": "29 DİL"
+    }
+   }
+  },
+  {
+   "say": "Türkçe videonu panele yüklüyorsun ve çevrilmesini istediğin hedef dili seçiyorsun.",
+   "captions": [
+    "Türkçe videonu *panele* *yüklüyorsun*",
+    "ve hedef dili *seçiyorsun*."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Türkçe videomu İspanyolca yap",
+     "command": "/dub video.mp4 --to es",
+     "tag": "ElevenLabs",
+     "wait": "Ses tonu ve mimikler analiz ediliyor...",
+     "done": "Dublaj tamamlandı",
+     "result": "video_es.mp4"
+    }
+   }
+  },
+  {
+   "say": "Sistem senin orijinal ses tonunu, konuşma heyecanını ve hatta dudak hareketlerini koruyor.",
+   "captions": [
+    "Sistem senin *ses* *tonunu*,",
+    "ve hatta *dudak* *hareketlerini* koruyor."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Korunan Özellikler",
+     "items": [
+      {
+       "title": "Kendi Ses Tonun",
+       "sub": "Klonlanmış tını",
+       "icon": "mic"
+      },
+      {
+       "title": "Duygu ve Vurgu",
+       "sub": "Orijinal ritim",
+       "icon": "spark"
+      },
+      {
+       "title": "Dudak Uyumu",
+       "sub": "Doğal lip sync",
+       "icon": "play"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Tam yirmi dokuz farklı dilde aynı videoyu akıcı bir şekilde konuşturabiliyorsun.",
+   "captions": [
+    "Tam *29* *farklı* *dilde*",
+    "akıcı şekilde *konuşabiliyorsun*."
+   ],
+   "scene": {
+    "type": "stat",
+    "params": {
+     "value": 29,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " DİL",
+     "label": "Desteklenen Çeviri Ağı",
+     "badges": [
+      "İngilizce",
+      "İspanyolca",
+      "Almanca"
+     ],
+     "icon": "bolt"
+    }
+   }
+  },
+  {
+   "say": "Tek çekimle dünya çapında milyonlarca yeni kişiye ulaşmak işte bu kadar kolay.",
+   "captions": [
+    "Tek çekimle *dünya* *çapında*",
+    "milyonlara ulaşmak işte *bu* *kadar* kolay."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "TÜRKÇE İÇERİK",
+     "highlight": "KÜRESEL ERİŞİM"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 45.03,
+ "topic": "ElevenLabs'in \"AI Dubbing\" (Otomatik Video Dublajı) özelliğiyle Türkçe konuşma videonu yükleyip 29 farklı dile çevirirken kendi orijinal ses tonunu, konuşma duygusunu ve hatta dudak hareketlerini (lip-sync) koruyarak saniyeler içinde küresel kitleye hitap eden yabancı dilde videolar üretmek."
+}

@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-26-submagic-ai-aciklama-hashtag",
+ "title": "submagic-ai-aciklama-hashtag",
+ "youtube_title": "Video Açıklaması Yazmaktan Kurtaran Yapay Zekâ 🚀",
+ "instagram_text": "Yapay zekâ ile video açıklaması ve hashtag üretimi artık saniyeler sürüyor.\n\nVideoyu kurguladıktan sonra en doğru açıklamayı ve aramalarda öne çıkaran etiketleri bulmak için dakikalarca düşünmenize gerek yok. https://submagic.co/?via=egemen-161849 kurguladığı videonun konusunu baştan sona analiz ederek tüm platformlara uygun metinleri otomatik hazırlıyor.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #submagic #icerikuretimi #sosyalmedya",
+ "youtube_text": "Yapay zekâ ile video açıklaması ve hashtag üretimi artık saniyeler sürüyor.\n\nVideoyu kurguladıktan sonra en doğru açıklamayı ve aramalarda öne çıkaran etiketleri bulmak için dakikalarca düşünmenize gerek yok. https://submagic.co/?via=egemen-161849 kurguladığı videonun konusunu baştan sona analiz ederek tüm platformlara uygun metinleri otomatik hazırlıyor.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #submagic #icerikuretimi #sosyalmedya #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımlar kısaca şöyle:\n\n1. Videonu https://submagic.co/?via=egemen-161849 içine yükle ve kurgunu tamamla.\n2. AI Description & Hashtag Generator özelliğini çalıştır.\n3. Videonun konusuna göre üretilen açıklama ve hashtag listesini kopyalayıp paylaş.\n\nAracı incelemek için bağlantı: https://submagic.co/?via=egemen-161849",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımlar kısaca şöyle:\n\n1. Videonu https://submagic.co/?via=egemen-161849 içine yükle ve kurgunu tamamla.\n2. AI Description & Hashtag Generator özelliğini çalıştır.\n3. Videonun konusuna göre üretilen açıklama ve hashtag listesini kopyalayıp paylaş.\n\nAracı incelemek için bağlantı: https://submagic.co/?via=egemen-161849\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Video açıklaması ve hashtag düşünmekten yorulduysan zaman kaybediyorsun.",
+   "captions": [
+    "*Video* *açıklaması* ve hashtag",
+    "düşünmekten yorulduysan",
+    "*zaman* *kaybediyorsun*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "AÇIKLAMA YAZMAYI",
+      "YAPAY ZEKÂYA",
+      "DEVRET"
+     ],
+     "highlight": "YAPAY ZEKÂYA",
+     "stamp": "OTOMASYON"
+    }
+   }
+  },
+  {
+   "say": "Bir içerik üreticisi düşün, kurguyu bitirmiş ama paylaşım kutusu boş.",
+   "captions": [
+    "*Bir* *içerik* *üreticisi* düşün,",
+    "kurguyu bitirmiş ama",
+    "*paylaşım* *kutusu* boş."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "İÇERİK HAZIR",
+     "highlight": "AÇIKLAMA BULAMIYOR"
+    }
+   }
+  },
+  {
+   "say": "Hangi etiketlerin algoritmaya uyacağını bulmak için dakikalar harcıyor.",
+   "captions": [
+    "Hangi *etiketlerin* algoritmaya",
+    "uyacağını bulmak için",
+    "*dakikalar* *harcıyor*."
+   ],
+   "scene": {
+    "type": "calendar",
+    "params": {
+     "top": "BOŞA GİDEN",
+     "big": "20",
+     "unit": "DAKİKA",
+     "note": "araştırma süresi",
+     "banner": "HER VİDEODA AYNI DERT"
+    }
+   }
+  },
+  {
+   "say": "Çözüm için Submagic kullanmaya başlıyor.",
+   "captions": [
+    "Çözüm için *Submagic*",
+    "*kullanmaya* *başlıyor*."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "AI Video Editor",
+     "button": "Paneli Aç",
+     "sticker_top": "HEPSİ BİR ARADA",
+     "sticker_big": "AI",
+     "sticker_bottom": "VİDEO KURGU"
+    }
+   }
+  },
+  {
+   "say": "Araç, videonun sesini ve konusunu baştan sona tek tıkla inceliyor.",
+   "captions": [
+    "Araç, videonun *sesini* ve konusunu",
+    "baştan sona *tek* *tıkla* inceliyor."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Videonun konusunu analiz et",
+     "command": "/generate-description",
+     "tag": "Submagic",
+     "wait": "İçerik taranıyor...",
+     "done": "Analiz tamamlandı",
+     "result": "SEO Uyumlu Metin"
+    }
+   }
+  },
+  {
+   "say": "İçeriğe tam oturan dikkat çekici bir açıklama metni hazırlıyor.",
+   "captions": [
+    "İçeriğe tam oturan *dikkat* *çekici*",
+    "bir *açıklama* *metni* hazırlıyor."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Üretilen İçerik",
+     "items": [
+      {
+       "title": "Kanca Açıklaması",
+       "sub": "Merak uyandıran giriş",
+       "icon": "spark"
+      },
+      {
+       "title": "Algoritma Özeti",
+       "sub": "Platform odaklı içerik",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üstelik videonun konusuyla doğrudan eşleşen hashtag listesini de çıkarıyor.",
+   "captions": [
+    "Üstelik *videonun* *konusuyla*",
+    "doğrudan eşleşen",
+    "*hashtag* *listesini* çıkarıyor."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Video Analizi",
+     "right": "Hashtag Listesi",
+     "chips": [
+      "Trend",
+      "Konuya Özel",
+      "SEO"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece videoyu dışa aktardığın an paylaşım metnin de hazır oluyor.",
+   "captions": [
+    "Böylece videoyu *dışa* *aktardığın* an",
+    "*paylaşım* *metnin* de hazır."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Kurgu ve Altyazı",
+      "Açıklama Üretimi",
+      "Hashtag Seçimi"
+     ],
+     "preview_title": "Paylaşıma Hazır Video"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 36.18,
+ "topic": "Submagic'in \"AI Description & Hashtag Generator\" özelliğiyle videonun kurgusu biter bitmez içeriğin konusunu yapay zekâya analiz ettirip TikTok, Reels ve Shorts algoritmalarına tam uyumlu dikkat çekici video açıklamalarını ve viral hashtag listelerini tek tıkla otomatik oluşturmak."
+}

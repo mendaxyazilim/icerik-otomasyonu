@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-19-opusclip-otomatik-paylasim-ve-planlama",
+ "title": "OpusClip Otomatik Paylasim ve Planlama",
+ "youtube_title": "Klipleri Tek Tek Yüklemeyi Bırak: Otomatik Planlama 🚀",
+ "instagram_text": "OpusClip ile uzun videolardan çıkan kısa klipleri tüm platformlara otomatik planlayarak paylaşabilirsiniz.\n\nYapay zekâ sadece podcast veya YouTube videolarınızdan en vurucu anları kesmekle kalmıyor, aynı zamanda bu klipleri TikTok, Instagram ve Shorts gibi hesaplarınıza en uygun saatlerde otomatik gönderiyor.\n\nİçerik üretiminde takvim yönetimini otomatikleştirmek için aracı buradan inceleyebilirsiniz: https://opus.pro/?via=egemen\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #otomasyon #opusclip #icerikuretici",
+ "youtube_text": "OpusClip ile uzun videolardan çıkan kısa klipleri tüm platformlara otomatik planlayarak paylaşabilirsiniz.\n\nYapay zekâ sadece podcast veya YouTube videolarınızdan en vurucu anları kesmekle kalmıyor, aynı zamanda bu klipleri TikTok, Instagram ve Shorts gibi hesaplarınıza en uygun saatlerde otomatik gönderiyor.\n\nİçerik üretiminde takvim yönetimini otomatikleştirmek için aracı buradan inceleyebilirsiniz: https://opus.pro/?via=egemen\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #otomasyon #opusclip #icerikuretici #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim otomatik klip ve paylaşım sistemi için araç linki:\n\n🔗 OpusClip: https://opus.pro/?via=egemen\n\nUygulama adımları:\n1. Uzun videoyu yükleyip klipleri oluşturun\n2. Sosyal medya hesaplarınızı bağlayın\n3. Zamanlayıcı ile otomatik takvime ekleyin.",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim otomatik klip ve paylaşım sistemi için araç linki:\n\n🔗 OpusClip: https://opus.pro/?via=egemen\n\nUygulama adımları:\n1. Uzun videoyu yükleyip klipleri oluşturun\n2. Sosyal medya hesaplarınızı bağlayın\n3. Zamanlayıcı ile otomatik takvime ekleyin.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Sosyal medyada her gün elle video yükleyerek saatler harcıyorsan bu üç adımı kaçırma.",
+   "captions": [
+    "Sosyal medyada *her* *gün*",
+    "elle video yükleyerek saatler harcıyorsan",
+    "bu *üç* *adımı* kaçırma."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "ELLE YÜKLEMEYE",
+      "SON VER"
+     ],
+     "highlight": "SON VER",
+     "stamp": "3 ADIM"
+    }
+   }
+  },
+  {
+   "say": "Birincisi, OpusClip uzun YouTube videolarını tarayıp en viral kısımları saniyeler içinde kesiyor.",
+   "captions": [
+    "*Birincisi*, OpusClip uzun videoları tarayıp",
+    "en *viral* kısımları",
+    "saniyeler içinde kesiyor."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "OpusClip",
+     "tagline": "Otomatik Klip Üretici",
+     "button": "Klipleri Çıkar",
+     "sticker_top": "1. ADIM",
+     "sticker_big": "KLİP",
+     "sticker_bottom": "AI Analiz"
+    }
+   }
+  },
+  {
+   "say": "İkincisi, hazırlanan kliplere otomatik hareketli altyazılar ve kanca puanları ekliyor.",
+   "captions": [
+    "*İkincisi*, hazırlanan kliplere",
+    "otomatik *hareketli* *altyazılar*",
+    "ve kanca puanları ekliyor."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Hareketli altyazı",
+      "Kanca puanı analizi",
+      "Dikey format ayarı"
+     ],
+     "preview_title": "Otomatik Klip Çıktısı"
+    }
+   }
+  },
+  {
+   "say": "Üçüncüsü, Otomatik Paylaşım ve Planlama özelliğiyle tüm hesaplarını tek panelden takvime bağlıyor.",
+   "captions": [
+    "*Üçüncüsü*, Otomatik Planlama özelliğiyle",
+    "tüm hesaplarını",
+    "tek panelden *takvime* bağlıyor."
+   ],
+   "scene": {
+    "type": "calendar",
+    "params": {
+     "top": "3. ADIM",
+     "big": "OTO",
+     "unit": "PLANLAMA",
+     "note": "Hesapları bağla",
+     "banner": "Zamanlanmış İçerikler"
+    }
+   }
+  },
+  {
+   "say": "TikTok, Instagram Reels ve YouTube Shorts kanallarını bağlayıp paylaşım saatlerini belirliyorsun.",
+   "captions": [
+    "TikTok, Reels ve Shorts kanallarını bağla,",
+    "*paylaşım* *saatlerini*",
+    "doğrudan belirle."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Desteklenen Kanallar",
+     "items": [
+      {
+       "title": "TikTok",
+       "sub": "Otomatik gönderim",
+       "icon": "play"
+      },
+      {
+       "title": "Instagram Reels",
+       "sub": "Doğrudan yayın",
+       "icon": "spark"
+      },
+      {
+       "title": "YouTube Shorts",
+       "sub": "Zaman ayarlı",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece tek bir uzun videoyla haftalık içerik akışını tamamen otomatikleştirebiliyorsun.",
+   "captions": [
+    "Böylece *tek* *video* ile",
+    "haftalık içerik akışını",
+    "tamamen *otomatikleştir.*"
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Uzun Video",
+     "right": "3 Platform",
+     "chips": [
+      "Klip Çıkar",
+      "Planla",
+      "Yayınla"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 45.25,
+ "topic": "OpusClip'in \"Auto Post & Schedule\" (Otomatik Paylaşım ve Planlama) özelliğiyle uzun videondan üretilen viral kısa klipleri TikTok, Instagram Reels ve YouTube Shorts hesaplarına tek panelden en doğru saatlerde otomatik paylaşılacak şekilde takvime bağlamak."
+}

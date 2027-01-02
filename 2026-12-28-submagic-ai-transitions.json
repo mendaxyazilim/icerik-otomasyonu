@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-28-submagic-ai-transitions",
+ "title": "submagic-ai-transitions",
+ "youtube_title": "Videoları Sıkıcılıktan Kurtaran 3 Geçiş Efekti 🎬",
+ "instagram_text": "Submagic ile konuşma videolarınızdaki sahne değişimlerini otomatik tespit edip dinamik geçiş efektleri ekleyin.\n\nKonuşurken izleyicinin dikkatini canlı tutmak için her kesme noktasına manuel efekt eklemek saatler alabiliyor. Submagic, yapay zekâ sahne geçişleri özelliğiyle içeriğinizdeki konu değişimlerini yakalayıp uygun efektleri tek tıkla yerleştiriyor.\n\nAracı incelemek için bağlantı: https://submagic.co/?via=egemen-161849\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #submagic #içeriküretimi",
+ "youtube_text": "Submagic ile konuşma videolarınızdaki sahne değişimlerini otomatik tespit edip dinamik geçiş efektleri ekleyin.\n\nKonuşurken izleyicinin dikkatini canlı tutmak için her kesme noktasına manuel efekt eklemek saatler alabiliyor. Submagic, yapay zekâ sahne geçişleri özelliğiyle içeriğinizdeki konu değişimlerini yakalayıp uygun efektleri tek tıkla yerleştiriyor.\n\nAracı incelemek için bağlantı: https://submagic.co/?via=egemen-161849\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #submagic #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videodaki yapay zekâ geçiş özelliğini denemek için adımlar:\n\n1. Videonu https://submagic.co/?via=egemen-161849 üzerine yükle.\n2. AI Transitions sekmesinden konu değişimlerini otomatik tara.\n3. Glitch, warp veya zoom efektlerinden birini seçip tek tıkla uygula.",
+ "first_comment": "Selam! 👋 Videodaki yapay zekâ geçiş özelliğini denemek için adımlar:\n\n1. Videonu https://submagic.co/?via=egemen-161849 üzerine yükle.\n2. AI Transitions sekmesinden konu değişimlerini otomatik tara.\n3. Glitch, warp veya zoom efektlerinden birini seçip tek tıkla uygula.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Konuşma videolarını sıkıcı yapan en büyük hata sabit sahnelerdir.",
+   "captions": [
+    "Konuşma videolarını *sıkıcı* yapan",
+    "en büyük hata *sabit* *sahnelerdir*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SABİT VİDEOLAR",
+      "İZLENMİYOR"
+     ],
+     "highlight": "İZLENMİYOR"
+    }
+   }
+  },
+  {
+   "say": "Submagic ile odağı canlı tutan üç geçişi anlatıyorum.",
+   "captions": [
+    "*Submagic* ile odağı canlı tutan",
+    "*üç* *geçişi* anlatıyorum."
+   ],
+   "scene": {
+    "type": "stat",
+    "params": {
+     "value": 3,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "label": "dinamik geçiş taktiği",
+     "badges": [
+      "AI Editör",
+      "Dinamik Kurgu"
+     ],
+     "icon": "spark"
+    }
+   }
+  },
+  {
+   "say": "Birinci adım, konunun aniden değiştiği yerlere dinamik giliç efekti koymak.",
+   "captions": [
+    "1. Adım: Konu değişimine",
+    "dinamik *glitch* efekti eklemek."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Geçiş Türleri",
+     "items": [
+      {
+       "title": "1. Glitch Efekti",
+       "sub": "Konu değişimini vurgula",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yapay zekâ ses tonundaki duraklamayı analiz edip kesintiyi otomatik yakalar.",
+   "captions": [
+    "Yapay zekâ *ses* tonunu analiz edip",
+    "kesintiyi *otomatik* yakalar."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Sahne değişimlerini tespit et",
+     "command": "/auto_detect_cuts",
+     "tag": "Submagic AI",
+     "wait": "Konuşma taranıyor...",
+     "done": "Kesme noktaları bulundu",
+     "result": "Doğal Geçiş Hazır"
+    }
+   }
+  },
+  {
+   "say": "İkinci adım, tempoyu yükseltmek için sahneler arasına vorp geçişi yerleştirmek.",
+   "captions": [
+    "2. Adım: Tempoyu artırmak için",
+    "sahneler arasına *warp* *geçişi*."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Glitch efekti eklendi",
+      "Warp geçişi uygulandı",
+      "Tempo dengelendi"
+     ],
+     "preview_title": "Dinamik Akış"
+    }
+   }
+  },
+  {
+   "say": "Görüntü bükülerek bir sonraki cümleye kayar ve izleyici ekrandan kopamaz.",
+   "captions": [
+    "Görüntü bükülerek *diğer* *cümleye* kayar,",
+    "izleyici ekrandan *kopamaz*."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Önceki Cümle",
+     "right": "Yeni Konu",
+     "chips": [
+      "Hızlı Kayma",
+      "Odağı Koru"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü adım, önemli bir vurgu yaparken zum efektiyle yaklaşmak.",
+   "captions": [
+    "3. Adım: Önemli vurgularda",
+    "*zoom* *efektiyle* yaklaşmak."
+   ],
+   "scene": {
+    "type": "offer",
+    "params": {
+     "kicker": "Odak Noktası",
+     "line1": "Dinamik Zoom",
+     "line2": "Anahtar Kelimede Yakınlaş",
+     "sub": "Tek tıkla otomatik ölçekleme",
+     "chips": [
+      "Submagic",
+      "AI Transitions"
+     ],
+     "button": "Uygula",
+     "icon": "star"
+    }
+   }
+  },
+  {
+   "say": "Manuel kesip biçmek yerine yapay zekâ tüm geçişleri saniyeler içinde tamamlar.",
+   "captions": [
+    "Manuel kesmek yerine *yapay* *zekâ*",
+    "tüm geçişleri *saniyeler* içinde tamamlar."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ZAMAN KAYBI",
+     "strike": "Manuel Kesme & Efekt",
+     "good": "SUBMAGIC",
+     "good_sub": "Otomatik Sahne Geçişleri",
+     "good_items": [
+      "Glitch",
+      "Warp",
+      "Zoom",
+      "Hızlı Kurgu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 40.24,
+ "topic": "Submagic'in \"AI Transitions\" (Yapay Zekâ Sahne Geçişleri) özelliğiyle konuşma videondaki konu ve sahne değişimlerini otomatik tespit ettirip kesinti noktalarına \"glitch\", \"warp\" veya \"zoom\" gibi dinamik geçiş efektlerini tek tıkla yerleştirerek izleyicinin odağını kaybetmeden videonun akıcılığını korumak."
+}

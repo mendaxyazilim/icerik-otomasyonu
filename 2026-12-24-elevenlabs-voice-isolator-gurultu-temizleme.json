@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-24-elevenlabs-voice-isolator-gurultu-temizleme",
+ "title": "elevenlabs-voice-isolator-gurultu-temizleme",
+ "youtube_title": "Gürültülü Ses Kayıtlarını Tek Tıkla Stüdyoya Çeviren 3 Özellik 🎙️",
+ "instagram_text": "Yapay zekâ ile ses izolasyonu yaparak arka plan gürültülerini saniyeler içinde temizleyin.\n\nRüzgarlı havada veya kalabalık bir sokakta çektiğiniz videolardaki dip sesler içeriğinizi amatör gösterebilir. ElevenLabs Voice Isolator teknolojisi, konuşmacının sesini tüm çevresel uğultulardan ayırarak stüdyo netliğine dönüştürür.\n\nAraç bağlantısı: https://try.elevenlabs.io/ltkcv8jbeob1\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #seskaydı #içeriküretimi #videoüretimi #teknoloji",
+ "youtube_text": "Yapay zekâ ile ses izolasyonu yaparak arka plan gürültülerini saniyeler içinde temizleyin.\n\nRüzgarlı havada veya kalabalık bir sokakta çektiğiniz videolardaki dip sesler içeriğinizi amatör gösterebilir. ElevenLabs Voice Isolator teknolojisi, konuşmacının sesini tüm çevresel uğultulardan ayırarak stüdyo netliğine dönüştürür.\n\nAraç bağlantısı: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #seskaydı #içeriküretimi #videoüretimi #teknoloji #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. Gürültülü ses veya videonu yükle\n2. Voice Isolator ile arka plan uğultusunu tek tıkla sil\n3. Stüdyo kalitesindeki kristal net sesini indir\n\nAracı denemek için bağlantı: https://try.elevenlabs.io/ltkcv8jbeob1",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. Gürültülü ses veya videonu yükle\n2. Voice Isolator ile arka plan uğultusunu tek tıkla sil\n3. Stüdyo kalitesindeki kristal net sesini indir\n\nAracı denemek için bağlantı: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Gürültülü sokak kayıtlarını kurtaran üç özelliği tek tek gösteriyorum.",
+   "captions": [
+    "*Gürültülü* *sokak* kayıtlarını kurtaran",
+    "*üç* *özelliği* gösteriyorum."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "GÜRÜLTÜLÜ SESLERE",
+      "SON VERİN"
+     ],
+     "highlight": "SON VERİN",
+     "stamp": "3 ÖZELLİK"
+    }
+   }
+  },
+  {
+   "say": "Rüzgar veya trafik yüzünden çöp olan videolar için pahalı mikrofonlara gerek yok.",
+   "captions": [
+    "Rüzgar veya *trafik* uğultusu yüzünden",
+    "videoları çöpe atmayın."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "DİP SES",
+     "strike": "Rüzgar ve Trafik Uğultusu",
+     "good": "ELEVENLABS",
+     "good_sub": "Yapay Zekâ İzolasyonu",
+     "good_items": [
+      "Kristal Netlik",
+      "Tek Tık",
+      "Stüdyo Kalitesi"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Birinci özellik, ElevenLabs platformundaki Voice Isolator aracıyla tek tıkla temizlik.",
+   "captions": [
+    "*Birinci* *özellik*, ElevenLabs içindeki",
+    "*Voice* *Isolator* aracı."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs",
+     "tagline": "Voice Isolator",
+     "button": "Sesi Temizle",
+     "sticker_top": "1. MADDE",
+     "sticker_big": "TEK TIK",
+     "sticker_bottom": "Gürültü Yok"
+    }
+   }
+  },
+  {
+   "say": "Kaydettiğiniz videoyu veya ses dosyasını doğrudan tarayıcıdan sisteme yüklüyorsunuz.",
+   "captions": [
+    "Dosyanızı doğrudan *tarayıcıdan*",
+    "sisteme *yüklüyorsunuz*."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "İşlem Sırası · 1 dk",
+     "screen_title": "Voice Isolator",
+     "steps": [
+      "Gürültülü Dosyayı Seç",
+      "Sisteme Yükle",
+      "Tek Tıkla Temizle"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci özellik, algoritmanın konuşmacı sesini tüm arka plan uğultusundan tamamen ayırması.",
+   "captions": [
+    "*İkinci* *özellik*, konuşma sesinin",
+    "tüm *uğultudan* *ayrılması*."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Temizlenen Sesler",
+     "items": [
+      {
+       "title": "Rüzgar Uğultusu",
+       "sub": "Tamamen silinir",
+       "icon": "bolt"
+      },
+      {
+       "title": "Kalabalık Gürültüsü",
+       "sub": "Arka plandan çıkarılır",
+       "icon": "mic"
+      },
+      {
+       "title": "Net Konuşmacı",
+       "sub": "Kristal berraklık",
+       "icon": "spark"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü özellik ise yapay zekânın stüdyo kalitesinde kristal bir netlik üretmesi.",
+   "captions": [
+    "*Üçüncü* *özellik*, stüdyo kalitesinde",
+    "*kristal* *netlik* üretmesi."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Metalik bozulma yok",
+      "Konuşma tonu korunur",
+      "Stüdyo seviyesi ses"
+     ],
+     "preview_title": "Kristal Netlik"
+    }
+   }
+  },
+  {
+   "say": "Böylece en kalabalık meydanda bile kaydettiğiniz içerik profesyonel bir mikrofondan çıkmış gibi duyulur.",
+   "captions": [
+    "Kalabalık meydan kaydı bile",
+    "*profesyonel* *mikrofon* gibi duyulur."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "HER YER GÜRÜLTÜLÜ",
+     "highlight": "SESİNİZ KRİSTAL NET"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 42.15,
+ "topic": "ElevenLabs'in \"Voice Isolator\" (Ses İzolasyonu) özelliğiyle kalabalık sokak veya rüzgarlı dış mekan gibi gürültülü ortamlarda çekilmiş bir videodaki tüm arka plan uğultularını tek tıkla tamamen silip konuşmacının sesini stüdyo kalitesinde kristal netliğe kavuşturmak."
+}

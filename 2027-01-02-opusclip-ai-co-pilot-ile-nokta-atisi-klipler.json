@@ -1,0 +1,116 @@
+{
+ "id": "2027-01-02-opusclip-ai-co-pilot-ile-nokta-atisi-klipler",
+ "title": "OpusClip AI Co-Pilot ile Nokta Atışı Klipler",
+ "youtube_title": "Uzun Videolardan İstediğin Anı Anında Klip Yap ✂️",
+ "instagram_text": "OpusClip AI Co-Pilot ile uzun videolardan tam aradığınız konuya özel Shorts klipleri oluşturun.\n\nSaatler süren podcast veya YouTube videolarını tek tek izleyip kesmek yerine, yapay zekâya aradığınız kelimeyi söyleyerek nokta atışı sonuçlar alabilirsiniz. https://opus.pro/?via=egemen bu süreci baştan sona otomatikleştiriyor.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #opusclip #içeriküretimi #videootomasyonu",
+ "youtube_text": "OpusClip AI Co-Pilot ile uzun videolardan tam aradığınız konuya özel Shorts klipleri oluşturun.\n\nSaatler süren podcast veya YouTube videolarını tek tek izleyip kesmek yerine, yapay zekâya aradığınız kelimeyi söyleyerek nokta atışı sonuçlar alabilirsiniz. https://opus.pro/?via=egemen bu süreci baştan sona otomatikleştiriyor.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #opusclip #içeriküretimi #videootomasyonu #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımlarla nokta atışı klipler çıkarmak için:\n\n1. https://opus.pro/?via=egemen paneline video linkini yapıştır.\n2. AI Co-Pilot kutusuna aradığın konuyu veya kelimeyi yaz.\n3. Zaman aralığını seç ve yapay zekânın sadece o kısmı kliplemesini sağla.",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımlarla nokta atışı klipler çıkarmak için:\n\n1. https://opus.pro/?via=egemen paneline video linkini yapıştır.\n2. AI Co-Pilot kutusuna aradığın konuyu veya kelimeyi yaz.\n3. Zaman aralığını seç ve yapay zekânın sadece o kısmı kliplemesini sağla.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Uzun videolardan klip seçmek için saatlerce ekran başında bekliyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Uzun* *videolardan* klip seçmek için",
+    "saatlerce ekrana bakıyorsan *zaman* *kaybediyorsun*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SAATLERCE ARAMAYI",
+      "BIRAK"
+     ],
+     "highlight": "BIRAK",
+     "stamp": "VAKİT KAYBI"
+    }
+   }
+  },
+  {
+   "say": "Bunun yerine tek bir komutla nokta atışı sahne yakalayabilirsin.",
+   "captions": [
+    "Bunun yerine *tek* *komutla*",
+    "*nokta* *atışı* sahne yakalayabilirsin"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {}
+   }
+  },
+  {
+   "say": "İlk adım, uzun videonun bağlantısını Opus Kılip sistemine yapıştır.",
+   "captions": [
+    "*İlk* *adım*, uzun videonun",
+    "bağlantısını *OpusClip* sistemine yapıştır"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {}
+   }
+  },
+  {
+   "say": "İkinci adım, yapay zekâ yardımcı pilotu seçeneğini aktif et.",
+   "captions": [
+    "*İkinci* *adım*, yapay zekâ",
+    "*yardımcı* *pilotu* seçeneğini aç"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {}
+   }
+  },
+  {
+   "say": "Üçüncü adım, aramak istediğin spesifik anahtar kelimeyi kutuya yaz.",
+   "captions": [
+    "*Üçüncü* *adım*, aramak istediğin",
+    "*anahtar* *kelimeyi* kutuya yaz"
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {}
+   }
+  },
+  {
+   "say": "Dördüncü adım, istersen videonun taranacağı zaman aralığını sınırla.",
+   "captions": [
+    "*Dördüncü* *adım*, istersen",
+    "*zaman* *aralığını* sınırla"
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {}
+   }
+  },
+  {
+   "say": "Sistem sadece belirttiğin konuyu bulup hazır altyazılı dikey video çıkarır.",
+   "captions": [
+    "Sistem sadece *belirttiğin* *konuyu* bulup",
+    "hazır *dikey* *video* çıkarır"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {}
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 33.75,
+ "topic": "OpusClip'in \"AI Co-Pilot\" (Yapay Zekâ Yardımcı Pilotu) özelliğiyle uzun videondan klip çıkarırken aramak istediğin spesifik bir anahtar kelimeyi veya zaman aralığını yazarak yapay zekânın sadece o konuya odaklanmasını sağlayıp tam istediğin anları içeren nokta atışı Shorts videoları üretmek."
+}

@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-31-submagic-ai-b-roll-otomasyonu",
+ "title": "submagic-ai-b-roll-otomasyonu",
+ "youtube_title": "Videolarına Tek Tıkla AI B-Roll Ekle 🎬",
+ "instagram_text": "Yapay zekâ ile video kurgusu yaparken saatlerce stok video arama derdine son verin.\n\nSubmagic, videonuzdaki ses kaydını analiz ederek tam konuştuğunuz sahneye uygun yüksek kaliteli stok videoları otomatik olarak zaman çizgisine yerleştiriyor. Tek bir tıkla kurgunuz hazır hale geliyor.\n\nAracı denemek için bağlantı: https://submagic.co/?via=egemen-161849\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videokurgu #içeriküretimi #otomasyon",
+ "youtube_text": "Yapay zekâ ile video kurgusu yaparken saatlerce stok video arama derdine son verin.\n\nSubmagic, videonuzdaki ses kaydını analiz ederek tam konuştuğunuz sahneye uygun yüksek kaliteli stok videoları otomatik olarak zaman çizgisine yerleştiriyor. Tek bir tıkla kurgunuz hazır hale geliyor.\n\nAracı denemek için bağlantı: https://submagic.co/?via=egemen-161849\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videokurgu #içeriküretimi #otomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. Videonu Submagic'e yükle.\n2. AI B-Roll özelliğini aktifleştir.\n3. Konuşmana tam uyan stok sahneleri tek tıkla zaman çizgisine yerleştir.\n\nAracı incelemek için: https://submagic.co/?via=egemen-161849",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. Videonu Submagic'e yükle.\n2. AI B-Roll özelliğini aktifleştir.\n3. Konuşmana tam uyan stok sahneleri tek tıkla zaman çizgisine yerleştir.\n\nAracı incelemek için: https://submagic.co/?via=egemen-161849\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Video kurgusunda saatlerce stok video arıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "Video kurgusunda *saatlerce*",
+    "stok video arıyorsan *zaman* kaybediyorsun."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "VİDEO KURGUSUNDA",
+      "ZAMAN KAYBETME"
+     ],
+     "highlight": "ZAMAN",
+     "stamp": "AI B-ROLL"
+    }
+   }
+  },
+  {
+   "say": "Submagic ile bu süreci bitiren üç özelliği listeliyorum.",
+   "captions": [
+    "*Submagic* ile bu süreci bitiren",
+    "*üç* özelliği listeliyorum."
+   ],
+   "scene": {
+    "type": "stat",
+    "params": {
+     "value": 3,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "label": "Önemli Adım",
+     "badges": [
+      "Hızlı",
+      "Otomatik"
+     ],
+     "icon": "bolt"
+    }
+   }
+  },
+  {
+   "say": "Birinci adım, yapay zekâ videondaki konuşmaları kelime kelime analiz ediyor.",
+   "captions": [
+    "*Birinci* adım,",
+    "yapay zekâ konuşmanı *analiz* ediyor."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Ses kaydını incele",
+     "command": "/transcribe",
+     "tag": "Submagic",
+     "wait": "Cümleler taranıyor...",
+     "done": "Metin çıkarıldı",
+     "result": "Bağlam Hazır"
+    }
+   }
+  },
+  {
+   "say": "İkinci adım, anlattığın kavrama tam uyan yüksek kaliteli stok videoları buluyor.",
+   "captions": [
+    "*İkinci* adım, anlattığın kavrama uyan",
+    "yüksek kaliteli *stok* videoları buluyor."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Sahne Eşleştirme",
+     "items": [
+      {
+       "title": "Kavram Tespiti",
+       "sub": "Otomatik etiketleme",
+       "icon": "spark"
+      },
+      {
+       "title": "HD Stok Havuzu",
+       "sub": "Geniş arşiv",
+       "icon": "folder"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü adım, bu sahneleri tek tıkla zaman çizgisine otomatik yerleştiriyor.",
+   "captions": [
+    "*Üçüncü* adım, bu sahneleri",
+    "zaman çizgisine *otomatik* yerleştiriyor."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Ses analizi",
+      "Stok seçimi",
+      "Zaman çizgisine yerleşim"
+     ],
+     "preview_title": "AI B-Roll Akışı"
+    }
+   }
+  },
+  {
+   "say": "Eski usul elle klip aramak yerine tüm kurgu saniyeler içinde tamamlanıyor.",
+   "captions": [
+    "Eski usul klip aramak yerine",
+    "tüm kurgu *saniyeler* içinde bitiyor."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Saatlerce stok aramak",
+     "good": "AI B-ROLL",
+     "good_sub": "Otomatik Yerleşim",
+     "good_items": [
+      "Hızlı",
+      "Hassas",
+      "Zahmetsiz"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 32.46,
+ "topic": "Submagic'in \"AI B-Roll\" özelliğiyle videondaki konuşmaları yapay zekâya analiz ettirip anlatılan kavrama ve sahneye tam uyan yüksek kaliteli stok videoları tek tıkla otomatik olarak zaman çizgisine yerleştirerek kurgu sürecini saniyeler içinde tamamlamak."
+}

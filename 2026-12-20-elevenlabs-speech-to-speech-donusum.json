@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-20-elevenlabs-speech-to-speech-donusum",
+ "title": "elevenlabs-speech-to-speech-donusum",
+ "youtube_title": "Kendi Sesini Başka Bir Karaktere Dönüştürmenin 3 Adımı 🎙️",
+ "instagram_text": "Yapay zekâ ile seslendirme yaparken kendi tonlamanızı korumayı öğrenin. ElevenLabs Speech to Speech teknolojisi, mikrofon kaydındaki tüm duygu geçişlerini ve ritmi birebir koruyarak bambaşka bir karaktere dönüştürüyor.\n\nKlasik metinden sese araçlarında kaybolan fısıltı, heyecan ve doğal duraklamaları bu yöntemle koruyabilirsiniz. Tek yapmanız gereken kendi sesinizle konuşup kütüphaneden yeni bir ton seçmek.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #seslendirme #otomasyon",
+ "youtube_text": "Yapay zekâ ile seslendirme yaparken kendi tonlamanızı korumayı öğrenin. ElevenLabs Speech to Speech teknolojisi, mikrofon kaydındaki tüm duygu geçişlerini ve ritmi birebir koruyarak bambaşka bir karaktere dönüştürüyor.\n\nKlasik metinden sese araçlarında kaybolan fısıltı, heyecan ve doğal duraklamaları bu yöntemle koruyabilirsiniz. Tek yapmanız gereken kendi sesinizle konuşup kütüphaneden yeni bir ton seçmek.\n\n🔗 ElevenLabs: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #seslendirme #otomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımların özeti:\n1. ElevenLabs üzerinde Speech to Speech sekmesini aç.\n2. Kendi ses kaydını yükle ya da mikrofona konuş.\n3. Beğendiğin karakter sesini seçip tek tıkla dönüştür.\n\nAracı incelemek için: https://try.elevenlabs.io/ltkcv8jbeob1",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımların özeti:\n1. ElevenLabs üzerinde Speech to Speech sekmesini aç.\n2. Kendi ses kaydını yükle ya da mikrofona konuş.\n3. Beğendiğin karakter sesini seçip tek tıkla dönüştür.\n\nAracı incelemek için: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Robotik yapay zekâ sesleriyle video üretmeye çalışıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Robotik* seslerle video",
+    "üretmeye çalışıyorsan *zaman*",
+    "*kaybediyorsun.*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "YAPAY ZEKA",
+      "SESLERİNİ",
+      "DEĞİŞTİR"
+     ],
+     "highlight": "DEĞİŞTİR",
+     "stamp": "3 ADIM"
+    }
+   }
+  },
+  {
+   "say": "ElevenLabs'in sesten sese dönüştürme özelliği hakkında bilmen gereken üç şey var.",
+   "captions": [
+    "Bilmen gereken *üç* *şey* var.",
+    "ElevenLabs *sesten* *sese* dönüşüm."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs",
+     "tagline": "Speech to Speech Motoru",
+     "button": "Dönüştür",
+     "sticker_top": "YENİ",
+     "sticker_big": "SES",
+     "sticker_bottom": "Aktif"
+    }
+   }
+  },
+  {
+   "say": "Birinci madde, konuşma ritmini ve doğal duraklamalarını doğrudan koruyor.",
+   "captions": [
+    "*Birinci* *madde:*",
+    "*Ritmi* ve *duraklamaları*",
+    "birebir koruyor."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "1. Doğal Akış",
+     "items": [
+      {
+       "title": "Doğal Ritim",
+       "sub": "Duraksamalar korunur",
+       "icon": "mic"
+      },
+      {
+       "title": "Orijinal Hız",
+       "sub": "Senin tempon aktarılır",
+       "icon": "clock"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci madde, fısıltı veya heyecan gibi duygusal iniş çıkışları kaybetmiyorsun.",
+   "captions": [
+    "*İkinci* *madde:*",
+    "*Fısıltı* ve *heyecan* gibi",
+    "duyguları *kaybetmiyorsun.*"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "DÜZ METİN",
+     "strike": "Monoton robot sesi",
+     "good": "SESTEN SESE",
+     "good_sub": "Tüm duygular aktarılır",
+     "good_items": [
+      "Fısıltı",
+      "Heyecan",
+      "Vurgular",
+      "Nefes"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü madde, kendi ses kaydını tek tıkla bambaşka bir karaktere çevirebiliyorsun.",
+   "captions": [
+    "*Üçüncü* *madde:*",
+    "Kendi sesini *tek* *tıkla*",
+    "*farklı* *karaktere* çevir."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Mikrofona konuş",
+      "Karakter sesini seç",
+      "Dönüştür butonuna bas"
+     ],
+     "preview_title": "3. Karakter Dönüşümü"
+    }
+   }
+  },
+  {
+   "say": "Mikrofonuna konuşuyorsun, kütüphaneden yeni sesini seçiyorsun ve sonuç anında hazır.",
+   "captions": [
+    "Mikrofona konuş ve",
+    "*kütüphaneden* yeni sesi seç,",
+    "*sonuç* anında hazır."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "İşlem Sırası · 30 sn",
+     "screen_title": "Speech to Speech",
+     "steps": [
+      "Sesini kaydet",
+      "Modeli belirle",
+      "Yeni sesi indir"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 35.91,
+ "topic": "ElevenLabs'in \"Speech to Speech\" (Sesten Sese Dönüştürme) özelliğiyle kendi mikrofon kaydındaki konuşma ritmini, fısıltı veya heyecan gibi duygusal iniş çıkışları koruyarak kendi sesini tek tıkla bambaşka bir yapay zekâ karakter sesine dönüştürmek."
+}

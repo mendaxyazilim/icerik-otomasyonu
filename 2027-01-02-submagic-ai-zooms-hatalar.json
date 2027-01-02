@@ -1,0 +1,181 @@
+{
+ "id": "2027-01-02-submagic-ai-zooms-hatalar",
+ "title": "submagic-ai-zooms-hatalar",
+ "youtube_title": "Videoların Neden İzlenmiyor? Bu Kurgu Hatalarını Bırak 🎬",
+ "instagram_text": "Kısa videolarda izleyicinin dikkatini canlı tutmak için kurguda kamera açılarını dinamik kullanmak şart.\n\nKonuşma videolarında kameranın sürekli sabit kalması veya her saniyede elle kesme biçme yapmaya çalışmak saatlerinizi alabilir. https://submagic.co/?via=egemen-161849 ile konuşmadaki en kritik vurguları tespit edip kamerayı otomatik olarak yakınlaştırabilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #içeriküretimi #kurgu",
+ "youtube_text": "Kısa videolarda izleyicinin dikkatini canlı tutmak için kurguda kamera açılarını dinamik kullanmak şart.\n\nKonuşma videolarında kameranın sürekli sabit kalması veya her saniyede elle kesme biçme yapmaya çalışmak saatlerinizi alabilir. https://submagic.co/?via=egemen-161849 ile konuşmadaki en kritik vurguları tespit edip kamerayı otomatik olarak yakınlaştırabilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #içeriküretimi #kurgu #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolarında dikkat süresini artıracak Submagic adımları:\n\n1. Videonu https://submagic.co/?via=egemen-161849 paneline yükle.\n2. AI Zooms seçeneğini aktif et.\n3. Vurgulu kelimelerde kamera otomatik yakınlaşsın ve dinamik kalsın!",
+ "first_comment": "Selam! 👋 Videolarında dikkat süresini artıracak Submagic adımları:\n\n1. Videonu https://submagic.co/?via=egemen-161849 paneline yükle.\n2. AI Zooms seçeneğini aktif et.\n3. Vurgulu kelimelerde kamera otomatik yakınlaşsın ve dinamik kalsın!\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Konuşma videolarını sabit kamerayla paylaşıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Sabit* *kamerayla* video",
+    "paylaşıyorsan *zaman* kaybediyorsun."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SABİT KAMERA",
+      "İZLETMİYOR"
+     ],
+     "highlight": "İZLETMİYOR",
+     "stamp": "DUR"
+    }
+   }
+  },
+  {
+   "say": "İzleyiciler tek bir açıdan konuşan kişiyi birkaç saniyede kaydırıp geçiyor.",
+   "captions": [
+    "İzleyiciler *tek* *açıdan* konuşanı",
+    "birkaç saniyede *kaydırıp* geçiyor."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "İLK ÜÇ SANİYE",
+     "highlight": "Hemen Kaydırılıyor"
+    }
+   }
+  },
+  {
+   "say": "Birinci hata, her vurgulu kelime için elle yakınlaştırma kesiti ayarlamaya çalışmak.",
+   "captions": [
+    "Birinci hata, her kelime için",
+    "elle *zoom* *kesiti* ayarlamak."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Saatlerce elle kesme",
+      "Tekdüze sabit çekim"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci hata ise gelişigüzel yapılan ve baş döndüren plansız efektler.",
+   "captions": [
+    "İkinci hata ise *plansız*",
+    "ve *gelişigüzel* kamera hareketleri."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "HATALI KURGU",
+     "strike": "Rastgele Zoom Efekti",
+     "good": "DİNAMİK VURGU",
+     "good_sub": "Akıllı Odak",
+     "good_items": [
+      "Anahtar Kelime",
+      "Doğru Açı",
+      "Akıcı Ritim"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunun yerine Submagic içindeki yapay zekâ yakınlaştırma özelliğini kullan.",
+   "captions": [
+    "Bunun yerine *Submagic* içindeki",
+    "*yapay* *zekâ* zoom aracını kullan."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Submagic",
+     "tagline": "AI Zooms Özelliği",
+     "button": "Otomatik Kurgula",
+     "sticker_top": "AKILLI",
+     "sticker_big": "ZOOM",
+     "sticker_bottom": "Vurgu Tespiti"
+    }
+   }
+  },
+  {
+   "say": "Yapay zekâ sesini analiz edip en can alıcı cümleleri anında tespit ediyor.",
+   "captions": [
+    "Sistem *sesini* analiz edip",
+    "en *can* *alıcı* anları tespit ediyor."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Otomatik Analiz",
+     "items": [
+      {
+       "title": "Ses Analizi",
+       "sub": "Vurgulu kelimeleri bulur",
+       "icon": "mic"
+      },
+      {
+       "title": "Dinamik Odak",
+       "sub": "Kamerayı yüze odaklar",
+       "icon": "spark"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Kilit noktalarda kamerayı yavaşça veya ani şekilde yüzüne yaklaştırarak dikkatleri topluyor.",
+   "captions": [
+    "Kilit noktalarda *kamerayı*",
+    "yüzüne yaklaştırarak *dikkati* topluyor."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Submagic Akışı · 1 dk",
+     "screen_title": "AI Zooms",
+     "steps": [
+      "Videoyu yükle",
+      "AI Zooms seçeneğini aç",
+      "Otomatik açıları incele"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bu yöntemle konuşman hiç sıkıcı hale gelmeden baştan sona akıcı kalıyor.",
+   "captions": [
+    "Konuşman hiç *sıkıcı* olmadan",
+    "baştan sona *akıcı* kalıyor."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Sıfır manuel kesme",
+      "Doğal yüz takibi",
+      "Yüksek izlenme süresi"
+     ],
+     "preview_title": "Dinamik Konuşma Videosu"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 44.44,
+ "topic": "Submagic'in \"AI Zooms\" (Akıllı Yakınlaştırma) özelliğiyle konuşma videondaki vurgulu kelimeleri ve kilit cümleleri yapay zekâya otomatik tespit ettirip en can alıcı anlarda kamerayı konuşmacının yüzüne dinamik olarak yaklaştırıp uzaklaştırarak (slow zoom & snap zoom) izleyicinin dikkatini sürekli canlı tutmak."
+}

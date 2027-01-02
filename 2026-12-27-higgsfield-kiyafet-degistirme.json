@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-27-higgsfield-kiyafet-degistirme",
+ "title": "higgsfield-kiyafet-degistirme",
+ "youtube_title": "Sabit Fotoğraftan Podyum Videosu Üretme Taktiği 👗",
+ "instagram_text": "Yapay zekâ ile sabit fotoğraftaki kıyafetleri değiştirip podyum yürüyüşü videosu üretmek artık mümkün.\n\nHiggsfield platformunun sunduğu kıyafet değiştirme özelliği sayesinde tek bir portre fotoğrafından fütüristik zırhlardan lüks gece elbiselerine kadar dilediğiniz tarzı tasarlayabilirsiniz. Sistem yalnızca kıyafeti değiştirmekle kalmıyor, kumaş dalgalanmalarını ve gerçekçi kamera açılarını da videoya döküyor.\n\nDetaylı incelemek için: https://higgsfield.ai?fpr=egemen-b32749\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #higgsfield #videotasarim #dijitalmoda",
+ "youtube_text": "Yapay zekâ ile sabit fotoğraftaki kıyafetleri değiştirip podyum yürüyüşü videosu üretmek artık mümkün.\n\nHiggsfield platformunun sunduğu kıyafet değiştirme özelliği sayesinde tek bir portre fotoğrafından fütüristik zırhlardan lüks gece elbiselerine kadar dilediğiniz tarzı tasarlayabilirsiniz. Sistem yalnızca kıyafeti değiştirmekle kalmıyor, kumaş dalgalanmalarını ve gerçekçi kamera açılarını da videoya döküyor.\n\nDetaylı incelemek için: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #higgsfield #videotasarim #dijitalmoda #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Sabit bir fotoğraftan hareketli moda videosu üretmek için adımlar:\n\n1. Higgsfield platformuna bir model fotoğrafı yükle.\n2. Kıyafet değiştirme bölümüne istediğin tarzı metin olarak yaz.\n3. Dinamik yürüyüş seçeneğiyle kumaş hareketlerini videoya dönüştür.\n\nAraca buradan ulaşabilirsin: https://higgsfield.ai?fpr=egemen-b32749",
+ "first_comment": "Selam! 👋 Sabit bir fotoğraftan hareketli moda videosu üretmek için adımlar:\n\n1. Higgsfield platformuna bir model fotoğrafı yükle.\n2. Kıyafet değiştirme bölümüne istediğin tarzı metin olarak yaz.\n3. Dinamik yürüyüş seçeneğiyle kumaş hareketlerini videoya dönüştür.\n\nAraca buradan ulaşabilirsin: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Kıyafet çekimleri için stüdyo kiralamaktan sıkıldınız mı?",
+   "captions": [
+    "*Kıyafet* *çekimleri* için",
+    "stüdyo kiralamaktan *sıkıldınız* mı?"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "STÜDYO",
+      "ÇEKİMLERİ",
+      "TARİH OLDU"
+     ],
+     "highlight": "TARİH OLDU",
+     "stamp": "YENİ YÖNTEM"
+    }
+   }
+  },
+  {
+   "say": "Eskiden farklı kombinler için saatlerce çekim ve prova gerekirdi.",
+   "captions": [
+    "Eskiden *farklı* *kombinler* için",
+    "saatlerce *çekim* gerekirdi."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Pahalı Stüdyo Kirası",
+      "Saatler Süren Provalar",
+      "Kıyafet Değişimleri"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Artık sabit tek bir fotoğrafla podyum videosu oluşturabilirsiniz.",
+   "captions": [
+    "Artık *sabit* tek bir *fotoğrafla*",
+    "podyum *videosu* oluşturabilirsiniz."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YOL",
+     "strike": "Fiziksel Çekimler",
+     "good": "YENİ YOL",
+     "good_sub": "Yapay Zekâ Podyumu",
+     "good_items": [
+      "Tek Fotoğraf",
+      "Sınırsız Tarz",
+      "Hızlı Üretim"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunun için Higgsfield platformundaki kıyafet değiştirme aracını kullanıyoruz.",
+   "captions": [
+    "Bunun için *Higgsfield* platformundaki",
+    "*kıyafet* *değiştirme* aracını kullanıyoruz."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Higgsfield",
+     "tagline": "AI Outfit & Style Swap",
+     "button": "Kombini Değiştir",
+     "sticker_top": "YENİ ÖZELLİK",
+     "sticker_big": "TARZ",
+     "sticker_bottom": "MODA"
+    }
+   }
+  },
+  {
+   "say": "Modelin fotoğrafını yükleyip komut satırına fütüristik zırh yazıyoruz.",
+   "captions": [
+    "Modelin *fotoğrafını* yükleyip",
+    "komut satırına *fütüristik* *zırh* yazıyoruz."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Model fotoğrafı yüklendi",
+     "command": "/kıyafet fütüristik parlak zırh",
+     "tag": "Higgsfield",
+     "wait": "Kumaş ve doku işleniyor...",
+     "done": "Tasarım hazır",
+     "result": "Zırh Modeli"
+    }
+   }
+  },
+  {
+   "say": "Sistem kumaş dalgalanmalarını ekleyerek dinamik bir yürüyüş üretiyor.",
+   "captions": [
+    "Sistem *kumaş* *dalgalanmalarını* ekleyerek",
+    "*dinamik* bir yürüyüş üretiyor."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Üretim Adımları",
+     "screen_title": "Hareket Motoru",
+     "steps": [
+      "Fotoğrafı Yükle",
+      "Kıyafet Metnini Yaz",
+      "Podyum Yürüyüşünü Seç"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Aynı karakteri tek tıkla lüks bir gece elbisesine de bürüyebilirsiniz.",
+   "captions": [
+    "Aynı karakteri *tek* *tıkla*",
+    "lüks bir *gece* *elbisesine* bürüyebilirsiniz."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Fütüristik Zırh",
+      "Lüks Gece Elbisesi",
+      "Sokak Modası"
+     ],
+     "preview_title": "Tarz Dönüşümleri"
+    }
+   }
+  },
+  {
+   "say": "Tek görselden profesyonel moda çekimi üretmek işte bu kadar pratik.",
+   "captions": [
+    "Tek görselden *profesyonel* *moda* çekimi",
+    "üretmek işte *bu* *kadar* pratik."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "YAPAY ZEKÂ VİDEOSU",
+     "highlight": "Kusursuz Podyum Akışı"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 37.64,
+ "topic": "Higgsfield'ın \"AI Outfit & Style Swap\" (Kıyafet ve Tarz Değiştirme) özelliğiyle bir modelin veya karakterin sabit fotoğrafındaki kıyafetlerini metin komutuyla fütüristik zırh, lüks gece elbisesi ya da sokak modasına dönüştürüp kumaş dalgalanmalarıyla birlikte dinamik bir podyum yürüyüş videosu üretmek."
+}

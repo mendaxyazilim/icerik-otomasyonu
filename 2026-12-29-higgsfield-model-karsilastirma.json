@@ -1,0 +1,193 @@
+{
+ "id": "2026-12-29-higgsfield-model-karsilastirma",
+ "title": "higgsfield-model-karsilastirma",
+ "youtube_title": "Yapay Zekâ ile Video Üretirken Bu Hatayı Yapmayı Bırakın! 🎬",
+ "instagram_text": "Yapay zekâ video üretiminde tek bir modele bağlı kalarak saatlerinizi harcamayın.\n\nHiggsfield platformunun model karşılaştırma özelliğiyle aynı komutu aynı anda farklı video motorlarına gönderip kıyaslayabilirsiniz: https://higgsfield.ai?fpr=egemen-b32749\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #higgsfield #otomasyon",
+ "youtube_text": "Yapay zekâ video üretiminde tek bir modele bağlı kalarak saatlerinizi harcamayın.\n\nHiggsfield platformunun model karşılaştırma özelliğiyle aynı komutu aynı anda farklı video motorlarına gönderip kıyaslayabilirsiniz: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #higgsfield #otomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim karşılaştırma özelliğiyle en iyi sahneyi hızlıca seçebilirsin:\n\n1. Metin komutunu veya görselini hazırla\n2. Higgsfield üzerinde çoklu model kıyaslamayı seç\n3. Sonuçları yan yana inceleyip en iyisini indir\n\nPlatform linki: https://higgsfield.ai?fpr=egemen-b32749",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim karşılaştırma özelliğiyle en iyi sahneyi hızlıca seçebilirsin:\n\n1. Metin komutunu veya görselini hazırla\n2. Higgsfield üzerinde çoklu model kıyaslamayı seç\n3. Sonuçları yan yana inceleyip en iyisini indir\n\nPlatform linki: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Yapay zekayla video üretirken sürekli farklı siteler arasında sekmeler açıyorsan dur.",
+   "captions": [
+    "Video üretirken *farklı* *sekmeler*",
+    "arasında *kayboluyorsan* *dur!*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SEKMELERDE",
+      "KAYBOLMA"
+     ],
+     "highlight": "KAYBOLMA",
+     "stamp": "HATA"
+    }
+   }
+  },
+  {
+   "say": "Yapılan ilk hata aynı komutu her araca tek tek kopyalayıp yapıştırmak.",
+   "captions": [
+    "İlk hata: *Aynı* *komutu*",
+    "her yere *tek* *tek* yapıştırmak."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Tek tek prompt kopyalamak",
+      "Sekmeler arası kaybolmak",
+      "Aynı anda beklemek"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci hata ise yalnızca tek bir video modelinin sonucuna mecbur kalmak.",
+   "captions": [
+    "İkinci hata: Yalnızca *tek* *modele*",
+    "*mecbur* kalıp vakit harcamak."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "ZAMAN KAYBI",
+     "items": [
+      {
+       "title": "Tek Model Bağımlılığı",
+       "sub": "Kötü sonuç riski",
+       "icon": "lock"
+      },
+      {
+       "title": "Kredi İsrafı",
+       "sub": "Yanlış denemeler",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Doğru yöntem tüm modelleri tek bir panelde toplamak.",
+   "captions": [
+    "Doğru yöntem: *Tüm* *modelleri*",
+    "tek bir *panelde* toplamak."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "5 ayrı sitede bekle",
+     "good": "YENİ YÖNTEM",
+     "good_sub": "Tek panelde kıyasla",
+     "good_items": [
+      "Kling",
+      "Veo",
+      "Seedance",
+      "Yan yana"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Higgsfield içindeki model karşılaştırma özelliği tam olarak bunu yapıyor.",
+   "captions": [
+    "*Higgsfield* model *karşılaştırma*",
+    "özelliği tam olarak *bunu* yapıyor."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Higgsfield",
+     "tagline": "Çoklu Model Video Üretimi",
+     "button": "Kıyasla",
+     "sticker_top": "HEPSİ BİR ARADA",
+     "sticker_big": "YENİ",
+     "sticker_bottom": "Hızlı Seçim"
+    }
+   }
+  },
+  {
+   "say": "Tek bir metin komutu giriyorsun veya bir fotoğraf yüklüyorsun.",
+   "captions": [
+    "Tek bir *metin* *komutu* gir",
+    "veya bir *fotoğraf* yükle."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Sinematik gece sahnesi",
+     "command": "/kıyasla",
+     "tag": "Higgsfield",
+     "wait": "Modeller çalışıyor...",
+     "done": "Videolar hazır",
+     "result": "3 Farklı Çıktı"
+    }
+   }
+  },
+  {
+   "say": "Sistem isteğini Kling, Veo ve Seedance gibi farklı motorlara aynı anda gönderiyor.",
+   "captions": [
+    "İsteğin *Kling*, *Veo* ve *Seedance*",
+    "motorlarına *aynı* *anda* gidiyor."
+   ],
+   "scene": {
+    "type": "offer",
+    "params": {
+     "kicker": "ÇOKLU MOTOR",
+     "line1": "Aynı Prompt",
+     "line2": "Farklı Motorlar",
+     "sub": "Kling, Veo, Seedance",
+     "chips": [
+      "Kling",
+      "Veo",
+      "Seedance"
+     ],
+     "button": "Yan Yana Gör",
+     "icon": "spark"
+    }
+   }
+  },
+  {
+   "say": "Çıkan videoları yan yana izleyip sahnen için en kusursuz olanı hemen seçiyorsun.",
+   "captions": [
+    "Çıkan sonuçları *yan* *yana* izle,",
+    "en *kusursuz* olanı anında *seç*."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Seçim Süreci",
+     "screen_title": "Sonuç Ekranı",
+     "steps": [
+      "Promptu yaz",
+      "Motorları eşleştir",
+      "Yan yana kıyasla",
+      "En iyisini indir"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 39.46,
+ "topic": "Higgsfield'ın \"Model Comparison\" (Çoklu Model Kıyaslama) özelliğiyle aynı metin komutunu veya görseli Kling, Veo ve Seedance gibi farklı yapay zekâ video motorlarına tek tıkla aynı anda gönderip sonuçları yan yana karşılaştırarak projen için en kusursuz sinematik sahneyi saniyeler içinde seçmek."
+}

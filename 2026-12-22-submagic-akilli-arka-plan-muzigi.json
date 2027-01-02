@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-22-submagic-akilli-arka-plan-muzigi",
+ "title": "submagic-akilli-arka-plan-muzigi",
+ "youtube_title": "Videolara Doğru Arka Plan Müziği Ekleyen Yapay Zekâ 🎵",
+ "instagram_text": "Yapay zekâ ile videonun temposuna uygun telifsiz arka plan müziği ekleme rehberi.\n\nVideolarda elle müzik aramak ve ses seviyesini konuşmaya göre ayarlamak saatler alabiliyor. https://submagic.co/?via=egemen-161849 konuşmanın ritmini ve duygusunu analiz ederek en doğru parçayı otomatik seçiyor.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #içeriküretimi #submagic",
+ "youtube_text": "Yapay zekâ ile videonun temposuna uygun telifsiz arka plan müziği ekleme rehberi.\n\nVideolarda elle müzik aramak ve ses seviyesini konuşmaya göre ayarlamak saatler alabiliyor. https://submagic.co/?via=egemen-161849 konuşmanın ritmini ve duygusunu analiz ederek en doğru parçayı otomatik seçiyor.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoedit #içeriküretimi #submagic #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videolarına akıllı arka plan müziği eklemek için adımlar:\n1. Videonu https://submagic.co/?via=egemen-161849 içine yükle.\n2. Akıllı arka plan müziği özelliğini seçerek konuşma analizi yaptır.\n3. Otomatik dengelenen telifsiz müziği tek tıkla videona ekle.",
+ "first_comment": "Selam! 👋 Videolarına akıllı arka plan müziği eklemek için adımlar:\n1. Videonu https://submagic.co/?via=egemen-161849 içine yükle.\n2. Akıllı arka plan müziği özelliğini seçerek konuşma analizi yaptır.\n3. Otomatik dengelenen telifsiz müziği tek tıkla videona ekle.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Doğru arka plan müziği bulmak için saatler harcıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Doğru* arka plan *müziği*",
+    "bulmakla *zaman* *kaybetme*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "MÜZİK ARAMAKLA",
+      "VAKİT KAYBETME"
+     ],
+     "highlight": "KAYBETME",
+     "stamp": "ÇÖZÜM"
+    }
+   }
+  },
+  {
+   "say": "Submagic'in akıllı müzik özelliği bu süreci üç adımda tamamen çözüyor.",
+   "captions": [
+    "Submagic bu süreci",
+    "*üç* *adımda* *çözüyor*"
+   ],
+   "scene": {
+    "type": "stat",
+    "params": {
+     "value": 3,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "label": "temel işlem adımı",
+     "badges": [
+      "Otomatik",
+      "Hızlı"
+     ],
+     "icon": "bolt"
+    }
+   }
+  },
+  {
+   "say": "Birinci madde, konuşmanın temposunu ve duygusunu yapay zekâyla analiz ediyor.",
+   "captions": [
+    "*Birinci* *madde*",
+    "konuşmanın *temposunu* *analiz* *eder*"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Adım 1",
+     "items": [
+      {
+       "title": "Duygu Analizi",
+       "sub": "Tonu algılar",
+       "icon": "mic"
+      },
+      {
+       "title": "Tempo Tespiti",
+       "sub": "Hızı belirler",
+       "icon": "spark"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci madde, videonun atmosferine en uygun telifsiz parçayı kütüphaneden seçiyor.",
+   "captions": [
+    "*İkinci* *madde*",
+    "uygun *telifsiz* *parçayı* *seçer*"
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Katalog taraması",
+      "Telif kontrolü",
+      "Ruh haline uygun eşleşme"
+     ],
+     "preview_title": "Müzik Seçimi"
+    }
+   }
+  },
+  {
+   "say": "Eski usul müzik arama derdi böylece tamamen ortadan kalkıyor.",
+   "captions": [
+    "Eski usul *müzik* *arama*",
+    "*tamamen* *ortadan* *kalkıyor*"
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Saatlerce telifsiz müzik aramak",
+      "Elle ses kısma ayarı yapmak"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü madde, ses seviyesini konuşmanı bastırmayacak şekilde otomatik dengeliyor.",
+   "captions": [
+    "*Üçüncü* *madde*",
+    "ses seviyesini *otomatik* *dengeler*"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Adım 3 · Dengeleme",
+     "screen_title": "Ses Miksajı",
+     "steps": [
+      "Ses seviyesi analizi",
+      "Konuşma önceliği",
+      "Otomatik kısılma"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Elle ayar yapmadan tertemiz ve dengeli bir video sesi elde ediyorsun.",
+   "captions": [
+    "Elle ayar yapmadan",
+    "*tertemiz* *ve* *dengeli* *ses*"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ELLE AYAR",
+     "strike": "Kısık veya boğuk ses",
+     "good": "SUBMAGIC",
+     "good_sub": "Otomatik denge",
+     "good_items": [
+      "Dengeli ses",
+      "Net konuşma",
+      "Hızlı kurgu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Submagic"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 37.7,
+ "topic": "Submagic'in \"AI Background Music\" (Akıllı Arka Plan Müziği) özelliğiyle konuşmanın duygusunu ve temposunu analiz ettirip videonun ruhuna en uygun telifsiz arka plan müziğini ses seviyesi konuşmayı bastırmayacak şekilde otomatik olarak videoya eklemek."
+}

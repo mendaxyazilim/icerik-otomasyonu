@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-22-elevenlabs-voice-changer-oyunculuk",
+ "title": "elevenlabs-voice-changer-oyunculuk",
+ "youtube_title": "Yapay Zekâ Sesine Gerçekçi Oyunculuk Katma Taktiği 🎙️",
+ "instagram_text": "ElevenLabs Voice Changer ile kendi konuşmanızdaki fısıltı ve nefes gibi oyunculuk nüanslarını yapay zekâ sesine aktarın.\n\nDüz metin girdisiyle yapılan seslendirmeler genellikle duygu ve vurgu açısından tekdüze kalır. Kendi ses kaydınızı yükleyerek istediğiniz karaktere sinematik bir ton kazandırabilirsiniz.\n\nAraç bağlantısı: https://try.elevenlabs.io/ltkcv8jbeob1\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #seslendirme #içeriküretimi #dublaj",
+ "youtube_text": "ElevenLabs Voice Changer ile kendi konuşmanızdaki fısıltı ve nefes gibi oyunculuk nüanslarını yapay zekâ sesine aktarın.\n\nDüz metin girdisiyle yapılan seslendirmeler genellikle duygu ve vurgu açısından tekdüze kalır. Kendi ses kaydınızı yükleyerek istediğiniz karaktere sinematik bir ton kazandırabilirsiniz.\n\nAraç bağlantısı: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #seslendirme #içeriküretimi #dublaj #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. Kendi repliğini duygu, nefes ve fısıltılarla mikrofona kaydet.\n2. ElevenLabs Voice Changer paneline yükle ve hedef sesi seç.\n3. Duygusu korunmuş sinematik çıktıyı indir.\n\nAraca buradan ulaşabilirsin: https://try.elevenlabs.io/ltkcv8jbeob1",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. Kendi repliğini duygu, nefes ve fısıltılarla mikrofona kaydet.\n2. ElevenLabs Voice Changer paneline yükle ve hedef sesi seç.\n3. Duygusu korunmuş sinematik çıktıyı indir.\n\nAraca buradan ulaşabilirsin: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Metinden ses üreten araçlarla sinematik replikler yazıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Metinden* *ses* *üreten* araçlarla",
+    "sinematik *replikler* *yazıyorsan*",
+    "*zaman* *kaybediyorsun*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "YAPAY ZEKA",
+      "DUBLAJ HATASI"
+     ],
+     "highlight": "DUBLAJ HATASI",
+     "stamp": "ESKİ YÖNTEM"
+    }
+   }
+  },
+  {
+   "say": "Çünkü yapay zekâya sadece yazı verdiğinde vurgular hep tekdüze kalıyor.",
+   "captions": [
+    "Çünkü yapay zekâya *sadece* *yazı*",
+    "verdiğinde *vurgular* *hep*",
+    "*tekdüze* kalıyor."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Robotik Düz Okuma",
+      "Kaybolan Duygular",
+      "Ruhsuz Replikler"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Fısıltılar, ani duraksamalar ve nefes sesleri o kutucuğa sığmıyor.",
+   "captions": [
+    "*Fısıltılar*, *ani* *duraksamalar*",
+    "ve *nefes* *sesleri*",
+    "o kutucuğa *sığmıyor*."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "DÜZ METİN",
+     "strike": "Sadece Prompt Yazmak",
+     "good": "VOICE CHANGER",
+     "good_sub": "Organik Dinamikler",
+     "good_items": [
+      "Nefes Payı",
+      "Doğal Fısıltı",
+      "Özgün Vurgu",
+      "Canlı Ritim"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Çözüm ElevenLabs içindeki Voice Changer özelliğini kullanmak.",
+   "captions": [
+    "*Çözüm* ElevenLabs *içindeki*",
+    "*Voice* *Changer* özelliğini",
+    "hemen *kullanmak*."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs",
+     "tagline": "Speech to Speech Motoru",
+     "button": "Dönüştür",
+     "sticker_top": "YENİ NESİL",
+     "sticker_big": "SES",
+     "sticker_bottom": "Aktarımı"
+    }
+   }
+  },
+  {
+   "say": "Metin yazmak yerine repliği istediğin oyunculukla mikrofona kendin oku.",
+   "captions": [
+    "*Metin* *yazmak* yerine repliği",
+    "*istediğin* *oyunculukla*",
+    "mikrofona *kendin* *oku*."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Öfkeli ve fısıltılı ses kaydı",
+     "command": "/voice-changer",
+     "tag": "ElevenLabs",
+     "wait": "Tonlama analiz ediliyor...",
+     "done": "Duygu korundu",
+     "result": "Ham Ses Hazır"
+    }
+   }
+  },
+  {
+   "say": "Sistem senin ses tonunu seçtiğin karaktere çevirirken tüm nüansları koruyor.",
+   "captions": [
+    "Sistem *ses* *tonunu* seçtiğin",
+    "karaktere *çevirirken*",
+    "*tüm* *nüansları* koruyor."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Dönüşüm Akışı",
+     "screen_title": "Oyunculuk Transferi",
+     "steps": [
+      "Kendi Sesini Kaydet",
+      "Hedef Karakteri Seç",
+      "Nüansları Otomatik Koru"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece nefesinden fısıltına kadar gerçek bir aktör performansı elde ediyorsun.",
+   "captions": [
+    "*Böylece* *nefesinden* fısıltına",
+    "kadar *gerçek* *bir*",
+    "*aktör* *performansı* al."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "SIRADAN YAPAY ZEKA SESLERİ",
+     "highlight": "CANLI OYUNCULUK PERFORMANSI"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 40.12,
+ "topic": "ElevenLabs'in \"Voice Changer\" özelliğiyle kendi ses tonunla okuduğun bir repliği dilediğin ünlü veya karakter sesine dönüştürürken aradaki nefes, fısıltı ve vurgu gibi gerçekçi oyunculuk nüanslarını kaybetmeden sinematik seslendirmeler üretmek."
+}

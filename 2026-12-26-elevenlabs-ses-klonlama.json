@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-26-elevenlabs-ses-klonlama",
+ "title": "elevenlabs-ses-klonlama",
+ "youtube_title": "Kendi Sesinizi Yapay Zekayla Klonlayın! 🎙️",
+ "instagram_text": "Yapay zekâ ile ses klonlama teknolojisi sayesinde artık saatlerce mikrofon başında kalmanıza gerek yok. ElevenLabs Instant Voice Cloning özelliğini kullanarak sadece bir dakikalık ses kaydıyla kendi yapay zekâ ses modelinizi oluşturabilirsiniz. Böylece metinlerinizi saniyeler içinde kendi sesinizle seslendirebilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #sesklonlama #otomasyon",
+ "youtube_text": "Yapay zekâ ile ses klonlama teknolojisi sayesinde artık saatlerce mikrofon başında kalmanıza gerek yok. ElevenLabs Instant Voice Cloning özelliğini kullanarak sadece bir dakikalık ses kaydıyla kendi yapay zekâ ses modelinizi oluşturabilirsiniz. Böylece metinlerinizi saniyeler içinde kendi sesinizle seslendirebilirsiniz.\n\n🔗 ElevenLabs: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #sesklonlama #otomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Kendi sesini yapay zekayla klonlamak için izlemen gereken adımlar:\n1. 1 dakikalık net bir ses kaydını yükle.\n2. Metnini yazıp sesini üret.\n\nİlgili araç linki: https://try.elevenlabs.io/ltkcv8jbeob1",
+ "first_comment": "Selam! 👋 Kendi sesini yapay zekayla klonlamak için izlemen gereken adımlar:\n1. 1 dakikalık net bir ses kaydını yükle.\n2. Metnini yazıp sesini üret.\n\nİlgili araç linki: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Çoğu kişi kendi sesini yapay zekaya klonlatmak için günlerce ses kaydı yapması gerektiğini sanıyor.",
+   "captions": [
+    "Çoğu kişi *sesini* *klonlatmak* için",
+    "günlerce *ses* *kaydı* gerektiğini sanıyor."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "ÇOĞU KİŞİ YANLIŞ BİLİYOR"
+     ],
+     "highlight": "YANLIŞ",
+     "stamp": "MİT"
+    }
+   }
+  },
+  {
+   "say": "Stüdyolara kapanmak ya da profesyonel mikrofona binlerce lira harcamak zorunda değilsiniz.",
+   "captions": [
+    "Stüdyolara *kapanmak*",
+    "ya da *pahalı* *ekipmanlar* şart değil."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Saatlerce stüdyo kaydı",
+      "Pahalı mikrofonlar"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İşin doğrusu, sadece bir dakikalık net bir ses kaydı yüklemek yeterli.",
+   "captions": [
+    "İşin doğrusu, *sadece* *bir* *dakikalık*",
+    "net bir *ses* *kaydı* yeterli."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "YANLIŞ YÖNTEM",
+     "strike": "Günlerce Kayıt Yapmak",
+     "good": "DOĞRU YÖNTEM",
+     "good_sub": "Hızlı Klonlama",
+     "good_items": [
+      "Bir dakikalık kayıt",
+      "Net ses dosyası",
+      "Anında üretim"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İlvenlabs platformuna girip anlık ses klonlama özelliğini seçin.",
+   "captions": [
+    "ElevenLabs *platformuna* girip",
+    "*anlık* *ses* *klonlamayı* seçin."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs",
+     "tagline": "Instant Voice Cloning",
+     "button": "Klonla",
+     "sticker_top": "ÖZELLİK",
+     "sticker_big": "SES",
+     "sticker_bottom": "Klonlama"
+    }
+   }
+  },
+  {
+   "say": "Telefonunuzla kaydettiğiniz temiz ses dosyasını sisteme sürükleyin.",
+   "captions": [
+    "Telefonla *kaydettiğiniz* *temiz* sesi",
+    "sisteme *kolayca* *yükleyin*."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Adım Adım Klonlama",
+     "screen_title": "Ses Yükleme",
+     "steps": [
+      "Sesini kaydet",
+      "Dosyayı sürükle",
+      "Modeli oluştur"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yazınızı metin kutusuna yapıştırın ve kendi sesinizden üretilen seslendirmeyi saniyeler içinde indirin.",
+   "captions": [
+    "Yazınızı *metin* *kutusuna* yapıştırın",
+    "ve *kendi* *sesinizi* indirin."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Metni kendi sesimle seslendir",
+     "command": "/voice-generate",
+     "tag": "ElevenLabs",
+     "wait": "Ses işleniyor...",
+     "done": "Hazır!",
+     "result": "Klonlanmış Ses Dosyası"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 33.55,
+ "topic": "ElevenLabs'in \"Instant Voice Cloning\" (Anlık Ses Klonlama) özelliğiyle sadece 1 dakikalık temiz bir ses kaydını sisteme yükleyerek kendi sesinin birebir yapay zekâ kopyasını çıkartıp metin yazarak saatlerce stüdyoya girmeden içeriklerini kendi sesinle seslendirmek."
+}

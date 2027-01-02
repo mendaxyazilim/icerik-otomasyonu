@@ -1,0 +1,158 @@
+{
+ "id": "2027-01-01-elevenlabs-ai-sound-effects",
+ "title": "elevenlabs-ai-sound-effects",
+ "youtube_title": "Metinden Sinematik Ses Efekti Üretme: ElevenLabs 🎬",
+ "instagram_text": "Yapay zekâ ile ses efekti üretmek artık saniyeler sürüyor. Video kurgularında aradığınız o özel sesi bulmak için telifsiz ses sitelerinde saatler harcamanıza gerek yok. ElevenLabs Sound Effects motoru sayesinde sahneyi metinle tarif edip anında yüksek kaliteli ses dosyası elde edebilirsiniz: https://try.elevenlabs.io/ltkcv8jbeob1\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #videokurgu #sesefekti",
+ "youtube_text": "Yapay zekâ ile ses efekti üretmek artık saniyeler sürüyor. Video kurgularında aradığınız o özel sesi bulmak için telifsiz ses sitelerinde saatler harcamanıza gerek yok. ElevenLabs Sound Effects motoru sayesinde sahneyi metinle tarif edip anında yüksek kaliteli ses dosyası elde edebilirsiniz: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #videokurgu #sesefekti #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. https://try.elevenlabs.io/ltkcv8jbeob1 paneline girip Sound Effects sekmesini açın.\n2. Sahneyi detaylı bir metinle tarif edin (örn: fırtınalı havada kırılan cam).\n3. Oluştur butonuna basıp sesi doğrudan projelerinizde kullanın.",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımlar:\n1. https://try.elevenlabs.io/ltkcv8jbeob1 paneline girip Sound Effects sekmesini açın.\n2. Sahneyi detaylı bir metinle tarif edin (örn: fırtınalı havada kırılan cam).\n3. Oluştur butonuna basıp sesi doğrudan projelerinizde kullanın.\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Doğru ses efektini ararken video kurgunuzda saatler mi kaybediyorsunuz?",
+   "captions": [
+    "Doğru *ses* efektini ararken",
+    "kurguda *saatler* mi kaybediyorsunuz?"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "SES EFEKTİ",
+      "ARAMAK BİTTİ"
+     ],
+     "highlight": "BİTTİ",
+     "stamp": "YENİ YÖNTEM"
+    }
+   }
+  },
+  {
+   "say": "Bir içerik üreticisi düşünün, projesi için tam olarak kafasındaki o sesi arıyor.",
+   "captions": [
+    "Bir *içerik* üreticisi düşünün,",
+    "kafasındaki o *sesi* arıyor."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "TELİFSİZ KÜTÜPHANELER",
+     "highlight": "ARANAN SES YOK"
+    }
+   }
+  },
+  {
+   "say": "Kütüphanelerde binlerce dosya dinliyor ama hiçbiri istediği sahneye uymuyor.",
+   "captions": [
+    "Binlerce dosya *dinliyor*,",
+    "ama hiçbiri sahneye *uymuyor*."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Saatlerce dinleme",
+      "Yetersiz seçenekler",
+      "Uymayan tonlar"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Tam bu noktada ElevenLabs yapay zekâ ses efektleri aracını açıyor.",
+   "captions": [
+    "Tam bu noktada *ElevenLabs*",
+    "ses efektleri aracını *açıyor*."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs",
+     "tagline": "AI Sound Effects",
+     "button": "Ses Üret",
+     "sticker_top": "YAPAY ZEKÂ",
+     "sticker_big": "SES",
+     "sticker_bottom": "ANINDA"
+    }
+   }
+  },
+  {
+   "say": "Aklındaki sahneyi sadece yazı olarak yazıyor: fırtınalı havada kırılan cam.",
+   "captions": [
+    "Aklındaki sahneyi *yazıyor*:",
+    "*fırtınalı* havada kırılan cam."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Fırtınalı havada kırılan vitrin camı",
+     "command": "/sound-effect",
+     "tag": "ElevenLabs",
+     "wait": "Frekanslar işleniyor...",
+     "done": "Ses dosyası hazır!",
+     "result": "Sinematik Ses"
+    }
+   }
+  },
+  {
+   "say": "Saniyeler içinde sıfırdan üretilen sinematik ses dosyasını kurgusuna ekliyor.",
+   "captions": [
+    "Saniyeler içinde *üretilen* sesi",
+    "doğrudan *kurgusuna* ekliyor."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Metin İstemi",
+     "right": "Video Kurgusu",
+     "chips": [
+      "Hızlı",
+      "Özgün",
+      "Sinematik"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Artık hazır stok sitelerinde kaybolmadan özgün sesler tasarlamak çok kolay.",
+   "captions": [
+    "Artık *stok* sitelerinde kaybolmadan",
+    "*özgün* sesler üretmek çok kolay."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Saatlerce telifsiz ses ara",
+     "good": "ELEVENLABS",
+     "good_sub": "Hayal et ve üret",
+     "good_items": [
+      "Hızlı Üretim",
+      "Sonsuz Seçenek",
+      "Tam İsabet",
+      "Özgün Sesler"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 35.79,
+ "topic": "ElevenLabs'in \"AI Sound Effects\" (Yapay Zekâ Ses Efektleri) özelliğiyle aklındaki sahneyi sadece metin olarak yazıp \"fırtınalı havada kırılan cam\" veya \"fütüristik uzay gemisi motoru\" gibi karmaşık ve sinematik ses efektlerini kütüphanelerde saatlerce aramadan saniyeler içinde sıfırdan üretmek."
+}

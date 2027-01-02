@@ -1,0 +1,190 @@
+{
+ "id": "2026-12-31-higgsfield-kamera-kontrolleri",
+ "title": "higgsfield-kamera-kontrolleri",
+ "youtube_title": "Durağan Fotoğrafları Sinematik Reklama Dönüştüren 3 Kamera Hareketi 🎥",
+ "instagram_text": "Higgsfield kamera kontrolleri ile durağan fotoğraflardan profesyonel video reklamlar oluşturun.\n\nTek bir ürün veya manzara görselini drone ve vinç çekimi kalitesine taşımak için kamera hareketlerini doğru ayarlamak yeterli. Kling ve benzeri sinematik modelleri tek çatı altında sunan https://higgsfield.ai?fpr=egemen-b32749 üzerinde görsellerinizi kolayca hareketlendirebilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #reklam #içeriküretimi",
+ "youtube_text": "Higgsfield kamera kontrolleri ile durağan fotoğraflardan profesyonel video reklamlar oluşturun.\n\nTek bir ürün veya manzara görselini drone ve vinç çekimi kalitesine taşımak için kamera hareketlerini doğru ayarlamak yeterli. Kling ve benzeri sinematik modelleri tek çatı altında sunan https://higgsfield.ai?fpr=egemen-b32749 üzerinde görsellerinizi kolayca hareketlendirebilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videoüretimi #reklam #içeriküretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Fotoğraflarınızı sinematik videolara dönüştürmek için kullandığımız araç:\n\n1. Görselinizi yükleyin\n2. Kamera hareketini (pan, orbit veya zoom) seçin\n3. Videoyu oluşturun: https://higgsfield.ai?fpr=egemen-b32749",
+ "first_comment": "Selam! 👋 Fotoğraflarınızı sinematik videolara dönüştürmek için kullandığımız araç:\n\n1. Görselinizi yükleyin\n2. Kamera hareketini (pan, orbit veya zoom) seçin\n3. Videoyu oluşturun: https://higgsfield.ai?fpr=egemen-b32749\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Durağan fotoğraflarla video reklam yapmaya çalışıyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Durağan* *fotoğraflarla*",
+    "video reklam yapmaya *çalışıyorsan*",
+    "*zaman* *kaybediyorsun*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "DURAĞAN GÖRSELLE",
+      "VİDEO YAPMA"
+     ],
+     "highlight": "VİDEO YAPMA",
+     "stamp": "ZAMAN KAYBI"
+    }
+   }
+  },
+  {
+   "say": "Higgsfield ile tek görseli profesyonel reklama çeviren üç kamera açısı var.",
+   "captions": [
+    "*Higgsfield* ile tek görseli",
+    "profesyonel reklama çeviren",
+    "*üç* *kamera* *açısı* var"
+   ],
+   "scene": {
+    "type": "stat",
+    "params": {
+     "value": 3,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " HAREKET",
+     "label": "Sinematik Kamera Kontrolü",
+     "badges": [
+      "Pan",
+      "Zoom",
+      "Orbit"
+     ],
+     "icon": "play"
+    }
+   }
+  },
+  {
+   "say": "Birinci hareket, ürünü merkezde tutup etrafında dönen üç yüz altmış derece orbit.",
+   "captions": [
+    "*Birinci* *hareket*, ürünü merkezde tutup",
+    "etrafında dönen *360* *derece* *orbit*"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "1. Orbit Hareketi",
+     "items": [
+      {
+       "title": "360 Derece Çekim",
+       "sub": "Ürün sabit kalır",
+       "icon": "bolt"
+      },
+      {
+       "title": "Vinç Hissi",
+       "sub": "Dinamik stüdyo açısı",
+       "icon": "star"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bu açı durağan bir ayakkabı veya parfüm karesini anında stüdyo çekimine çevirir.",
+   "captions": [
+    "Bu açı *durağan* *ürünü*",
+    "anında *stüdyo* *çekimine* çevirir"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "KLASİK",
+     "strike": "Düz Ürün Fotoğrafı",
+     "good": "ORBIT HAREKETİ",
+     "good_sub": "Sinematik Reklam",
+     "good_items": [
+      "3D Derinlik",
+      "Stüdyo Işığı",
+      "Hareketli Odak"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci hareket, manzarayı yavaşça tarayan sinematik pan ve tilt geçişi.",
+   "captions": [
+    "*İkinci* *hareket*, manzarayı tarayan",
+    "*sinematik* *pan* ve tilt geçişi"
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Geniş açı pan kontrolü",
+      "Aşağıdan yukarıya tilt",
+      "Doğal drone süzülmesi"
+     ],
+     "preview_title": "2. Pan ve Tilt Açısı"
+    }
+   }
+  },
+  {
+   "say": "Geniş mekan veya mimari görsellerde pahalı drone çekimi etkisi verir.",
+   "captions": [
+    "Mimari görsellerde",
+    "*pahalı* *drone* *etkisi* verir"
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "ÇEKİM BÜTÇESİ YERİNE",
+     "highlight": "Yapay Zekâ Drone Hareketi"
+    }
+   }
+  },
+  {
+   "say": "Üçüncü hareket, detaylara yumuşakça odaklanan kontrollü kamera yaklaşması.",
+   "captions": [
+    "*Üçüncü* *hareket*, detaylara odaklanan",
+    "*kontrollü* *yaklaşma* açısı"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "3. Crash Zoom & Push",
+     "screen_title": "Odak Kontrolü",
+     "steps": [
+      "Görseli yükle",
+      "Kamera yönünü seç",
+      "Hızı belirle"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece piksel bozulması olmadan doğrudan ürünün dokusuna dikkat çekersin.",
+   "captions": [
+    "*Piksel* *bozulması* olmadan",
+    "ürünün *dokusuna* *odaklan*"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Higgsfield AI",
+     "tagline": "Camera Motion Controls",
+     "button": "Render Al",
+     "sticker_top": "NETLİK",
+     "sticker_big": "SİNEMATİK",
+     "sticker_bottom": "Sıfır Ekipman"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 46.59,
+ "topic": "Higgsfield'ın \"Camera Controls\" (Kamera Hareket Kontrolü) özelliğiyle durağan bir ürün veya manzara fotoğrafına pan, tilt, zoom ya da 360 derece orbit kamera açıları atayarak saniyeler içinde profesyonel drone ve vinç çekimi hissi veren dinamik reklam videoları üretmek."
+}

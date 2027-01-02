@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-25-opusclip-split-screen",
+ "title": "opusclip_split_screen",
+ "youtube_title": "Yatay Podcast'leri Tek Tıkla Dikey Reels Yapın 🎙️",
+ "instagram_text": "Yatay podcast videolarını tek tıkla alt alta bölünmüş ekranlı dikey videolara dönüştürün. İki kişinin konuştuğu uzun videoları dikey formata uyarlarken konuşmacıyı tek başına göstermek dinleyenin mimiklerini kaybettirir. OpusClip'in bölünmüş ekran özelliği sayesinde iki yüzü aynı anda algılayıp dinamik dikey klipler üretebilirsiniz. Aracı incelemek için: https://opus.pro/?via=egemen\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videootomasyonu #opusclip #reelsipucu",
+ "youtube_text": "Yatay podcast videolarını tek tıkla alt alta bölünmüş ekranlı dikey videolara dönüştürün. İki kişinin konuştuğu uzun videoları dikey formata uyarlarken konuşmacıyı tek başına göstermek dinleyenin mimiklerini kaybettirir. OpusClip'in bölünmüş ekran özelliği sayesinde iki yüzü aynı anda algılayıp dinamik dikey klipler üretebilirsiniz. Aracı incelemek için: https://opus.pro/?via=egemen\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #videootomasyonu #opusclip #reelsipucu #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Podcast ve röportaj videolarını dikey formata çevirirken bölünmüş ekran kullanmanın adımları:\n\n1. OpusClip paneline yatay video linkini yapıştır.\n2. Yerleşim ayarlarından 'Split Screen' seçeneğini işaretle.\n3. Konuşan ve dinleyen yüzlerin alt alta dinamik hizalanmasını bekle.\n\nAracı denemek için bağlantı: https://opus.pro/?via=egemen",
+ "first_comment": "Selam! 👋 Podcast ve röportaj videolarını dikey formata çevirirken bölünmüş ekran kullanmanın adımları:\n\n1. OpusClip paneline yatay video linkini yapıştır.\n2. Yerleşim ayarlarından 'Split Screen' seçeneğini işaretle.\n3. Konuşan ve dinleyen yüzlerin alt alta dinamik hizalanmasını bekle.\n\nAracı denemek için bağlantı: https://opus.pro/?via=egemen\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Çoğu kişi yatay podcast videosunu dikeye çevirirken tek bir yüzü kadraja alıyor.",
+   "captions": [
+    "Çoğu kişi *podcast* videosunu dikeye çevirirken",
+    "tek bir *yüzü* kadraja alıyor."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "TEK YÜZ",
+      "KADRAJI"
+     ],
+     "highlight": "TEK YÜZ",
+     "stamp": "YANLIŞ YÖNTEM"
+    }
+   }
+  },
+  {
+   "say": "Oysa dinleyenin verdiği tepkiler kaybolunca videonun tüm doğallığı ve enerjisi dağılıyor.",
+   "captions": [
+    "Oysa *dinleyenin* verdiği *tepkiler* kaybolunca",
+    "videonun *tüm* *enerjisi* dağılıyor."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Kayıp Tepkiler",
+      "Sönük Sohbet",
+      "Kırpılmış Ekran"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunun yerine iki kişiyi de aynı anda alt alta göstermek çok daha etkili.",
+   "captions": [
+    "Bunun yerine iki kişiyi de",
+    "aynı anda *alt* *alta* göstermek çok daha etkili."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "KLASİK KIRPMA",
+     "strike": "Sadece Konuşmacı",
+     "good": "BÖLÜNMÜŞ EKRAN",
+     "good_sub": "Tepkiler görünür",
+     "good_items": [
+      "Konuşmacı",
+      "Dinleyici",
+      "Doğal Akış"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu saatlerce montajla uğraşmadan OpusClip ile saniyeler içinde yapabilirsiniz.",
+   "captions": [
+    "Bunu saatlerce uğraşmadan",
+    "*OpusClip* ile saniyeler içinde yapabilirsiniz."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "OpusClip",
+     "tagline": "Yapay Zekâ ile Kurgu",
+     "button": "Klibi Üret",
+     "sticker_top": "Otomatik",
+     "sticker_big": "SPLIT",
+     "sticker_bottom": "Yerleşim Modu"
+    }
+   }
+  },
+  {
+   "say": "İlk olarak yatay video bağlantınızı panele yapıştırıp yerleşim tercihlerine girin.",
+   "captions": [
+    "İlk olarak *yatay* *video* bağlantınızı ekleyin",
+    "ve *yerleşim* ayarlarına girin."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Podcast videosunu aktar",
+     "command": "/layout split_screen",
+     "tag": "OpusClip",
+     "wait": "Yüzler tespit ediliyor",
+     "done": "Hazır",
+     "result": "Bölünmüş Ekran"
+    }
+   }
+  },
+  {
+   "say": "Buradan bölünmüş ekran yani split screen seçeneğini aktif edin.",
+   "captions": [
+    "Buradan *bölünmüş* *ekran* seçeneğini aktif edin."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Ayar Adımları",
+     "screen_title": "Video Tasarımı",
+     "steps": [
+      "Video linkini gir",
+      "Split Screen seç",
+      "Otomatik hizala"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yapay zekâ konuşmacıyla birlikte dinleyicinin yüzünü de takip edip videoyu alt alta eşit şekilde yerleştirir.",
+   "captions": [
+    "Yapay zekâ *iki* *yüzü* de takip edip",
+    "videoyu *alt* *alta* eşit şekilde yerleştirir."
+   ],
+   "scene": {
+    "type": "connector",
+    "params": {
+     "left": "Konuşmacı",
+     "right": "Dinleyici",
+     "chips": [
+      "Yüz Takibi",
+      "Dinamik Odak",
+      "Dikey Kadraj"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece karşıdaki kişinin gülümsemesi veya şaşırması da videonun içinde kalır.",
+   "captions": [
+    "Böylece karşıdaki kişinin *mimikleri*",
+    "videonun *içinde* *kalır*."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "PODCAST KADRAJI",
+     "highlight": "Canlı Tepkiler"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 42.02,
+ "topic": "OpusClip'in \"Split Screen\" (Bölünmüş Ekran) özelliğiyle iki kişinin konuştuğu yatay bir podcast videosunu hem konuşanı hem de dinleyenin tepkilerini aynı anda alt alta gösteren dinamik bir dikey Shorts videosuna tek tıkla dönüştürmek."
+}

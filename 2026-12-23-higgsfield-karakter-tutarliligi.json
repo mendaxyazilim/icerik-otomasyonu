@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-23-higgsfield-karakter-tutarliligi",
+ "title": "Higgsfield Karakter Tutarliligi",
+ "youtube_title": "Yapay Zekâ ile Aynı Karakteri Her Sahnede Oynatın! 🎬",
+ "instagram_text": "Yapay zekâ video üretiminde karakter tutarlılığı sağlama rehberi. Higgsfield platformu sayesinde oluşturduğunuz bir karakterin yüzünü ve tarzını bozmadan dilediğiniz sahnede oynatabilirsiniz.\n\nFarklı planlar, kıyafetler ve mekanlar arasında geçiş yaparken karakterin kimliği tamamen korunur. https://higgsfield.ai?fpr=egemen-b32749 ile kendi sinematik sahnelerinizi dakikalar içinde kurgulayabilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #higgsfield #aivideo #sinema #animasyon",
+ "youtube_text": "Yapay zekâ video üretiminde karakter tutarlılığı sağlama rehberi. Higgsfield platformu sayesinde oluşturduğunuz bir karakterin yüzünü ve tarzını bozmadan dilediğiniz sahnede oynatabilirsiniz.\n\nFarklı planlar, kıyafetler ve mekanlar arasında geçiş yaparken karakterin kimliği tamamen korunur. https://higgsfield.ai?fpr=egemen-b32749 ile kendi sinematik sahnelerinizi dakikalar içinde kurgulayabilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #higgsfield #aivideo #sinema #animasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim karakter tutarlılığı adımları:\n\n1. https://higgsfield.ai?fpr=egemen-b32749 üzerinde ana karakter görselini oluştur veya yükle.\n2. Karakter sabitleme özelliğini seçerek yeni sahne promptunu yaz.\n3. Farklı mekan ve açılarda aynı yüzle sinematik videolarını üret!",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim karakter tutarlılığı adımları:\n\n1. https://higgsfield.ai?fpr=egemen-b32749 üzerinde ana karakter görselini oluştur veya yükle.\n2. Karakter sabitleme özelliğini seçerek yeni sahne promptunu yaz.\n3. Farklı mekan ve açılarda aynı yüzle sinematik videolarını üret!\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Yapay zekayla video üretirken karakterin yüzünü her sahnede değiştirmekten yoruldun mu?",
+   "captions": [
+    "*Yapay* *zekayla* video üretirken",
+    "karakterin *yüzünü* her sahnede",
+    "*değiştirmekten* yoruldun mu?"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "AYNI KARAKTERİ",
+      "KORUYAMIYOR MUSUN?"
+     ],
+     "highlight": "KORUYAMIYOR"
+    }
+   }
+  },
+  {
+   "say": "Eski yöntemde her yeni sahnede bambaşka bir insan ortaya çıkıyordu.",
+   "captions": [
+    "Eski yöntemde *her* *sahnede*",
+    "bambaşka bir *insan*",
+    "ortaya *çıkıyordu*."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Farklı Yüzler",
+      "Bozulan Saçlar",
+      "Uyumsuz Tipler"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yüzlerce deneme yapıp saatlerce doğru görseli yakalamaya çalışıyordun.",
+   "captions": [
+    "*Yüzlerce* deneme yapıp",
+    "saatlerce *doğru* *görseli*",
+    "yakalamaya *çalışıyordun*."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Sürekli Değişen Yüzler",
+     "good": "YENİ NESİL",
+     "good_sub": "Tam Tutarlılık",
+     "good_items": [
+      "Aynı Yüz",
+      "Aynı Tarz",
+      "Farklı Açı",
+      "Farklı Mekan"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Artık Higgsfield platformunun karakter tutarlılığı özelliği bu sorunu çözüyor.",
+   "captions": [
+    "Artık *Higgsfield* platformunun",
+    "*karakter* *tutarlılığı* özelliği",
+    "bu sorunu *çözüyor*."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "Higgsfield",
+     "tagline": "Sinematik AI Video",
+     "button": "Karakter Sabitle",
+     "sticker_top": "YENİ",
+     "sticker_big": "SİNEMA",
+     "sticker_bottom": "Tutarlı Yüz"
+    }
+   }
+  },
+  {
+   "say": "Tek bir referans görselle karakterinin yüzünü ve saçını sisteme kilitliyorsun.",
+   "captions": [
+    "*Tek* bir referans görselle",
+    "karakterinin *yüzünü* ve saçını",
+    "sisteme *kilitliyorsun*."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Karakteri farklı mekanda koştur",
+     "command": "/consistent-character",
+     "tag": "Higgsfield",
+     "wait": "Karakter kilitleniyor...",
+     "done": "Yüz korundu",
+     "result": "Sinematik Sahne"
+    }
+   }
+  },
+  {
+   "say": "İster uzay kostümü giydir ister yağmur altında koştur karakter hiç bozulmuyor.",
+   "captions": [
+    "İster *uzay* *kostümü* giydir",
+    "ister yağmurda *koştur*",
+    "karakter *hiç* *bozulmuyor*."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Üretim Adımları",
+     "screen_title": "Sahne Kurgusu",
+     "steps": [
+      "Referans Yüzü Seç",
+      "Mekanı Belirle",
+      "Hareketi Yaz",
+      "Videoyu Oluştur"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Farklı kamera açılarıyla saniyeler içinde bütün bir dizi sahnesi oluşturabiliyorsun.",
+   "captions": [
+    "*Farklı* kamera açılarıyla",
+    "saniyeler içinde *bütün*",
+    "bir *dizi* *sahnesi* kur."
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Sahne Çeşitliliği",
+     "items": [
+      {
+       "title": "Geniş Açı",
+       "sub": "Aynı Karakter",
+       "icon": "play"
+      },
+      {
+       "title": "Yakın Plan",
+       "sub": "Kusursuz Detay",
+       "icon": "spark"
+      },
+      {
+       "title": "Dinamik Takip",
+       "sub": "Tam Uyum",
+       "icon": "bolt"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "Higgsfield"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 39.38,
+ "topic": "Higgsfield'ın \"Character Consistency\" (Karakter Tutarlılığı) özelliğiyle tasarladığın yapay zekâ karakterinin yüzünü, saçını ve tarzını hiç bozmadan farklı mekanlarda, kostümlerde ve açılarda koşturarak saniyeler içinde sinematik bir dizi sahnesi üretmek."
+}

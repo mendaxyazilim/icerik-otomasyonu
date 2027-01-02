@@ -1,0 +1,190 @@
+{
+ "id": "2026-12-27-opusclip-cok-dilli-altyazi",
+ "title": "OpusClip Cok Dilli Altyazi",
+ "youtube_title": "Türkçe Videolarla Dünyaya Açılmanın 3 Yolu! 🌍",
+ "instagram_text": "Yapay zekâ ile Türkçe videolarınızı yabancı dilde altyazılarla küresel kitleye ulaştırın. Uzun podcast veya YouTube içeriklerinizi tek bir tıkla bölebilir ve farklı dillere çevrilmiş altyazılar ekleyebilirsiniz. https://opus.pro/?via=egemen bu süreci baştan sona otomatikleştiriyor.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #opusclip #videomontaj #icerikureticisi #otomasyon",
+ "youtube_text": "Yapay zekâ ile Türkçe videolarınızı yabancı dilde altyazılarla küresel kitleye ulaştırın. Uzun podcast veya YouTube içeriklerinizi tek bir tıkla bölebilir ve farklı dillere çevrilmiş altyazılar ekleyebilirsiniz. https://opus.pro/?via=egemen bu süreci baştan sona otomatikleştiriyor.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #opusclip #videomontaj #icerikureticisi #otomasyon #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda anlattığım adımları hemen deneyebilirsin:\n\n1. https://opus.pro/?via=egemen paneline uzun videonu yükle.\n2. Viral kısımları yapay zekâya kestir.\n3. Altyazı çeviri ayarından hedef dili seçip dışa aktar.\n\nİlgili araç linki: https://opus.pro/?via=egemen",
+ "first_comment": "Selam! 👋 Videoda anlattığım adımları hemen deneyebilirsin:\n\n1. https://opus.pro/?via=egemen paneline uzun videonu yükle.\n2. Viral kısımları yapay zekâya kestir.\n3. Altyazı çeviri ayarından hedef dili seçip dışa aktar.\n\nİlgili araç linki: https://opus.pro/?via=egemen\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Türkçe videolarınızı sadece yerli kitleye göstermek büyük bir fırsatı kaçırmaktır.",
+   "captions": [
+    "*Türkçe* videolarınızı",
+    "sadece yerli kitleye göstermek",
+    "*büyük* bir *fırsatı* kaçırmaktır"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "KÜRESEL",
+      "KİTLE"
+     ],
+     "highlight": "KÜRESEL",
+     "stamp": "FIRSAT"
+    }
+   }
+  },
+  {
+   "say": "Bunun için uygulayabileceğiniz üç basit adım var.",
+   "captions": [
+    "Bunun için uygulayabileceğiniz",
+    "*üç* *basit* *adım* var"
+   ],
+   "scene": {
+    "type": "stat",
+    "params": {
+     "value": 3,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "label": "uygulanacak adım sayısı",
+     "badges": [
+      "Basit Akış",
+      "Otomatik"
+     ],
+     "icon": "bolt"
+    }
+   }
+  },
+  {
+   "say": "Birinci adım, uzun videonuzu OpusClip paneline yüklemek.",
+   "captions": [
+    "*Birinci* adım,",
+    "uzun videonuzu",
+    "*OpusClip* paneline yüklemek"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "OpusClip",
+     "tagline": "Video İçerik Üretimi",
+     "button": "Video Yükle",
+     "sticker_top": "ADIM 1",
+     "sticker_big": "YÜKLE",
+     "sticker_bottom": "Uzun Video"
+    }
+   }
+  },
+  {
+   "say": "Yapay zekâ konuşmaları tarayıp en dikkat çeken anları kurgular.",
+   "captions": [
+    "Yapay zekâ konuşmaları tarayıp",
+    "en *dikkat* *çeken* anları kurgular"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Otomatik Analiz",
+     "items": [
+      {
+       "title": "Konuşma Taraması",
+       "sub": "Vurgulu anlar bulunur",
+       "icon": "mic"
+      },
+      {
+       "title": "Akıllı Kurgu",
+       "sub": "Dikey format hazırlanır",
+       "icon": "play"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci adım, altyazı çeviri özelliğini aktif hale getirmek.",
+   "captions": [
+    "*İkinci* adım,",
+    "*altyazı* *çeviri* özelliğini",
+    "aktif hale getirmek"
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Klip Oluşturuldu",
+      "Altyazı Çevirisi Seçildi",
+      "Dışa Aktarma Hazır"
+     ],
+     "preview_title": "ADIM 2: ÇEVİRİ"
+    }
+   }
+  },
+  {
+   "say": "Tek tıkla İngilizce, İspanyolca veya Almanca gibi dilleri seçebilirsiniz.",
+   "captions": [
+    "Tek tıkla *İngilizce*, *İspanyolca*",
+    "veya *Almanca* dillerini seçebilirsiniz"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "YEREL",
+     "strike": "Sadece Türkçe Altyazı",
+     "good": "KÜRESEL",
+     "good_sub": "Çok Dilli Erişim",
+     "good_items": [
+      "İngilizce",
+      "İspanyolca",
+      "Almanca"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Üçüncü adım, konuşma ritmine göre senkronize edilen dikey videoyu indirmek.",
+   "captions": [
+    "*Üçüncü* adım, konuşma ritmine göre",
+    "*senkronize* edilen videoyu indirmek"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Üretim Süreci",
+     "screen_title": "Son Adım",
+     "steps": [
+      "Klip Kurgusu",
+      "Doğru Zamanlama",
+      "Dışa Aktar"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece içerikleriniz farklı ülkelerdeki izleyicilerin de akışına düşmeye başlar.",
+   "captions": [
+    "Böylece içerikleriniz farklı ülkelerdeki",
+    "*izleyicilerin* de *akışına* düşer"
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "YENİ İZLEYİCİLER",
+     "highlight": "KÜRESEL ERİŞİM"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 39.25,
+ "topic": "OpusClip'in \"AI Captions & Translation\" özelliğiyle Türkçe uzun bir videodan çıkarılan kısa kliplerin altyazılarını İngilizce, İspanyolca veya Almanca gibi farklı dillere tek tıkla otomatik çevirip küresel kitleye hitap eden yabancı dilde dikey videolar üretmek."
+}

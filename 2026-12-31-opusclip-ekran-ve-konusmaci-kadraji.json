@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-31-opusclip-ekran-ve-konusmaci-kadraji",
+ "title": "OpusClip Ekran ve Konusmaci Kadraji",
+ "youtube_title": "Sunum Videolarından Otomatik Shorts Üretme 📱",
+ "instagram_text": "Yapay zekâ ile ekran kayıtlarını dikey Shorts formatına dönüştürme yöntemi.\n\nUzun yazılım eğitimlerini veya sunum videolarını dikey formata uyarlamak için saatlerce manuel maskeleme yapmanıza gerek yok. https://opus.pro/?via=egemen sunum ekranı ile konuşmacıyı otomatik olarak ayırıp dikey şablona yerleştiriyor.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #otomasyon #içeriküretimi #videoedit",
+ "youtube_text": "Yapay zekâ ile ekran kayıtlarını dikey Shorts formatına dönüştürme yöntemi.\n\nUzun yazılım eğitimlerini veya sunum videolarını dikey formata uyarlamak için saatlerce manuel maskeleme yapmanıza gerek yok. https://opus.pro/?via=egemen sunum ekranı ile konuşmacıyı otomatik olarak ayırıp dikey şablona yerleştiriyor.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #otomasyon #içeriküretimi #videoedit #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda bahsettiğim adımların özeti:\n\n1. https://opus.pro/?via=egemen paneline uzun sunum veya eğitim videonun linkini yapıştır.\n2. Screen Share + Speaker Reframe düzenini seç.\n3. Yapay zekâ slaytı üste, konuşmacıyı alta yerleştirerek dikey klibi hazırlasın.\n\nAracı incelemek için link: https://opus.pro/?via=egemen",
+ "first_comment": "Selam! 👋 Videoda bahsettiğim adımların özeti:\n\n1. https://opus.pro/?via=egemen paneline uzun sunum veya eğitim videonun linkini yapıştır.\n2. Screen Share + Speaker Reframe düzenini seç.\n3. Yapay zekâ slaytı üste, konuşmacıyı alta yerleştirerek dikey klibi hazırlasın.\n\nAracı incelemek için link: https://opus.pro/?via=egemen\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Yazılım eğitimlerini dikey videoya manuel kesiyorsan zaman kaybediyorsun.",
+   "captions": [
+    "*Yazılım* *eğitimlerini* kesiyorsan",
+    "*zaman* *kaybediyorsun*"
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "MANUEL KADRAJA",
+      "SON VER"
+     ],
+     "highlight": "SON VER",
+     "stamp": "ESKİ YÖNTEM"
+    }
+   }
+  },
+  {
+   "say": "Eskiden slaytı üste, kamerayı alta koymak için saatlerce maskeleme yapılırdı.",
+   "captions": [
+    "Eskiden *slayt* ve *kamerayı*",
+    "yerleştirmek *saatler* alırdı"
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Manuel maskeleme",
+      "Katman hizalama",
+      "Keyframe ayarı"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yatay bir ekran kaydını telefona sığdırmak tam bir görsel karmaşaydı.",
+   "captions": [
+    "Yatay *ekran* *kaydı*",
+    "telefonda *okunmaz* olurdu"
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YOL",
+     "strike": "Küçülen ve okunamayan ekran",
+     "good": "DİNAMİK BÖLME",
+     "good_sub": "İki parçalı net görüntü",
+     "good_items": [
+      "Okunabilir kod",
+      "Net yüz kadrajı",
+      "Tam dikey uyum"
+     ]
+    }
+   }
+  },
+  {
+   "say": "OpusClip bu süreci ekran paylaşımı ve konuşmacı çerçeveleme özelliğiyle çözüyor.",
+   "captions": [
+    "*OpusClip* bu süreci",
+    "*yapay* *zekâyla* çözüyor"
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "OpusClip",
+     "tagline": "Ekran ve Konuşmacı Çerçeveleme",
+     "button": "Klibi Üret",
+     "sticker_top": "Otomatik",
+     "sticker_big": "KADRAJ",
+     "sticker_bottom": "Dikey Format"
+    }
+   }
+  },
+  {
+   "say": "Sistem uzun videodaki sunum alanını ve anlatan kişiyi anında tespit ediyor.",
+   "captions": [
+    "*Sunum* *alanı* ve *konuşmacı*",
+    "anında *tespit* edilir"
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Uzun ders videosu",
+     "command": "/reframe-screen-speaker",
+     "tag": "OpusClip",
+     "wait": "Kadrajlar ayrıştırılıyor...",
+     "done": "Görüntü ikiye bölündü",
+     "result": "Dikey Shorts hazır"
+    }
+   }
+  },
+  {
+   "say": "Ekran görüntüsünü üst bölüme, anlatan kişiyi ise alt bölüme otomatik yerleştiriyor.",
+   "captions": [
+    "Ekran *üst* *bölüme*",
+    "konuşmacı *alta* yerleşir"
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Otomatik Düzen",
+     "screen_title": "Bölünmüş Ekran",
+     "steps": [
+      "Ekran algılama",
+      "Yüz takibi",
+      "Dikey şablona yerleşim"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Böylece slayttaki kodlar veya yazılar telefonda tamamen okunabilir kalıyor.",
+   "captions": [
+    "Kodlar ve *yazılar*",
+    "telefonda *net* *okunur*"
+   ],
+   "scene": {
+    "type": "list",
+    "params": {
+     "title": "Format Avantajı",
+     "items": [
+      {
+       "title": "Büyük Ekran",
+       "sub": "Üstte net detaylar",
+       "icon": "spark"
+      },
+      {
+       "title": "Odak Takibi",
+       "sub": "Altta konuşmacı",
+       "icon": "play"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Tek bir uzun eğitim kaydından onlarca dinamik kısa video üretebilirsin.",
+   "captions": [
+    "Tek bir *uzun* *kayıttan*",
+    "*dinamik* *kısa* videolar çıkar"
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "TÜM VİDEOLAR",
+     "highlight": "Kusursuz İkili Kadraj"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 45.24,
+ "topic": "OpusClip'in \"Screen Share + Speaker Reframe\" (Ekran Paylaşımı ve Konuşmacı Çerçeveleme) özelliğiyle uzun yazılım veya sunum videolarındaki slayt/ekran görüntüsünü üstte, anlatan kişiyi ise altta gösterecek şekilde kadrajı otomatik ikiye bölerek saniyeler içinde dinamik eğitim Shorts'ları üretmek."
+}

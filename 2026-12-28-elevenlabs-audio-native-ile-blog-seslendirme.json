@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-28-elevenlabs-audio-native-ile-blog-seslendirme",
+ "title": "ElevenLabs Audio Native Ile Blog Seslendirme",
+ "youtube_title": "Blog Yazılarını Otomatik Seslendir 🎧 ElevenLabs Audio Native",
+ "instagram_text": "Blog yazılarınızı tek satır kodla podcast gibi dinlenebilir hale getirebilirsiniz. ElevenLabs Audio Native özelliği sayesinde web sitenizdeki içerikler otomatik olarak doğal yapay zeka sesiyle okunur. Detaylı bilgi için bağlantı: https://try.elevenlabs.io/ltkcv8jbeob1\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #otomasyon #webtasarim #icerikuretimi",
+ "youtube_text": "Blog yazılarınızı tek satır kodla podcast gibi dinlenebilir hale getirebilirsiniz. ElevenLabs Audio Native özelliği sayesinde web sitenizdeki içerikler otomatik olarak doğal yapay zeka sesiyle okunur. Detaylı bilgi için bağlantı: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #elevenlabs #otomasyon #webtasarim #icerikuretimi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Web sitendeki yazıları otomatik sesli içeriğe dönüştürmek çok kolay:\n\n1. ElevenLabs panelinden Audio Native özelliğine gir ve alan adını ekle.\n2. Üretilen tek satırlık kodu sitene yapıştır.\n3. Yazıların otomatik podcast oyuncusuna dönüşsün.\n\nAraç bağlantısı: https://try.elevenlabs.io/ltkcv8jbeob1",
+ "first_comment": "Selam! 👋 Web sitendeki yazıları otomatik sesli içeriğe dönüştürmek çok kolay:\n\n1. ElevenLabs panelinden Audio Native özelliğine gir ve alan adını ekle.\n2. Üretilen tek satırlık kodu sitene yapıştır.\n3. Yazıların otomatik podcast oyuncusuna dönüşsün.\n\nAraç bağlantısı: https://try.elevenlabs.io/ltkcv8jbeob1\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Çoğu kişi blog yazılarını seslendirmek için saatlerce kayıt yapmak gerektiğini sanıyor.",
+   "captions": [
+    "Çoğu kişi blog yazılarını *seslendirmek* için",
+    "saatlerce *kayıt* yapmak gerektiğini sanıyor."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "BLOG YAZILARINI",
+      "SESLENDİRMEK"
+     ],
+     "highlight": "SESLENDİRMEK",
+     "stamp": "YANLIŞ BİLİNEN"
+    }
+   }
+  },
+  {
+   "say": "Halbuki geleneksel yöntemle mikrofon kurmak ve ses montajı yapmak tam bir zaman kaybıdır.",
+   "captions": [
+    "Halbuki geleneksel yöntemle *mikrofon* kurmak",
+    "ve ses *montajı* yapmak zaman kaybıdır."
+   ],
+   "scene": {
+    "type": "crossed",
+    "params": {
+     "items": [
+      "Mikrofon Kurmak",
+      "Saatlerce Kayıt Yapmak",
+      "Manuel Ses Montajı"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yazılarınızı tek tek insan sesiyle kaydetmek yerine yapay zeka teknolojisini kullanabilirsiniz.",
+   "captions": [
+    "Yazılarınızı tek tek *insan* *sesiyle*",
+    "kaydetmek yerine *yapay* *zeka* kullanın."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "ESKİ YÖNTEM",
+     "strike": "Stüdyo Kaydı ve Edit",
+     "good": "YAPAY ZEKÂ",
+     "good_sub": "Audio Native",
+     "good_items": [
+      "Otomatik Ses",
+      "Anında Ekleme"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İhtiyacınız olan tek sistem ElevenLabs platformunun Audio Native özelliğidir.",
+   "captions": [
+    "İhtiyacınız olan tek *sistem*",
+    "*ElevenLabs* platformunun *Audio* *Native* özelliğidir."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "ElevenLabs",
+     "tagline": "Audio Native",
+     "button": "Gömülü Çalar",
+     "sticker_top": "YENİ",
+     "sticker_big": "SES",
+     "sticker_bottom": "TEK KOD"
+    }
+   }
+  },
+  {
+   "say": "İlk adımda ElevenLabs paneline girip blog sitenizin alan adını sisteme tanımlıyorsunuz.",
+   "captions": [
+    "İlk adımda *panelden*",
+    "blog sitenizin *alan* *adını* tanımlıyorsunuz."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Kurulum · Bir dakika",
+     "screen_title": "Audio Native Ayarları",
+     "steps": [
+      "1. Alan Adını Tanımla",
+      "2. Ses Modelini Seç",
+      "3. Kodu Kopyala",
+      "4. Sitede Yayınla"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Ardından sistem size sitenize eklemeniz için tek bir satır kod veriyor.",
+   "captions": [
+    "Ardından sistem size sitenize",
+    "eklemeniz için *tek* bir *satır* kod veriyor."
+   ],
+   "scene": {
+    "type": "terminal",
+    "params": {
+     "title": "Web Sitesi Entegrasyonu",
+     "lines": [
+      "✓ HTML Kod Üretildi",
+      "✓ Ses Oyuncusu Hazır"
+     ],
+     "typed": "<script src=\"elevenlabs\"></script>"
+    }
+   }
+  },
+  {
+   "say": "Bu kodu sitenize yapıştırdığınız an tüm makaleleriniz otomatik olarak dinlenebilir sesli içerige dönüşüyor.",
+   "captions": [
+    "Bu *kodu* sitenize yapıştırdığınız an",
+    "tüm makaleleriniz *otomatik* seslendiriliyor."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Makaleyi Seslendir",
+     "command": "/audio-native enable",
+     "tag": "ElevenLabs",
+     "wait": "Ses Oluşturuluyor",
+     "done": "Gömülü Çalar Eklendi",
+     "result": "DINLEMEYE HAZIR"
+    }
+   }
+  },
+  {
+   "say": "Böylece ziyaretçileriniz uzun makalelerinizi okumak yerine sitenizden ayrılmadan podcast gibi dinleyebiliyor.",
+   "captions": [
+    "Ziyaretçileriniz *sitenizden* *ayrılmadan*",
+    "yazıları *podcast* gibi dinleyebiliyor."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "WEB SİTESİ İÇERİĞİ",
+     "highlight": "PODCAST DENEYİMİ"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "ElevenLabs"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 48.69,
+ "topic": "ElevenLabs'in \"Audio Native\" (Gömülü Ses Çalar) özelliğiyle web sitendeki veya blogundaki uzun makaleleri tek satır kod ekleyerek otomatik olarak dinlenebilir sesli içeriklere dönüştürüp ziyaretçilerine sitenden ayrılmadan podcast gibi dinleme deneyimi sunmak."
+}

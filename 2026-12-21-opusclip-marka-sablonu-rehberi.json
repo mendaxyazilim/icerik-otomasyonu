@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-21-opusclip-marka-sablonu-rehberi",
+ "title": "OpusClip Marka Sablonu Rehberi",
+ "youtube_title": "Kısa Videolarda Kurumsal Kimlik: OpusClip Marka Şablonu 🎬",
+ "instagram_text": "OpusClip marka şablonu ile tüm kısa videolarınıza logonuzu, kurumsal renklerinizi ve yazı fontunuzu tek tıkla ekleyin.\n\nUzun videolardan klip üretirken her seferinde sıfırdan altyazı ve tasarım ayarlamak yerine tek bir şablon kaydedebilirsiniz. Aracın detayları için https://opus.pro/?via=egemen bağlantısını inceleyebilirsiniz.\n\n📩 Bunu ihtiyacı olan arkadaşına gönder · 🔗 Linkler ilk yorumda\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #opusclip #videomontaj #icerikureticiligi #shorts",
+ "youtube_text": "OpusClip marka şablonu ile tüm kısa videolarınıza logonuzu, kurumsal renklerinizi ve yazı fontunuzu tek tıkla ekleyin.\n\nUzun videolardan klip üretirken her seferinde sıfırdan altyazı ve tasarım ayarlamak yerine tek bir şablon kaydedebilirsiniz. Aracın detayları için https://opus.pro/?via=egemen bağlantısını inceleyebilirsiniz.\n\n#reklam · Açıklamadaki bazı linkler ortaklık (affiliate) linkidir; üzerinden abone olursan sana ek maliyet olmadan komisyon kazanabilirim.\n\n#yapayzeka #opusclip #videomontaj #icerikureticiligi #shorts",
+ "keyword": "",
+ "dm": "Selam! 👋 Videoda anlattığım adımları hemen uygulayabilirsin:\n\n1. OpusClip panelinde 'Brand Template' alanına git.\n2. Logon, yazı fontun ve renk paletini sisteme yükle.\n3. Yeni klipler oluştururken bu şablonu seç ve otomatik uygula.\n\nAracı incelemek için: https://opus.pro/?via=egemen",
+ "first_comment": "Selam! 👋 Videoda anlattığım adımları hemen uygulayabilirsin:\n\n1. OpusClip panelinde 'Brand Template' alanına git.\n2. Logon, yazı fontun ve renk paletini sisteme yükle.\n3. Yeni klipler oluştururken bu şablonu seç ve otomatik uygula.\n\nAracı incelemek için: https://opus.pro/?via=egemen\n\n#reklam · ortaklık linki",
+ "segments": [
+  {
+   "say": "Her kısa videoda baştan altyazı rengi ve font seçiyorsan zaman kaybediyorsun.",
+   "captions": [
+    "Her videoda *altyazı* *rengi* seçiyorsan",
+    "ciddi *zaman* *kaybediyorsun*."
+   ],
+   "scene": {
+    "type": "bigtext",
+    "params": {
+     "lines": [
+      "AYNI TASARIMI",
+      "TEKRAR YAPMA"
+     ],
+     "highlight": "TEKRAR YAPMA",
+     "stamp": "ZAMAN KAYBI"
+    }
+   }
+  },
+  {
+   "say": "OpusClip ile tek bir marka şablonu kurup tüm içeriklerini standart yapabilirsin.",
+   "captions": [
+    "*OpusClip* ile *marka* *şablonu* kurup",
+    "tüm videolarını *standart* yap."
+   ],
+   "scene": {
+    "type": "app",
+    "params": {
+     "name": "OpusClip",
+     "tagline": "Brand Template",
+     "button": "Şablonu Oluştur",
+     "sticker_top": "OTOMASYON",
+     "sticker_big": "MARKA",
+     "sticker_bottom": "Kurumsal Kimlik"
+    }
+   }
+  },
+  {
+   "say": "İlk adımda panelden marka şablonu bölümüne girip kurumsal yazı fontunu seçiyorsun.",
+   "captions": [
+    "İlk adımda *marka* *şablonu* sekmesinden",
+    "kendi *yazı* *fontunu* seç."
+   ],
+   "scene": {
+    "type": "steps",
+    "params": {
+     "title": "Adım 1 · Font",
+     "screen_title": "Yazı Tipi Seçimi",
+     "steps": [
+      "Panelden Brand Templates sekmesini aç",
+      "Kurumsal yazı fontunu belirle",
+      "Metin boyutunu sabitle"
+     ]
+    }
+   }
+  },
+  {
+   "say": "İkinci adımda markanın ana ve vurgu renklerini altyazı paletine ekliyorsun.",
+   "captions": [
+    "İkinci adımda *marka* *renklerini*",
+    "*altyazı* *paletine* tanımla."
+   ],
+   "scene": {
+    "type": "checklist",
+    "params": {
+     "items": [
+      "Ana metin rengi",
+      "Vurgu ve parlama rengi",
+      "Gölge ve arkaplan kutusu"
+     ],
+     "preview_title": "Renk Ayarları"
+    }
+   }
+  },
+  {
+   "say": "Üçüncü adımda şeffaf arka planlı logonuzu ve varsa bitiş kartını yüklüyorsun.",
+   "captions": [
+    "Üçüncü adımda *logonu* ve",
+    "*kapanış* *kartını* sisteme yükle."
+   ],
+   "scene": {
+    "type": "terminal",
+    "params": {
+     "title": "Varlık Yükleme",
+     "lines": [
+      "logo_transparan.png yüklendi",
+      "✓ Yerleşim: Sağ Üst",
+      "outro_karti.mp4 eklendi"
+     ],
+     "typed": "Sablonu kaydet"
+    }
+   }
+  },
+  {
+   "say": "Artık uzun videodan klip çıkarırken bu şablonu seçmen yeterli.",
+   "captions": [
+    "Uzun videodan *klip* *çıkarırken*",
+    "bu şablonu seçmen *yeterli*."
+   ],
+   "scene": {
+    "type": "chat",
+    "params": {
+     "user": "Yeni klibe şablonu uygula",
+     "command": "/apply-brand-template",
+     "tag": "OpusClip",
+     "wait": "Klip render ediliyor...",
+     "done": "Tasarım hazır",
+     "result": "Marka Kimliği Aktif"
+    }
+   }
+  },
+  {
+   "say": "Yapay zekâ altyazıları otomatik bölerken renkleri ve logoyu videoya tam konumlandırır.",
+   "captions": [
+    "*Yapay* *zekâ* altyazıyı bölerken",
+    "*logoyu* ve renkleri tam *konumlandırır*."
+   ],
+   "scene": {
+    "type": "compare",
+    "params": {
+     "bad": "STANDART",
+     "strike": "Rastgele altyazı renkleri",
+     "good": "KURUMSAL",
+     "good_sub": "OpusClip Şablonu",
+     "good_items": [
+      "Özel Font",
+      "Marka Renkleri",
+      "Sabit Logo",
+      "Kapanış Kartı"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Tüm kısa videolarında aynı profesyonel görsel düzeni tek tıkla korumuş olursun.",
+   "captions": [
+    "Bütün videolarında *profesyonel*",
+    "bir *görsel* *düzen* yakala."
+   ],
+   "scene": {
+    "type": "crowd",
+    "params": {
+     "top": "TÜM KISA İÇERİKLERDE",
+     "highlight": "TUTARLI MARKA KİMLİĞİ"
+    }
+   }
+  },
+  {
+   "say": "Bunu ihtiyacı olan bir arkadaşına gönder, linkleri aşağıya bıraktım!",
+   "captions": [
+    "*Arkadaşına* gönder,",
+    "linkler *aşağıda*"
+   ],
+   "scene": {
+    "type": "cta",
+    "params": {
+     "top": "Linkler ilk yorumda",
+     "word": "GÖNDER",
+     "line": "İhtiyacı olan arkadaşına",
+     "pills": [
+      "OpusClip"
+     ]
+    }
+   }
+  }
+ ],
+ "duration": 45.23,
+ "topic": "OpusClip'in \"Brand Template\" (Marka Şablonu) özelliğiyle videolara kurumsal yazı fontunu, marka renklerini, logonu ve özel kapanış kartını tek tıkla otomatik uygulayarak tüm kısa içeriklerinde tutarlı bir marka kimliği oluşturmak."
+}
