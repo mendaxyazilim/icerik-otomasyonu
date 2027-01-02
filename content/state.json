@@ -103,19 +103,21 @@
   "OpusClip'in \"Screen Share + Speaker Reframe\" (Ekran Paylaşımı ve Konuşmacı Çerçeveleme) özelliğiyle uzun yazılım veya sunum videolarındaki slayt/ekran görüntüsünü üstte, anlatan kişiyi ise altta gösterecek şekilde kadrajı otomatik ikiye bölerek saniyeler içinde dinamik eğitim Shorts'ları üretmek.",
   "Higgsfield'ın \"Camera Controls\" (Kamera Hareket Kontrolü) özelliğiyle durağan bir ürün veya manzara fotoğrafına pan, tilt, zoom ya da 360 derece orbit kamera açıları atayarak saniyeler içinde profesyonel drone ve vinç çekimi hissi veren dinamik reklam videoları üretmek.",
   "ElevenLabs'in \"AI Sound Effects\" (Yapay Zekâ Ses Efektleri) özelliğiyle aklındaki sahneyi sadece metin olarak yazıp \"fırtınalı havada kırılan cam\" veya \"fütüristik uzay gemisi motoru\" gibi karmaşık ve sinematik ses efektlerini kütüphanelerde saatlerce aramadan saniyeler içinde sıfırdan üretmek.",
-  "Submagic'in \"AI Zooms\" (Akıllı Yakınlaştırma) özelliğiyle konuşma videondaki vurgulu kelimeleri ve kilit cümleleri yapay zekâya otomatik tespit ettirip en can alıcı anlarda kamerayı konuşmacının yüzüne dinamik olarak yaklaştırıp uzaklaştırarak (slow zoom & snap zoom) izleyicinin dikkatini sürekli canlı tutmak."
+  "Submagic'in \"AI Zooms\" (Akıllı Yakınlaştırma) özelliğiyle konuşma videondaki vurgulu kelimeleri ve kilit cümleleri yapay zekâya otomatik tespit ettirip en can alıcı anlarda kamerayı konuşmacının yüzüne dinamik olarak yaklaştırıp uzaklaştırarak (slow zoom & snap zoom) izleyicinin dikkatini sürekli canlı tutmak.",
+  "OpusClip'in \"AI Co-Pilot\" (Yapay Zekâ Yardımcı Pilotu) özelliğiyle uzun videondan klip çıkarırken aramak istediğin spesifik bir anahtar kelimeyi veya zaman aralığını yazarak yapay zekânın sadece o konuya odaklanmasını sağlayıp tam istediğin anları içeren nokta atışı Shorts videoları üretmek."
  ],
  "filled_slots": [
   "2027-01-02T06:00:00.000Z",
   "2027-01-02T12:00:00.000Z",
-  "2027-01-03T06:00:00.000Z"
+  "2027-01-03T06:00:00.000Z",
+  "2027-01-03T12:00:00.000Z"
  ],
- "tool_i": 95,
+ "tool_i": 96,
  "last_style": {
-  "theme": "mint",
-  "pattern": "stripes",
-  "layout": "sag",
-  "caption": "ust",
-  "format": "hata"
+  "theme": "gunbatimi",
+  "pattern": "grid",
+  "layout": "kucuk",
+  "caption": "kutu",
+  "format": "tutorial"
  }
 }
